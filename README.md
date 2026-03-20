@@ -1,55 +1,99 @@
-# tomenu-website
+# ToMenu — Website
 
 Static website for [**tomenu.sk**](https://tomenu.sk), hosted on Cloudflare Pages.
 
-This is the public-facing site for the [**ToMenu**](https://github.com/toomcis/tomenu) project — an app and REST API that serves structured daily lunch menus from Slovak restaurants.
+ToMenu is a food menu discovery app for the Slovak Republic — aggregating daily lunch menus from restaurants, presented as a list view and a Tinder-style swipe feed.
+
+---
 
 ## Structure
 
 ```
-index.html          # landing page — app download, features, privacy
-style.css
-script.js
-locales/            # root page translations
-  en.json
-  sk.json
-  cs.json
-api/
-  index.html        # API documentation & early access key request
-  style.css
-  script.js
-  locales/          # API docs translations
-    en.json
-    sk.json
-    cs.json
+ToMenu-website/
+├── index.html              # Main landing page
+├── style.css               # Shared brand styles (import in all pages)
+├── 404.html                # 404 error page
+├── manifest.json
+├── robots.txt
+├── sitemap.xml
+├── favicon.svg             # Logo mark (icon in circle, dark bg)
+├── fork.svg                # Dark variant (icon only, light bg)
+├── green_primary.svg       # Primary logo (icon + wordmark, dark bg)
+│
+├── api/
+│   ├── index.html          # API documentation for developers
+│   └── style.css           # API-specific styles (imports /style.css)
+│
+├── privacy/
+│   └── index.html          # Privacy policy (SK)
+│
+├── tos/
+│   └── index.html          # Terms of service (SK)
+│
+└── deletion/
+    └── index.html          # Data deletion instructions (SK)
 ```
 
 ## Pages
 
 | Route | Description |
-|-------|-------------|
-| `/` | App landing page — features, download button, privacy, API teaser. |
-| `/api` | Developer docs — endpoint reference, authentication, and early access key request. |
+|---|---|
+| `/` | Landing page — hero, swipe demo, features, FAQ, newsletter |
+| `/api` | Developer docs — endpoint reference, authentication, API key request |
+| `/privacy` | Privacy policy (GDPR compliant) |
+| `/tos` | Terms of service |
+| `/deletion` | Data deletion instructions |
 
-## Download / APK hosting
+## Brand
 
-The APK download button links directly to the latest GitHub Release:
+- **Primary color:** Forest Mint `#34C471`
+- **Dark background:** Midnight Navy `#1A1A2E`
+- **Light background:** Warm Sand `#F9F6F0`
+- **Heading font:** Patrick Hand (Google Fonts)
+- **Body font:** Poppins (Google Fonts)
+
+All brand rules are enforced via CSS variables in `style.css`. Never hardcode colors or fonts — always use the variables.
+
+## Logos
+
+Three approved variants — use the right one for context:
+
+| File | Variant | Use when |
+|---|---|---|
+| `green_primary.svg` | Primary logo | Icon + wordmark. Dark backgrounds, headers. |
+| `favicon.svg` | Logo mark | Icon only in circle. App icon, favicon, small placements. |
+| `fork.svg` | Dark variant | Icon only. Light/white backgrounds. |
+
+## Languages
+
+The site supports **Slovak (sk)**, **English (en)**, and **Czech (cs)**. Language is auto-detected from the browser and saved to `localStorage`. Users can cycle through languages via the toggle button.
+
+Translations are baked into each page's inline script — no separate locale files needed for the main pages.
+
+## APK Download
+
+The download button links directly to the latest GitHub Release:
 
 ```
 https://github.com/toomcis/tomenu-app/releases/latest/download/tomenu.apk
 ```
 
-To publish a new APK: create a GitHub Release on the `tomenu-app` repo, attach the `.apk` as a release asset named `tomenu.apk`. The download button will automatically serve the latest version.
+To publish a new version: create a GitHub Release on the `tomenu-app` repo, attach the `.apk` named `tomenu.apk`. The download button updates automatically.
 
-## Localisation
+## Deployment
 
-The site auto-detects the visitor's browser language and serves **English**, **Slovak**, or **Czech** accordingly. A toggle button in the top-right corner lets users switch manually. The preference is saved to `localStorage`.
+Hosted on **Cloudflare Pages**. Push to `main` to deploy.
 
-To add a new language (e.g. Polish), drop `pl.json` into both `locales/` and `api/locales/`, then add `'pl'` to the `SUPPORTED_LANGS` array in both `script.js` files.
+```bash
+# New feature branch
+git checkout -b feature/your-change
 
-## Related
+# When ready
+git checkout main
+git merge feature/your-change
+git push origin main
+```
 
-- **App repo:** [toomcis/tomenu-app](https://github.com/toomcis/tomenu-app)
-- **API server repo:** [toomcis/tomenu](https://github.com/toomcis/tomenu)
-- **API base URL:** `https://api.tomenu.sk`
-- **Contact:** [contact@tomenu.sk](mailto:contact@tomenu.sk)
+## Contact
+
+[contact@tomenu.sk](mailto:contact@tomenu.sk) · [tomenu.sk](https://tomenu.sk) · made in Levice 🇸🇰

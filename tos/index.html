@@ -1,61 +1,95 @@
 <!DOCTYPE html>
 <html lang="sk">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Podmienky používania — ToMenu</title>
-<style>
-  body { font-family: sans-serif; max-width: 680px; margin: 48px auto; padding: 0 24px; color: #222; line-height: 1.7; }
-  h1 { font-size: 22px; margin-bottom: 4px; }
-  h2 { font-size: 15px; margin-top: 32px; margin-bottom: 6px; }
-  p, li { font-size: 14px; }
-  small { color: #888; }
-  hr { border: none; border-top: 1px solid #ddd; margin: 32px 0; }
-</style>
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/style.css">
 </head>
 <body>
 
-<h1>Podmienky používania</h1>
-<small>Naposledy aktualizované: marec 2026</small>
+<nav class="nav-simple">
+  <a href="/" class="nav-logo">
+    <img src="/fork.svg" alt="ToMenu" height="26" onerror="this.style.display='none'">
+    <span class="nav-logo-text">ToMenu</span>
+  </a>
+  <a href="/" class="nav-back">
+    <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"
+         stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
+      <polyline points="15 18 9 12 15 6"/>
+    </svg>
+    Späť
+  </a>
+</nav>
 
-<h2>1. Prijatie podmienok</h2>
-<p>Používaním aplikácie ToMenu súhlasíte s týmito podmienkami. Ak nesúhlasíte, aplikáciu nepoužívajte.</p>
+<div class="legal-wrap">
+  <h1>Podmienky používania</h1>
+  <p class="legal-meta">Naposledy aktualizované: marec 2026</p>
 
-<h2>2. Popis služby</h2>
-<p>ToMenu je bezplatná open-source aplikácia, ktorá zobrazuje obedové menu reštaurácií. Aplikácia je poskytovaná „tak ako je" bez záruky nepretržitej dostupnosti.</p>
+  <div class="legal-highlight">
+    <p><strong>Stručne:</strong> Používajte ToMenu slušne, nevysávajte API, nevydávajte sa za niekoho iného. Ak nesúhlasíte, aplikáciu nepoužívajte.</p>
+  </div>
 
-<h2>3. Váš účet</h2>
-<ul>
-  <li>Za bezpečnosť svojho účtu a hesla zodpovedáte vy</li>
-  <li>Nesmíte vytvárať účty automatizovanými prostriedkami ani vo veľkom množstve</li>
-  <li>Nesmíte sa vydávať za iné osoby</li>
-  <li>Jeden účet na osobu</li>
-</ul>
+  <h2>1. Prijatie podmienok</h2>
+  <p>Používaním aplikácie ToMenu alebo webovej stránky tomenu.sk súhlasíte s týmito podmienkami. Ak nesúhlasíte, aplikáciu ani web nepoužívajte.</p>
 
-<h2>4. Zakázané používanie</h2>
-<ul>
-  <li>Zneužívanie API (nadmerné požiadavky, scraping)</li>
-  <li>Pokusy o narušenie bezpečnosti alebo dostupnosti služby</li>
-  <li>Akékoľvek konanie v rozpore so zákonmi SR a EÚ</li>
-</ul>
+  <h2>2. Popis služby</h2>
+  <p>ToMenu je bezplatná open-source aplikácia, ktorá zbiera a zobrazuje obedové menu reštaurácií na Slovensku. Aplikácia je poskytovaná „tak ako je" bez záruky nepretržitej dostupnosti.</p>
 
-<h2>5. Dostupnosť služby</h2>
-<p>ToMenu je hobby / open-source projekt. Nevznikajú žiadne záväzky týkajúce sa dostupnosti (SLA). Služba môže byť kedykoľvek bez upozornenia pozastavená alebo ukončená.</p>
+  <h2>3. Váš účet</h2>
+  <ul>
+    <li>Za bezpečnosť svojho účtu a hesla zodpovedáte vy</li>
+    <li>Nesmíte vytvárať účty automatizovanými prostriedkami</li>
+    <li>Nesmíte sa vydávať za iné osoby alebo subjekty</li>
+    <li>Jeden účet na osobu</li>
+  </ul>
 
-<h2>6. Duševné vlastníctvo</h2>
-<p>Zdrojový kód ToMenu je open-source. Názov „ToMenu" a logo sú vlastníctvom prevádzkovateľa projektu.</p>
+  <h2>4. Zakázané používanie</h2>
+  <ul>
+    <li>Nadmerné alebo automatizované požiadavky na API bez povolenia</li>
+    <li>Pokusy o narušenie bezpečnosti alebo dostupnosti služby</li>
+    <li>Scraping bez predchádzajúceho súhlasu</li>
+    <li>Akékoľvek konanie v rozpore so zákonmi SR a EÚ</li>
+  </ul>
 
-<h2>7. Obmedzenie zodpovednosti</h2>
-<p>Prevádzkovateľ nie je zodpovedný za žiadne priame ani nepriame škody vzniknuté používaním alebo nemožnosťou používania aplikácie.</p>
+  <h2>5. Dostupnosť služby</h2>
+  <p>ToMenu je beta projekt prevádzkovaný jednou osobou. Nevznikajú žiadne záväzky týkajúce sa dostupnosti (SLA). Služba môže byť kedykoľvek bez upozornenia dočasne alebo natrvalo pozastavená.</p>
 
-<h2>8. Rozhodné právo</h2>
-<p>Tieto podmienky sa riadia právnym poriadkom Slovenskej republiky.</p>
+  <h2>6. Obsah a dáta</h2>
+  <p>Menú reštaurácií sú zbierané automaticky z verejne dostupných zdrojov. ToMenu nezaručuje presnosť, úplnosť ani aktuálnosť zobrazených informácií. Pred návštevou reštaurácie odporúčame overiť menu priamo u prevádzkovateľa.</p>
 
-<h2>9. Kontakt</h2>
-<p>Otázky zasielajte na: <a href="mailto:admin@tomenu.sk">admin@tomenu.sk</a></p>
+  <h2>7. Duševné vlastníctvo</h2>
+  <p>Zdrojový kód ToMenu je open-source (licencia uvedená v repozitári). Názov „ToMenu", logo a vizuálna identita sú vlastníctvom prevádzkovateľa projektu a nie sú súčasťou open-source licencie.</p>
 
-<hr>
-<p><small>ToMenu je open-source projekt. Zdrojový kód je dostupný na GitHub.</small></p>
+  <h2>8. Obmedzenie zodpovednosti</h2>
+  <p>Prevádzkovateľ nie je zodpovedný za žiadne priame ani nepriame škody vzniknuté používaním alebo nemožnosťou používania aplikácie, vrátane nepresných informácií o menu.</p>
+
+  <h2>9. Rozhodné právo</h2>
+  <p>Tieto podmienky sa riadia právnym poriadkom Slovenskej republiky.</p>
+
+  <h2>10. Kontakt</h2>
+  <p>Otázky zasielajte na: <a href="mailto:contact@tomenu.sk">contact@tomenu.sk</a></p>
+
+  <hr>
+  <p style="font-size: 13px;">ToMenu je open-source projekt. Zdrojový kód je dostupný na <a href="https://github.com/toomcis/tomenu-app" target="_blank" rel="noopener">GitHub</a>.</p>
+</div>
+
+<footer class="site-footer">
+  <div class="footer-main">
+    <span>© 2025 ToMenu · <a href="/">tomenu.sk</a></span>
+    <span><a href="mailto:contact@tomenu.sk">contact@tomenu.sk</a></span>
+  </div>
+  <div class="footer-legal">
+    <a href="/privacy">Zásady ochrany súkromia</a>
+    <span class="sep">·</span>
+    <a href="/tos">Podmienky používania</a>
+    <span class="sep">·</span>
+    <a href="/deletion">Vymazanie údajov</a>
+  </div>
+</footer>
 
 </body>
 </html>

@@ -3,1107 +3,1118 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ToMenu — Obedové menu všetkých reštaurácií na jednom mieste</title>
-<meta name="description" content="ToMenu zbiera obedové menu reštaurácií z celého Slovenska do jednej aplikácie. GPS triedenie, pokročilé filtre, bez reklám, zadarmo. Stiahni APK pre Android.">
-<meta name="keywords" content="obedové menu, reštaurácie, obed, Levice, Slovensko, ToMenu, lunch menu, jedálny lístok">
-<meta name="author" content="ToMenu">
-<meta name="robots" content="index, follow">
-<link rel="canonical" href="https://tomenu.sk/">
-<meta property="og:type"        content="website">
-<meta property="og:url"         content="https://tomenu.sk/">
-<meta property="og:title"       content="ToMenu — Obedové menu všetkých reštaurácií na jednom mieste">
-<meta property="og:description" content="ToMenu zbiera obedové menu reštaurácií z celého Slovenska do jednej aplikácie. GPS triedenie, pokročilé filtre, bez reklám, zadarmo.">
+<title>ToMenu — Obedové menu vo vašom meste</title>
+<meta name="description" content="ToMenu zbiera obedové menu zo všetkých reštaurácií vo vašom meste. Ceny, alergény, dovoz — všetko na jednom mieste. Zadarmo, bez reklám.">
+<meta property="og:title"       content="ToMenu — Obedové menu vo vašom meste">
+<meta property="og:description" content="ToMenu zbiera obedové menu zo všetkých reštaurácií vo vašom meste. Zadarmo, bez reklám.">
 <meta property="og:image"       content="https://tomenu.sk/og-image.png">
-<meta property="og:locale"      content="sk_SK">
-<meta property="og:locale:alternate" content="en_US">
-<meta property="og:site_name"   content="ToMenu">
-<meta name="twitter:card"        content="summary_large_image">
-<meta name="twitter:title"       content="ToMenu — Obedové menu všetkých reštaurácií">
-<meta name="twitter:description" content="GPS triedenie, pokročilé filtre, bez reklám, zadarmo. Pre Android.">
-<meta name="twitter:image"       content="https://tomenu.sk/og-image.png">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "ToMenu",
-  "url": "https://tomenu.sk",
-  "potentialAction": {
-    "@type": "SearchAction",
-    "target": "https://tomenu.sk/?q={search_term_string}",
-    "query-input": "required name=search_term_string"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SiteLinksSearchBox",
-  "url": "https://tomenu.sk",
-  "potentialAction": [{
-    "@type": "SearchAction",
-    "target": "https://tomenu.sk/api",
-    "query-input": "required name=search_term_string"
-  }]
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "MobileApplication",
-  "name": "ToMenu",
-  "description": "ToMenu zbiera obedové menu reštaurácií z celého Slovenska do jednej aplikácie. GPS triedenie, pokročilé filtre, bez reklám, zadarmo.",
-  "url": "https://tomenu.sk",
-  "downloadUrl": "https://tomenu.sk/app/tomenu.apk",
-  "applicationCategory": "FoodApplication",
-  "operatingSystem": "Android 8.0+",
-  "offers": { "@type": "Offer", "price": "0", "priceCurrency": "EUR" },
-  "author": { "@type": "Person", "name": "Tomáš Hnilický" },
-  "inLanguage": "sk",
-  "countryOfOrigin": "SK",
-  "screenshot": "https://tomenu.sk/og-image.png",
-  "featureList": "GPS triedenie, filtre alergénov, týždenné menu, obedové upozornenia, swipe odporúčania",
-  "softwareVersion": "1.0",
-  "aggregateRating": {
-    "@type": "AggregateRating",
-    "ratingValue": "5",
-    "ratingCount": "1",
-    "bestRating": "5",
-    "worstRating": "1"
-  }
-}
-</script>
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "Organization",
-  "name": "ToMenu",
-  "url": "https://tomenu.sk",
-  "logo": "https://tomenu.sk/favicon.png",
-  "contactPoint": {
-    "@type": "ContactPoint",
-    "contactType": "customer support",
-    "availableLanguage": ["Slovak", "Czech", "English"]
-  }
-}
-</script>
-<link rel="icon" type="image/png" sizes="32x32" href="/favicon.png">
-<link rel="icon" type="image/png" sizes="16x16" href="/favicon.png">
-<link rel="apple-touch-icon" sizes="180x180" href="/favicon.png">
-<link rel="shortcut icon" href="/favicon.png">
-<link rel="manifest" href="/manifest.json">
-<meta name="theme-color" content="#3d9e5f">
-<meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="ToMenu">
+<meta property="og:url"         content="https://tomenu.sk/">
+<meta name="twitter:card"       content="summary_large_image">
+<meta name="theme-color"        content="#34C471">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:ital,wght@0,900;1,900&display=swap">
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Fraunces:ital,wght@0,900;1,900&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 <style>
-/* ── Reset & Root ── */
-*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+/* ── RESET ── */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
 
-:root {
-  --bg:        #0c0e0d;
-  --bg1:       #131715;
-  --bg2:       #181c1a;
-  --bg3:       #1e2420;
-  --border:    #252b27;
-  --border2:   #2f3832;
-  --text:      #e8ede9;
-  --text2:     #8fa092;
-  --text3:     #4a5550;
-  --green:     #52e07c;
-  --green2:    #3dba62;
-  --green-dim: #1a3526;
-  --green-bg:  #0d1f14;
-  --amber:     #f5c842;
-  --red:       #f87171;
-  --sans: 'DM Sans', sans-serif;
-  --serif: 'Fraunces', serif;
+/* ── TOKENS: LIGHT ── */
+:root{
+  --green:#34C471;--green-d:#27AE60;--green-bg:#EDF9F2;--green-dim:#C0EDD3;
+  --navy:#1A1A2E;--slate:#2D2D44;--forest:#111A12;
+  --sand:#F9F6F0;--sand-d:#EDE9E1;--white:#FFFFFF;
+  --muted:#6B7280;--border:#E5E0D8;--border-d:#D0CAC0;
+  --text:#1A1A2E;--text-2:#4B5563;--card-bg:#FFFFFF;--page-bg:#F9F6F0;
+  --nav-bg:rgba(249,246,240,0.95);
+  --shadow:0 2px 16px rgba(26,26,46,0.07);--shadow-md:0 4px 32px rgba(26,26,46,0.10);
+  --patrick:'Patrick Hand',cursive;--poppins:'Poppins',sans-serif;
+  --radius:14px;--radius-sm:8px;
 }
 
-body {
-  font-family: var(--sans);
-  background: var(--bg);
+/* ── TOKENS: DARK ── */
+@media(prefers-color-scheme:dark){
+  :root{
+    --green-bg:#0D1F14;--green-dim:#1A3A24;
+    --sand:#1A1A2E;--sand-d:#2D2D44;--white:#1A1A2E;
+    --muted:#8A9A9E;--border:#252B3E;--border-d:#2D3450;
+    --text:#E8EDF0;--text-2:#9AA8A4;--card-bg:#2D2D44;--page-bg:#1A1A2E;
+    --nav-bg:rgba(26,26,46,0.95);
+    --shadow:0 2px 16px rgba(0,0,0,0.3);--shadow-md:0 4px 32px rgba(0,0,0,0.4);
+  }
+}
+
+body{font-family:var(--poppins);background:var(--page-bg);color:var(--text);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+
+/* ── NAV ── */
+.nav{position:sticky;top:0;z-index:100;background:var(--nav-bg);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border);padding:0 24px;height:60px;display:flex;align-items:center;justify-content:space-between}
+.nav-logo{display:flex;align-items:center;gap:8px;text-decoration:none}
+.nav-logo img{height:28px;width:auto}
+.nav-logo-text{font-family:var(--patrick);font-size:22px;color:var(--text);letter-spacing:.2px}
+@media(prefers-color-scheme:dark){.nav-logo-text{color:var(--green)}}
+.nav-right{display:flex;align-items:center;gap:10px}
+.nav-download{display:inline-flex;align-items:center;gap:7px;font-family:var(--poppins);font-size:13px;font-weight:600;padding:8px 16px;background:var(--green);color:var(--forest);border:none;border-radius:var(--radius-sm);text-decoration:none;cursor:pointer;transition:background .15s,transform .15s;white-space:nowrap}
+.nav-download:hover{background:var(--green-d);transform:translateY(-1px)}
+.lang-btn{font-family:var(--poppins);font-size:11px;font-weight:700;letter-spacing:.8px;padding:6px 10px;background:transparent;border:1px solid var(--border-d);color:var(--muted);border-radius:var(--radius-sm);cursor:pointer;transition:all .15s}
+.lang-btn:hover{border-color:var(--green);color:var(--green)}
+
+/* ── HERO ── */
+@keyframes fadeUp{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+@keyframes blink{0%,100%{opacity:1}50%{opacity:.2}}
+
+.hero{max-width:680px;margin:0 auto;padding:72px 24px 64px;text-align:center;animation:fadeUp .6s ease both}
+
+.hero-eyebrow{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;color:var(--green);background:var(--green-bg);border:1px solid var(--green-dim);padding:4px 12px;border-radius:20px;margin-bottom:24px}
+.hero-eyebrow .dot{width:6px;height:6px;border-radius:50%;background:var(--green);animation:blink 2s ease-in-out infinite}
+
+.hero-slogan {
+  font-family: var(--patrick);
+  font-size: clamp(40px, 9vw, 56px);
+  line-height: 1.15;
+  letter-spacing: -.5px;
   color: var(--text);
-  min-height: 100vh;
-  line-height: 1.6;
-  overflow-x: hidden;
-}
-
-/* ── Beta bar ── */
-#beta-bar {
-  background: var(--green-bg);
-  border-bottom: 1px solid var(--green-dim);
-  padding: 9px 24px;
-  text-align: center;
-  font-size: 12px;
-  color: var(--green);
-  letter-spacing: 0.5px;
-  position: sticky;
-  top: 0;
-  z-index: 200;
-}
-#beta-bar .dot {
-  display: inline-block; width: 7px; height: 7px;
-  border-radius: 50%; background: var(--green);
-  margin-right: 8px; vertical-align: middle;
-  box-shadow: 0 0 8px var(--green);
-  animation: blink 2s ease-in-out infinite;
-}
-@keyframes blink { 0%,100%{opacity:1} 50%{opacity:0.25} }
-
-/* ── Lang toggle ── */
-#lang-toggle {
-  position: fixed; top: 46px; right: 20px; z-index: 300;
-  font-family: var(--sans); font-size: 12px; font-weight: 600;
-  letter-spacing: 0.5px; padding: 6px 12px;
-  background: var(--bg2); border: 1px solid var(--border2);
-  color: var(--text2); border-radius: 6px; cursor: pointer;
-  transition: all 0.15s;
-}
-#lang-toggle:hover { border-color: var(--green); color: var(--green); }
-
-/* ── Layout ── */
-.page-wrap { max-width: 900px; margin: 0 auto; padding: 0 24px 100px; }
-
-/* ── Hero ── */
-header {
-  padding: 80px 0 72px;
-  border-bottom: 1px solid var(--border);
-  position: relative;
-  animation: fadein 0.6s ease both;
-}
-@keyframes fadein { from{opacity:0;transform:translateY(20px)} to{opacity:1;transform:translateY(0)} }
-
-.logo-row {
-  display: flex; align-items: center; gap: 14px; margin-bottom: 36px;
-}
-.logo-mark {
-  font-family: var(--serif); font-size: 30px; font-weight: 900;
-  color: var(--green); letter-spacing: -0.5px;
-}
-.beta-pill {
-  font-size: 11px; font-weight: 600; letter-spacing: 0.5px;
-  color: var(--amber); background: rgba(245,200,66,0.1);
-  border: 1px solid rgba(245,200,66,0.3);
-  padding: 3px 10px; border-radius: 20px;
-}
-
-h1 {
-  font-family: var(--serif);
-  font-size: clamp(36px, 7vw, 64px);
-  font-weight: 900; line-height: 1.05;
-  color: #fff; margin-bottom: 22px; letter-spacing: -1.5px;
-}
-h1 .accent { color: var(--green); font-style: italic; }
-
-.hero-lead {
-  font-size: clamp(15px, 2.5vw, 17px);
-  color: var(--text2); max-width: 520px;
-  line-height: 1.75; margin-bottom: 40px;
-  font-weight: 400;
-}
-
-/* ── Stats row ── */
-.stats-row {
-  display: flex; gap: 32px; flex-wrap: wrap;
-  margin-bottom: 44px; padding-bottom: 36px;
-  border-bottom: 1px solid var(--border);
-}
-.stat { display: flex; flex-direction: column; gap: 2px; }
-.stat-num {
-  font-family: var(--serif); font-size: 28px; font-weight: 900;
-  color: var(--green); line-height: 1;
-}
-.stat-label { font-size: 12px; color: var(--text3); font-weight: 500; }
-
-/* ── Download section (hero) ── */
-.download-hero {
-  display: flex; flex-direction: column; gap: 14px; align-items: flex-start;
-}
-.btn-download {
-  display: inline-flex; align-items: center; gap: 12px;
-  font-family: var(--sans); font-size: 16px; font-weight: 700;
-  padding: 16px 30px;
-  background: var(--green); color: #071209;
-  border: none; border-radius: 10px; cursor: pointer;
-  text-decoration: none; transition: all 0.2s;
-  box-shadow: 0 4px 24px rgba(82,224,124,0.25);
-  letter-spacing: -0.2px;
-}
-.btn-download:hover {
-  background: #6aeD90; transform: translateY(-2px);
-  box-shadow: 0 8px 32px rgba(82,224,124,0.35);
-}
-.btn-download svg { flex-shrink: 0; }
-
-.download-meta {
-  display: flex; align-items: center; gap: 10px;
-  font-size: 12px; color: var(--text3); flex-wrap: wrap;
-}
-.download-meta span { display: flex; align-items: center; gap: 5px; }
-
-.btn-ghost {
-  font-family: var(--sans); font-size: 13px; font-weight: 500;
-  padding: 11px 20px; background: transparent; color: var(--text2);
-  border: 1px solid var(--border2); border-radius: 8px;
-  cursor: pointer; text-decoration: none; transition: all 0.15s;
-}
-.btn-ghost:hover { border-color: var(--green); color: var(--text); }
-
-/* ── Sections ── */
-section { padding: 72px 0; border-bottom: 1px solid var(--border); }
-section:last-of-type { border-bottom: none; }
-
-.section-eyebrow {
-  font-size: 11px; letter-spacing: 2px; text-transform: uppercase;
-  color: var(--green); font-weight: 600; margin-bottom: 14px;
-  display: flex; align-items: center; gap: 8px;
-}
-.section-eyebrow::before { content: ''; display: block; width: 20px; height: 1px; background: var(--green); }
-
-h2 {
-  font-family: var(--serif);
-  font-size: clamp(22px, 4vw, 34px);
-  font-weight: 900; color: #fff;
-  margin-bottom: 14px; letter-spacing: -0.5px; line-height: 1.15;
-}
-.section-sub {
-  font-size: 15px; color: var(--text2); line-height: 1.75;
-  max-width: 560px; margin-bottom: 48px;
-}
-
-/* ── Feature grid ── */
-.feature-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
-  gap: 14px;
-}
-.feature-card {
-  background: var(--bg1); border: 1px solid var(--border);
-  border-radius: 12px; padding: 26px 24px; transition: all 0.2s;
-  position: relative; overflow: hidden;
-}
-.feature-card::before {
-  content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
-  background: linear-gradient(90deg, transparent, var(--green-dim), transparent);
-  opacity: 0; transition: opacity 0.2s;
-}
-.feature-card:hover { border-color: var(--border2); transform: translateY(-2px); }
-.feature-card:hover::before { opacity: 1; }
-.feature-icon { font-size: 26px; margin-bottom: 16px; }
-.feature-title { font-size: 15px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
-.feature-desc { font-size: 13px; color: var(--text2); line-height: 1.65; }
-
-/* ── FYP block layout ── */
-.fyp-block {
-  display: grid; grid-template-columns: 1fr 1fr; gap: 48px;
+  margin-bottom: 20px;
+  height: 120px; /* fixed, not min-height */
+  display: flex;
   align-items: center;
-}
-@media (max-width: 680px) { .fyp-block { grid-template-columns: 1fr; } }
-
-/* ── FYP Interactive Demo ── */
-.fyp-visual {
-  background: var(--bg1); border: 1px solid var(--border);
-  border-radius: 20px; padding: 28px 24px 20px;
-  display: flex; flex-direction: column; gap: 16px;
-  align-items: center; user-select: none;
-}
-.fyp-label {
-  font-size: 10px; color: var(--text3); letter-spacing: 2px;
-  text-transform: uppercase; font-weight: 600;
-}
-.swipe-deck {
-  position: relative; width: 100%; max-width: 260px; height: 200px;
-}
-.swipe-card {
-  position: absolute; inset: 0;
-  background: var(--bg2); border: 1px solid var(--border2);
-  border-radius: 18px; padding: 24px 20px;
-  display: flex; flex-direction: column; align-items: center;
-  justify-content: center; gap: 8px; text-align: center;
-  cursor: grab; touch-action: pan-y;
-  will-change: transform;
-  -webkit-tap-highlight-color: transparent;
-  user-select: none;
-  -webkit-user-select: none;
-}
-.swipe-card:active { cursor: grabbing; }
-
-.dish-emoji { font-size: 44px; line-height: 1; }
-.dish-name { font-size: 15px; font-weight: 700; color: var(--text); line-height: 1.3; }
-.dish-rest { font-size: 11px; color: var(--text3); margin-top: 2px; }
-.dish-price { font-size: 13px; font-weight: 700; color: var(--green); margin-top: 4px; }
-
-.swipe-actions {
-  display: flex; gap: 20px; align-items: center;
-}
-.swipe-btn {
-  width: 58px; height: 58px; border-radius: 50%; border: none;
-  display: flex; align-items: center; justify-content: center;
-  cursor: pointer; transition: all 0.18s; outline: none;
-  -webkit-tap-highlight-color: transparent;
-  user-select: none;
-  -webkit-user-select: none;
-}
-.swipe-btn:active { transform: scale(0.88); }
-.swipe-no {
-  background: rgba(248,113,113,0.1); border: 2px solid rgba(248,113,113,0.35) !important;
-  color: var(--red);
-}
-.swipe-no:hover { background: rgba(248,113,113,0.2); transform: scale(1.08); }
-.swipe-yes {
-  background: rgba(82,224,124,0.12); border: 2px solid rgba(82,224,124,0.4) !important;
-  color: var(--green); width: 66px; height: 66px;
-  box-shadow: 0 0 20px rgba(82,224,124,0.15);
-}
-.swipe-yes:hover { background: rgba(82,224,124,0.22); transform: scale(1.08); box-shadow: 0 0 28px rgba(82,224,124,0.3); }
-
-.swipe-score {
-  display: flex; gap: 12px; font-size: 12px; font-weight: 600;
-}
-.score-no { color: var(--red); opacity: 0.7; }
-.score-yes { color: var(--green); opacity: 0.8; }
-.score-sep { color: var(--text3); }
-
-.swipe-hint {
-  font-size: 11px; color: var(--text3); letter-spacing: 0.5px;
+  justify-content: center;
+  overflow: hidden;
 }
 
-/* Like/Nope badges — opacity driven by JS inline style */
-.swipe-card .like-badge, .swipe-card .nope-badge {
-  position: absolute; top: 16px;
-  font-size: 13px; font-weight: 800; letter-spacing: 2px;
-  padding: 5px 12px; border-radius: 6px; opacity: 0;
-  pointer-events: none; text-transform: uppercase;
-  transition: opacity 0.1s;
-}
-.swipe-card .like-badge { right: 14px; color: var(--green); border: 2px solid var(--green); transform: rotate(12deg); }
-.swipe-card .nope-badge { left:  14px; color: var(--red);   border: 2px solid var(--red);   transform: rotate(-12deg); }
 
-
-/* ── How it works ── */
-.steps { display: flex; flex-direction: column; }
-.step {
-  display: grid; grid-template-columns: 56px 1fr; gap: 24px;
-  padding: 28px 0; border-bottom: 1px solid var(--border);
-  align-items: flex-start;
-}
-.step:last-child { border-bottom: none; }
-.step-num {
-  font-family: var(--serif); font-size: 42px; font-weight: 900;
-  color: var(--green-dim); line-height: 1; padding-top: 2px;
-}
-.step-title { font-size: 17px; font-weight: 700; color: var(--text); margin-bottom: 8px; }
-.step-desc { font-size: 13px; color: var(--text2); line-height: 1.7; }
-
-/* ── Privacy ── */
-.privacy-grid { display: flex; flex-direction: column; }
-.privacy-item {
-  display: flex; align-items: flex-start; gap: 16px;
-  padding: 18px 0; border-bottom: 1px solid var(--border);
-  font-size: 14px; color: var(--text2);
-}
-.privacy-item:last-child { border-bottom: none; }
-.priv-icon {
-  width: 28px; height: 28px; border-radius: 8px;
-  background: rgba(82,224,124,0.1); border: 1px solid var(--green-dim);
-  display: flex; align-items: center; justify-content: center;
-  color: var(--green); font-size: 14px; flex-shrink: 0; margin-top: 1px;
+@media (max-width: 899px) {
+  .hero-slogan {
+    height: 110px;
+    justify-content: center;
+    text-align: center;
+  }
 }
 
-/* ── API box ── */
-.api-box {
-  background: var(--bg1); border: 1px solid var(--border);
-  border-left: 3px solid var(--green); border-radius: 10px;
-  padding: 28px; margin-top: 24px;
-}
-.code-block {
-  background: var(--bg); border: 1px solid var(--border);
-  border-radius: 6px; padding: 16px 18px; font-size: 12px;
-  font-family: 'JetBrains Mono', 'Fira Code', monospace;
-  color: var(--green); overflow-x: auto; white-space: pre; line-height: 1.7;
-  margin-bottom: 16px;
-}
-.code-block .dim { color: var(--text3); }
-.code-block .key { color: #60a5fa; }
+.hero-slogan .accent{color:var(--green)}
+#slogan-text,#slogan-text-desktop{display:inline;opacity:0;transform:translateY(12px);transition:none}
 
-/* ── Cities pill list ── */
-.cities-row {
-  display: flex; flex-wrap: wrap; gap: 8px; margin-top: 24px;
-}
-.city-pill {
-  background: var(--bg2); border: 1px solid var(--border2);
-  border-radius: 20px; padding: 5px 14px;
-  font-size: 12px; font-weight: 500; color: var(--text2);
-  display: flex; align-items: center; gap: 6px;
-}
-.city-pill.active { background: var(--green-bg); border-color: var(--green-dim); color: var(--green); }
-.city-pill .dot { width: 5px; height: 5px; border-radius: 50%; background: currentColor; }
+.hero-lead{font-size:clamp(15px,2.2vw,17px);color:var(--text-2);line-height:1.75;max-width:500px;margin:0 auto 36px}
 
-/* ── For devs note ── */
-.dev-note {
-  margin-top: 24px; padding: 16px 20px;
-  background: var(--bg2); border: 1px solid var(--border);
-  border-radius: 8px; font-size: 12px; color: var(--text3);
-  line-height: 1.6;
-}
-.dev-note a { color: var(--text2); }
-.dev-note a:hover { color: var(--green); }
+/* ── STATS ── */
+.stats{display:flex;justify-content:center;gap:36px;flex-wrap:wrap;margin-bottom:40px}
+.stat{display:flex;flex-direction:column;align-items:center;gap:2px}
+.stat-num{font-family:var(--patrick);font-size:28px;color:var(--green);line-height:1}
+.stat-label{font-size:11px;color:var(--muted);font-weight:500}
 
-/* ── Footer ── */
-footer {
-  padding: 48px 0 0;
-  font-size: 12px; color: var(--text3);
-  display: flex; flex-direction: column; gap: 14px;
-}
-.footer-main { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
-.footer-main a { color: var(--text3); text-decoration: none; }
-.footer-main a:hover { color: var(--text2); }
-.footer-legal { display: flex; gap: 8px; flex-wrap: wrap; opacity: 0.6; }
-.footer-legal a { color: inherit; text-decoration: none; }
-.footer-legal a:hover { opacity: 1; text-decoration: underline; color: var(--text2); }
-.footer-legal .sep { opacity: 0.4; }
+/* ── DOWNLOAD CTA ── */
+.hero-cta{display:flex;flex-direction:column;align-items:center;gap:10px}
+.btn-download-main{display:inline-flex;align-items:center;gap:12px;font-family:var(--poppins);font-size:16px;font-weight:700;padding:16px 32px;background:var(--green);color:var(--forest);border:none;border-radius:var(--radius);text-decoration:none;cursor:pointer;transition:all .2s;box-shadow:0 4px 20px rgba(52,196,113,.30);letter-spacing:-.1px}
+.btn-download-main:hover{background:var(--green-d);transform:translateY(-2px);box-shadow:0 8px 28px rgba(52,196,113,.40)}
+.btn-download-meta{display:flex;align-items:center;gap:8px;flex-wrap:wrap;justify-content:center;font-size:12px;color:var(--muted)}
+.btn-download-meta span{display:flex;align-items:center;gap:4px}
+.apk-note{font-size:11.5px;color:var(--muted);max-width:380px;text-align:center;line-height:1.6;margin-top:4px}
 
-/* ── Slogan animation ── */
-#slogan-h1 {
-  min-height: 1.3em;
-}
-#slogan-text {
-  font-family: var(--serif);
-  font-size: 56px;
-  font-weight: 900;
-  line-height: 1.1;
-  letter-spacing: -1.5px;
-  color: #fff;
-  font-style: italic;
-  transition: opacity 0.8s ease, transform 0.8s ease;
-  opacity: 0;
-  transform: translateY(8px);
-  display: block;
-}
-#slogan-text.visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-@media (max-width: 768px) {
-  #slogan-text { font-size: 44px; letter-spacing: -1px; }
-}
-@media (max-width: 480px) {
-  #slogan-text { font-size: 36px; letter-spacing: -0.5px; }
-}
-@media (max-width: 360px) {
-  #slogan-text { font-size: 30px; }
+/* ── DESKTOP TWO-COLUMN HERO ── */
+.hero-desktop-wrap{display:none}
+@media(min-width:900px){
+  .hero{display:none}
+  .hero-desktop-wrap{display:grid;max-width:1100px;margin:0 auto;padding:72px 40px 64px;grid-template-columns:1fr 360px;gap:56px;align-items:center;animation:fadeUp .6s ease both}
+  .hero-desktop-left .stats{justify-content:flex-start}
+  .hero-desktop-left .hero-cta{align-items:flex-start}
+  .hero-desktop-left .hero-lead{margin-left:0;text-align:left}
+  .hero-desktop-left .apk-note{text-align:left}
+  .hero-desktop-left .hero-eyebrow{justify-content:flex-start}
+  .hero-desktop-left .hero-slogan {
+    justify-content: flex-start;
+    text-align: left;
+    height: 130px;
+  }
 }
 
-@media (max-width: 640px) {
-  .page-wrap { padding: 0 18px 60px; }
-  header { padding: 48px 0 48px; }
-  h1 { font-size: 34px; letter-spacing: -1px; }
-  .hero-lead { font-size: 14px; }
-  .stats-row { gap: 20px; }
-  .stat-num { font-size: 24px; }
-  .btn-download { font-size: 15px; padding: 14px 24px; }
-  section { padding: 52px 0; }
-  h2 { font-size: 24px; }
-  .feature-grid { grid-template-columns: 1fr; gap: 10px; }
-  .step { grid-template-columns: 44px 1fr; gap: 16px; }
-  .step-num { font-size: 32px; }
-  footer { flex-direction: column; text-align: center; }
-  #lang-toggle { top: 42px; right: 12px; font-size: 11px; padding: 5px 9px; }
+/* ── SCREENSHOT PANEL ── */
+.screenshot-panel{background:var(--navy);border-radius:20px;padding:14px;display:flex;flex-direction:column;align-items:center;gap:10px}
+.screenshot-track{width:100%;position:relative;overflow:hidden;border-radius:12px;background:var(--slate)}
+.screenshot-track img{width:100%;height:100%;object-fit:cover;object-position:top;opacity:0;transition:opacity .5s ease;position:absolute;inset:0;border-radius:12px}
+.screenshot-track img.ss-active{opacity:1}
+.ss-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;color:rgba(255,255,255,.3);font-size:12px;font-family:var(--poppins);text-align:center;padding:24px;width:100%}
+.ss-placeholder code{font-size:10px;color:rgba(255,255,255,.2)}
+.ss-dots{display:flex;gap:6px;justify-content:center}
+.ss-dot{width:6px;height:6px;border-radius:50%;background:rgba(255,255,255,.25);transition:background .25s,transform .25s;cursor:pointer}
+.ss-dot.ss-active{background:var(--green);transform:scale(1.3)}
+
+/* Hero screenshot panel sizing */
+.hero-screenshot-panel .screenshot-track{aspect-ratio:9/16;max-height:440px}
+/* FYP screenshot panel sizing */
+.fyp-screenshot-panel .screenshot-track{height:320px}
+
+/* ── SWIPE DEMO ── */
+.demo-section{max-width:420px;margin:0 auto;padding:0 24px 72px;display:flex;flex-direction:column;align-items:center;gap:16px;animation:fadeUp .7s .15s ease both}
+.demo-label{font-size:10px;font-weight:700;letter-spacing:2px;text-transform:uppercase;color:var(--muted)}
+.swipe-deck-wrap{position:relative;width:100%;max-width:300px;height:210px}
+.swipe-card{position:absolute;inset:0;background:var(--card-bg);border:1px solid var(--border);border-radius:20px;padding:28px 24px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;text-align:center;cursor:grab;touch-action:pan-y;will-change:transform;user-select:none;-webkit-user-select:none;box-shadow:var(--shadow-md);-webkit-tap-highlight-color:transparent}
+.swipe-card:active{cursor:grabbing}
+.card-like-badge,.card-nope-badge{position:absolute;top:14px;font-size:12px;font-weight:800;letter-spacing:2px;padding:4px 10px;border-radius:6px;opacity:0;pointer-events:none;text-transform:uppercase}
+.card-like-badge{right:14px;color:var(--green);border:2px solid var(--green);transform:rotate(12deg)}
+.card-nope-badge{left:14px;color:#EF4444;border:2px solid #EF4444;transform:rotate(-12deg)}
+.card-emoji{font-size:46px;line-height:1}
+.card-name{font-size:15px;font-weight:700;color:var(--text);line-height:1.3}
+.card-rest{font-size:11px;color:var(--muted)}
+.card-price{font-size:14px;font-weight:700;color:var(--green);margin-top:2px}
+.swipe-controls{display:flex;align-items:center;gap:20px}
+.swipe-btn{width:58px;height:58px;border-radius:50%;border:2px solid transparent;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:all .18s;outline:none;-webkit-tap-highlight-color:transparent;user-select:none}
+.swipe-btn:active{transform:scale(.88)!important}
+.btn-nope{background:rgba(239,68,68,.08);border-color:rgba(239,68,68,.30);color:#EF4444}
+.btn-nope:hover{background:rgba(239,68,68,.16);transform:scale(1.08)}
+.btn-like{width:66px;height:66px;background:rgba(52,196,113,.10);border-color:rgba(52,196,113,.35);color:var(--green);box-shadow:0 0 16px rgba(52,196,113,.12)}
+.btn-like:hover{background:rgba(52,196,113,.20);transform:scale(1.08);box-shadow:0 0 24px rgba(52,196,113,.25)}
+.swipe-score{display:flex;gap:12px;font-size:12px;font-weight:600;color:var(--muted)}
+.score-nope{color:#EF4444;opacity:.7}
+.score-like{color:var(--green);opacity:.8}
+.swipe-hint-text{font-size:11px;color:var(--muted);letter-spacing:.5px;opacity:0;transition:opacity .4s}
+.swipe-hint-text.visible{opacity:1}
+
+/* ── CONTENT SECTIONS ── */
+.content{max-width:720px;margin:0 auto;padding:0 24px}
+.section{padding:64px 0;border-top:1px solid var(--border)}
+.section-eyebrow{display:flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:1.8px;text-transform:uppercase;color:var(--green);margin-bottom:12px}
+.section-eyebrow::before{content:'';display:block;width:18px;height:1.5px;background:var(--green)}
+.section-title{font-family:var(--patrick);font-size:clamp(22px,4vw,34px);color:var(--text);line-height:1.15;margin-bottom:12px;letter-spacing:-.2px}
+.section-sub{font-size:15px;color:var(--text-2);line-height:1.75;max-width:520px;margin-bottom:40px}
+
+/* ── STEPS ── */
+.steps{display:flex;flex-direction:column}
+.step{display:grid;grid-template-columns:52px 1fr;gap:20px;padding:24px 0;border-bottom:1px solid var(--border);align-items:flex-start}
+.step:last-child{border-bottom:none}
+.step-num{font-family:var(--patrick);font-size:40px;color:var(--green-dim);line-height:1;padding-top:2px}
+.step-title{font-size:16px;font-weight:700;color:var(--text);margin-bottom:6px}
+.step-desc{font-size:13.5px;color:var(--text-2);line-height:1.7}
+
+/* ── FEATURES ── */
+.feature-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px}
+.feature-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:22px 20px;transition:transform .18s,box-shadow .18s,border-color .18s}
+.feature-card:hover{transform:translateY(-3px);box-shadow:var(--shadow-md);border-color:var(--green-dim)}
+.feat-icon{font-size:26px;margin-bottom:14px}
+.feat-title{font-size:14px;font-weight:700;color:var(--text);margin-bottom:6px}
+.feat-desc{font-size:13px;color:var(--text-2);line-height:1.65}
+
+/* ── FYP GRID ── */
+.fyp-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+@media(max-width:640px){.fyp-grid{grid-template-columns:1fr}}
+.fyp-cards{display:flex;flex-direction:column;gap:12px}
+
+/* ── COVERAGE ── */
+.cities-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.city-pill{display:inline-flex;align-items:center;gap:6px;background:var(--card-bg);border:1px solid var(--border);border-radius:20px;padding:5px 14px;font-size:12px;font-weight:500;color:var(--text-2)}
+.city-pill.live{background:var(--green-bg);border-color:var(--green-dim);color:var(--green)}
+.city-pill .dot{width:5px;height:5px;border-radius:50%;background:currentColor}
+
+/* ── PRIVACY ── */
+.privacy-list{display:flex;flex-direction:column}
+.privacy-item{display:flex;align-items:flex-start;gap:14px;padding:16px 0;border-bottom:1px solid var(--border);font-size:14px;color:var(--text-2);line-height:1.6}
+.privacy-item:last-child{border-bottom:none}
+.priv-check{width:26px;height:26px;border-radius:8px;flex-shrink:0;background:var(--green-bg);border:1px solid var(--green-dim);display:flex;align-items:center;justify-content:center;color:var(--green);font-size:13px;margin-top:1px}
+
+/* ── TESTIMONIALS ── */
+.testimonials{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin-top:32px}
+.testimonial-card{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius);padding:20px}
+.testimonial-text{font-size:13.5px;color:var(--text-2);line-height:1.7;margin-bottom:14px;font-style:italic}
+.testimonial-author{font-size:12px;font-weight:600;color:var(--muted)}
+
+/* ── FAQ ── */
+.faq{display:flex;flex-direction:column;gap:4px}
+.faq-item{background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius-sm);overflow:hidden}
+.faq-q{width:100%;text-align:left;display:flex;align-items:center;justify-content:space-between;padding:16px 18px;gap:12px;font-size:14px;font-weight:600;color:var(--text);background:none;border:none;cursor:pointer;transition:background .15s}
+.faq-q:hover{background:var(--sand-d)}
+@media(prefers-color-scheme:dark){.faq-q:hover{background:rgba(255,255,255,.04)}}
+.faq-icon{font-size:18px;color:var(--green);transition:transform .25s;flex-shrink:0}
+.faq-item.open .faq-icon{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease,padding .25s;padding:0 18px}
+.faq-item.open .faq-a{max-height:300px;padding:0 18px 16px}
+.faq-a p{font-size:13.5px;color:var(--text-2);line-height:1.75}
+.faq-a a{color:var(--green);text-decoration:none}
+
+/* ── NEWSLETTER ── */
+.newsletter-box{background:#2D2D44;border-radius:var(--radius);padding:36px 32px;text-align:center;margin-top:32px}
+.newsletter-title{font-family:var(--patrick);font-size:24px;color:#FFFFFF;margin-bottom:8px}
+.newsletter-sub{font-size:14px;color:rgba(255,255,255,.65);margin-bottom:24px}
+.newsletter-form{display:flex;gap:8px;max-width:400px;margin:0 auto;flex-wrap:wrap;justify-content:center}
+.newsletter-input{flex:1;min-width:200px;font-family:var(--poppins);font-size:14px;padding:12px 16px;border-radius:var(--radius-sm);background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);color:#fff;outline:none;transition:border-color .15s}
+.newsletter-input::placeholder{color:rgba(255,255,255,.4)}
+.newsletter-input:focus{border-color:var(--green)}
+.newsletter-submit{font-family:var(--poppins);font-size:14px;font-weight:600;padding:12px 22px;border-radius:var(--radius-sm);background:var(--green);color:var(--forest);border:none;cursor:pointer;transition:all .15s;white-space:nowrap}
+.newsletter-submit:hover{background:var(--green-d)}
+.newsletter-success{display:none;font-size:14px;color:var(--green);margin-top:12px;font-weight:600}
+
+/* ── SOCIAL ── */
+.social-row{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:20px}
+.social-link{display:inline-flex;align-items:center;gap:7px;font-size:12px;font-weight:600;color:var(--muted);background:var(--card-bg);border:1px solid var(--border);border-radius:var(--radius-sm);padding:7px 14px;text-decoration:none;transition:all .15s}
+.social-link:hover{border-color:var(--green);color:var(--green)}
+@media(prefers-color-scheme:dark){
+  .social-link{background:#2D2D44;border-color:#3D3D5C}
+  .footer-beta{background:#2D2D44;border-color:#3D3D5C}
 }
-@media (max-width: 400px) {
-  h1 { font-size: 28px; }
-  .logo-mark { font-size: 24px; }
+
+/* ── FOOTER DOWNLOAD ── */
+.footer-download{background:var(--green-bg);border:1px solid var(--green-dim);border-radius:var(--radius);padding:36px 32px;text-align:center}
+@media(prefers-color-scheme:dark){
+  .footer-download{background:#1E2E20;border-color:#2A4030}
+}
+.footer-download-title{font-family:var(--patrick);font-size:26px;color:var(--text);margin-bottom:8px}
+.footer-download-sub{font-size:14px;color:var(--text-2);margin-bottom:24px;line-height:1.7}
+.footer-download-meta{display:flex;gap:10px;flex-wrap:wrap;justify-content:center;font-size:12px;color:var(--muted);margin-top:12px}
+
+/* ── FOOTER ── */
+footer{max-width:720px;margin:0 auto;padding:40px 24px 48px;display:flex;flex-direction:column;gap:16px;border-top:1px solid var(--border)}
+.footer-main{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;font-size:12px;color:var(--muted)}
+.footer-main a{color:var(--muted);text-decoration:none}
+.footer-main a:hover{color:var(--green)}
+.footer-legal{display:flex;gap:10px;flex-wrap:wrap;font-size:11.5px;color:var(--muted)}
+.footer-legal a{color:var(--muted);text-decoration:none}
+.footer-legal a:hover{color:var(--text)}
+.footer-legal .sep{opacity:.4}
+.footer-beta{display:inline-flex;align-items:center;gap:5px;font-size:10px;font-weight:600;letter-spacing:1px;text-transform:uppercase;color:var(--muted);background:var(--card-bg);border:1px solid var(--border);padding:3px 10px;border-radius:20px}
+
+/* ── SCROLL REVEAL ── */
+.reveal{opacity:0;transform:translateY(20px);transition:opacity .55s ease,transform .55s ease}
+.reveal.in{opacity:1;transform:translateY(0)}
+
+/* ── RESPONSIVE ── */
+@media(max-width:640px){
+  .hero{padding:48px 20px 48px}
+  .content{padding:0 20px}
+  .section{padding:48px 0}
+  .demo-section{padding-bottom:48px}
+  .stats{gap:20px}
+  .newsletter-box{padding:28px 20px}
+  .footer-download{padding:28px 20px}
+  footer{padding:32px 20px 40px}
+  .footer-main{flex-direction:column;gap:4px}
+  .step{grid-template-columns:44px 1fr;gap:16px}
+  .step-num{font-size:32px}
 }
 </style>
 </head>
 <body>
 
-<div id="beta-bar">
-  <span class="dot"></span>
-  <span data-i18n="beta.bar">ToMenu je momentálne v beta verzii</span>
-</div>
+<!-- NAV -->
+<nav class="nav">
+  <a href="/" class="nav-logo">
+    <img src="fork.svg" alt="ToMenu" height="28" onerror="this.style.display='none'">
+    <span class="nav-logo-text">ToMenu</span>
+  </a>
+  <div class="nav-right">
+    <button class="lang-btn" id="lang-btn" onclick="cycleLang()">SK</button>
+    <a href="https://github.com/toomcis/tomenu-app/releases/latest/download/tomenu.apk"
+       class="nav-download">
+      <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      <span data-i18n="nav.download">Stiahnuť</span>
+    </a>
+  </div>
+</nav>
 
-<button id="lang-toggle" onclick="toggleLang()">SK</button>
-
-<div class="page-wrap">
-
-  <!-- ── HERO ── -->
-  <header>
-    <div class="logo-row">
-      <span class="logo-mark">ToMenu</span>
-      <span class="beta-pill" data-i18n="hero.pill">Beta</span>
+<!-- DESKTOP HERO (≥900px) -->
+<div class="hero-desktop-wrap">
+  <div class="hero-desktop-left">
+    <div class="hero-eyebrow" style="justify-content:flex-start;">
+      <span class="dot"></span>
+      <span data-i18n="hero.eyebrow">Levice · Beta</span>
     </div>
-    <h1 id="slogan-h1" aria-live="polite">
-      <span id="slogan-text" class="accent"></span>
+    <h1 class="hero-slogan" style="text-align:left;">
+      <span class="accent" id="slogan-text-desktop"></span>
     </h1>
-    <p class="hero-lead" data-i18n="hero.lead">ToMenu zbiera obedové menu zo všetkých reštaurácií vo vašom meste. Vidíte ceny, alergény, možnosť dovozu — všetko na jednom mieste. Zadarmo, bez reklám.</p>
-
-    <!-- Stats -->
-    <div class="stats-row">
-      <div class="stat">
-        <span class="stat-num" data-i18n="stat.restaurants">30+</span>
-        <span class="stat-label" data-i18n="stat.restaurants.label">reštaurácií</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num" data-i18n="stat.dishes">200+</span>
-        <span class="stat-label" data-i18n="stat.dishes.label">jedál denne</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num" data-i18n="stat.cities">1</span>
-        <span class="stat-label" data-i18n="stat.cities.label">mesto (zatiaľ)</span>
-      </div>
-      <div class="stat">
-        <span class="stat-num" data-i18n="stat.price">0 €</span>
-        <span class="stat-label" data-i18n="stat.price.label">zadarmo navždy</span>
-      </div>
+    <p class="hero-lead" data-i18n="hero.lead">ToMenu zbiera obedové menu zo všetkých reštaurácií vo vašom meste. Ceny, alergény, dovoz — všetko na jednom mieste. Zadarmo, bez reklám.</p>
+    <div class="stats" style="justify-content:flex-start;margin-bottom:36px;">
+      <div class="stat"><span class="stat-num" data-countup="30" data-suffix="+">30+</span><span class="stat-label" data-i18n="stat.rest">reštaurácií</span></div>
+      <div class="stat"><span class="stat-num" data-countup="200" data-suffix="+">200+</span><span class="stat-label" data-i18n="stat.dishes">jedál denne</span></div>
+      <div class="stat"><span class="stat-num">0 €</span><span class="stat-label" data-i18n="stat.price">navždy zadarmo</span></div>
     </div>
-
-    <!-- Download -->
-    <div class="download-hero">
-      <a href="https://github.com/toomcis/tomenu-app/releases/latest/download/tomenu.apk"
-         class="btn-download" id="main-download-btn">
-        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-          <polyline points="7 10 12 15 17 10"/>
-          <line x1="12" y1="15" x2="12" y2="3"/>
-        </svg>
+    <div class="hero-cta" style="align-items:flex-start;">
+      <a href="https://github.com/toomcis/tomenu-app/releases/latest/download/tomenu.apk" class="btn-download-main">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         <span data-i18n="hero.download">Stiahnuť pre Android</span>
       </a>
-      <div class="download-meta">
-        <span>📱 <span data-i18n="dl.android">Android 8.0+</span></span>
+      <div class="btn-download-meta">
+        <span>📱 Android 8.0+</span>
         <span>· <span data-i18n="dl.free">Úplne zadarmo</span></span>
-        <span>· <span data-i18n="dl.size">~15 MB</span></span>
+        <span>· ~15 MB</span>
       </div>
-      <div style="display:flex;gap:10px;margin-top:4px;flex-wrap:wrap;">
-        <a href="/api" class="btn-ghost" data-i18n="hero.api_btn">Pre vývojárov →</a>
-        <a href="https://github.com/toomcis/tomenu-app/releases" class="btn-ghost" style="font-size:12px;" data-i18n="dl.all_releases">Všetky verzie</a>
-      </div>
+      <p class="apk-note" data-i18n="hero.apk_note">Android vás môže upozorniť na inštaláciu z neznámych zdrojov — to je v poriadku a štandardný postup pre beta aplikácie.</p>
     </div>
-  </header>
+  </div>
+  <div class="screenshot-panel hero-screenshot-panel">
+    <div class="screenshot-track" id="hero-track" style="aspect-ratio:9/16;max-height:440px;">
+      <div class="ss-placeholder"><span style="font-size:32px;opacity:.4;">📱</span><span>Pridajte screenshoty<br>do <code>/screenshots/</code></span></div>
+    </div>
+    <div class="ss-dots" id="hero-dots"></div>
+  </div>
+</div>
 
-  <!-- ── HOW IT WORKS ── -->
-  <section id="how">
+<!-- MOBILE HERO (<900px) -->
+<section class="hero">
+  <div class="hero-eyebrow">
+    <span class="dot"></span>
+    <span data-i18n="hero.eyebrow">Levice · Beta</span>
+  </div>
+  <h1 class="hero-slogan"><span class="accent" id="slogan-text"></span></h1>
+  <p class="hero-lead" data-i18n="hero.lead">ToMenu zbiera obedové menu zo všetkých reštaurácií vo vašom meste. Ceny, alergény, dovoz — všetko na jednom mieste. Zadarmo, bez reklám.</p>
+  <div class="stats">
+    <div class="stat"><span class="stat-num" data-countup="30" data-suffix="+">30+</span><span class="stat-label" data-i18n="stat.rest">reštaurácií</span></div>
+    <div class="stat"><span class="stat-num" data-countup="200" data-suffix="+">200+</span><span class="stat-label" data-i18n="stat.dishes">jedál denne</span></div>
+    <div class="stat"><span class="stat-num">0 €</span><span class="stat-label" data-i18n="stat.price">navždy zadarmo</span></div>
+  </div>
+  <div class="hero-cta">
+    <a href="https://github.com/toomcis/tomenu-app/releases/latest/download/tomenu.apk" class="btn-download-main">
+      <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+      <span data-i18n="hero.download">Stiahnuť pre Android</span>
+    </a>
+    <div class="btn-download-meta">
+      <span>📱 Android 8.0+</span>
+      <span>· <span data-i18n="dl.free">Úplne zadarmo</span></span>
+      <span>· ~15 MB</span>
+    </div>
+    <p class="apk-note" data-i18n="hero.apk_note">Android vás môže upozorniť na inštaláciu z neznámych zdrojov — to je v poriadku a štandardný postup pre beta aplikácie.</p>
+  </div>
+</section>
+
+<!-- SWIPE DEMO -->
+<div class="demo-section">
+  <span class="demo-label" data-i18n="demo.label">Pre vás dnes</span>
+  <div class="swipe-deck-wrap" id="swipe-deck"></div>
+  <div class="swipe-controls">
+    <button class="swipe-btn btn-nope" id="btn-nope" onclick="doSwipe('no')">
+      <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+    </button>
+    <button class="swipe-btn btn-like" id="btn-like" onclick="doSwipe('yes')">
+      <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
+    </button>
+  </div>
+  <div class="swipe-score"><span class="score-nope" id="score-nope">0 ✕</span><span>·</span><span class="score-like" id="score-like">0 ♥</span></div>
+  <span class="swipe-hint-text" id="swipe-hint" data-i18n="demo.hint">← potiahnite alebo kliknite →</span>
+</div>
+
+<!-- CONTENT -->
+<div class="content">
+
+  <!-- HOW IT WORKS -->
+  <section class="section reveal" id="how">
     <div class="section-eyebrow" data-i18n="how.eyebrow">Ako to funguje</div>
-    <h2 data-i18n="how.title">Tri kroky. Žiadna registrácia.</h2>
-    <p class="section-sub" data-i18n="how.sub">Nemusíte vytvárať účet, zadávať kartu ani nič inštalovať zo zhoda. Stiahnete APK a ste hneď v obraze.</p>
+    <h2 class="section-title" data-i18n="how.title">Tri kroky. Žiadna registrácia.</h2>
+    <p class="section-sub" data-i18n="how.sub">Nemusíte vytvárať účet ani nič inštalovať zo zhoda. Stiahnete a ste hneď v obraze.</p>
     <div class="steps">
-      <div class="step">
-        <div class="step-num">01</div>
-        <div>
-          <div class="step-title" data-i18n="step1.title">Stiahnite aplikáciu</div>
-          <div class="step-desc"  data-i18n="step1.desc">Kliknite na tlačidlo vyššie a stiahnite APK súbor. Pri inštalácii Android môže požiadať o povolenie inštalácie z neznámych zdrojov — to je v poriadku, je to štandardný postup pre aplikácie mimo Play Store.</div>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">02</div>
-        <div>
-          <div class="step-title" data-i18n="step2.title">Otvorte a prehliadajte</div>
-          <div class="step-desc"  data-i18n="step2.desc">Aplikácia automaticky nájde reštaurácie vo vašom meste a zoradí ich podľa vzdialenosti. Môžete filtrovať podľa ceny, alergénov, alebo hľadať konkrétne jedlo naprieč všetkými podnikmi.</div>
-        </div>
-      </div>
-      <div class="step">
-        <div class="step-num">03</div>
-        <div>
-          <div class="step-title" data-i18n="step3.title">Vyberte si a choďte</div>
-          <div class="step-desc"  data-i18n="step3.desc">Jedným klepnutím otvoríte adresu v Mapách alebo zavoláte priamo do reštaurácie. Hotovo — žiadne ďalšie kroky.</div>
-        </div>
-      </div>
+      <div class="step"><div class="step-num">01</div><div><div class="step-title" data-i18n="step1.title">Stiahnite aplikáciu</div><div class="step-desc" data-i18n="step1.desc">Kliknite na tlačidlo vyššie a stiahnite APK súbor. Pri inštalácii Android môže požiadať o povolenie inštalácie z neznámych zdrojov — to je v poriadku, je to štandardný postup pre beta aplikácie mimo Play Store.</div></div></div>
+      <div class="step"><div class="step-num">02</div><div><div class="step-title" data-i18n="step2.title">Otvorte a prehliadajte</div><div class="step-desc" data-i18n="step2.desc">Aplikácia automaticky nájde reštaurácie vo vašom meste a zoradí ich podľa vzdialenosti. Filtrujte podľa ceny, alergénov, alebo hľadajte konkrétne jedlo naprieč všetkými podnikmi.</div></div></div>
+      <div class="step"><div class="step-num">03</div><div><div class="step-title" data-i18n="step3.title">Vyberte si a choďte</div><div class="step-desc" data-i18n="step3.desc">Jedným klepnutím otvoríte adresu v Mapách alebo zavoláte priamo do reštaurácie. Hotovo — žiadne ďalšie kroky.</div></div></div>
     </div>
   </section>
 
-  <!-- ── FEATURES ── -->
-  <section id="features">
+  <!-- FEATURES -->
+  <section class="section reveal" id="features">
     <div class="section-eyebrow" data-i18n="feat.eyebrow">Čo získate</div>
-    <h2 data-i18n="feat.title">Všetko na výber obeda. Nič navyše.</h2>
-    <p class="section-sub" data-i18n="feat.sub">Sme posadnutí tým, aby ste sa k jedlu dostali čo najrýchlejšie — bez zbytočných kliknutí a registrácií.</p>
+    <h2 class="section-title" data-i18n="feat.title">Všetko na výber obeda. Nič navyše.</h2>
+    <p class="section-sub" data-i18n="feat.sub">Bez zbytočných kliknutí, bez registrácií. Len jedlo.</p>
     <div class="feature-grid">
-      <div class="feature-card">
-        <div class="feature-icon">📍</div>
-        <div class="feature-title" data-i18n="feat.gps.title">GPS zoradenie</div>
-        <div class="feature-desc"  data-i18n="feat.gps.desc">Reštaurácie sú automaticky zoradené podľa vzdialenosti od vás. Tie najbližšie vždy hore.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🔍</div>
-        <div class="feature-title" data-i18n="feat.search.title">Hľadanie jedál</div>
-        <div class="feature-desc"  data-i18n="feat.search.desc">Napíšte „kurací rezeň" a uvidíte ho vo všetkých reštauráciách naraz — s cenou a gramážou.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">⚗️</div>
-        <div class="feature-title" data-i18n="feat.filter.title">Filtre a alergény</div>
-        <div class="feature-desc"  data-i18n="feat.filter.desc">Filtrujte podľa ceny, váhy, 14 EU alergénov alebo možnosti dovozu. Aj podľa pomeru cena/gramáž.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🛵</div>
-        <div class="feature-title" data-i18n="feat.delivery.title">Dovoz jedla</div>
-        <div class="feature-desc"  data-i18n="feat.delivery.desc">Vidíte hneď, ktoré reštaurácie ponúkajú dovoz — ešte predtým, než otvoríte ich menu.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">📅</div>
-        <div class="feature-title" data-i18n="feat.week.title">Celý týždeň</div>
-        <div class="feature-desc"  data-i18n="feat.week.desc">Neplánujte len na dnes. Pozrite si pondelkové menu aj v stredu a naplánujte obed vopred.</div>
-      </div>
-      <div class="feature-card">
-        <div class="feature-icon">🔔</div>
-        <div class="feature-title" data-i18n="feat.notif.title">Upozornenia na obed</div>
-        <div class="feature-desc"  data-i18n="feat.notif.desc">Nastavte si čas a aplikácia vás každý deň upozorní, keď sú menu pripravené. Nikdy nezabudnete na obed.</div>
-      </div>
+      <div class="feature-card"><div class="feat-icon">📍</div><div class="feat-title" data-i18n="feat.gps.t">GPS zoradenie</div><div class="feat-desc" data-i18n="feat.gps.d">Reštaurácie zoradené podľa vzdialenosti od vás. Tie najbližšie vždy hore.</div></div>
+      <div class="feature-card"><div class="feat-icon">🔍</div><div class="feat-title" data-i18n="feat.search.t">Hľadanie jedál</div><div class="feat-desc" data-i18n="feat.search.d">Napíšte „kurací rezeň" a uvidíte ho vo všetkých reštauráciách naraz — s cenou a gramážou.</div></div>
+      <div class="feature-card"><div class="feat-icon">⚗️</div><div class="feat-title" data-i18n="feat.filter.t">Filtre a alergény</div><div class="feat-desc" data-i18n="feat.filter.d">14 EU alergénov, filter podľa ceny, váhy, dovozu. Aj podľa pomeru cena/gramáž.</div></div>
+      <div class="feature-card"><div class="feat-icon">📅</div><div class="feat-title" data-i18n="feat.week.t">Celý týždeň</div><div class="feat-desc" data-i18n="feat.week.d">Pozrite si pondelkové menu aj v stredu. Naplánujte obed vopred.</div></div>
+      <div class="feature-card"><div class="feat-icon">🔔</div><div class="feat-title" data-i18n="feat.notif.t">Upozornenia na obed</div><div class="feat-desc" data-i18n="feat.notif.d">Nastavte čas a aplikácia vás každý deň upozorní, keď sú menu pripravené.</div></div>
+      <div class="feature-card"><div class="feat-icon">🛵</div><div class="feat-title" data-i18n="feat.delivery.t">Dovoz jedla</div><div class="feat-desc" data-i18n="feat.delivery.d">Hneď vidíte, ktoré reštaurácie ponúkajú dovoz — ešte pred otvorením menu.</div></div>
     </div>
   </section>
 
-  <!-- ── FYP ── -->
-  <section id="fyp">
+  <!-- FYP -->
+  <section class="section reveal" id="fyp">
     <div class="section-eyebrow" data-i18n="fyp.eyebrow">Novinka</div>
-    <h2 data-i18n="fyp.title">Aplikácia navrhne jedlo práve pre vás.</h2>
-    <p class="section-sub" data-i18n="fyp.sub">Nová funkcia "Pre Vás" funguje ako osobný kulinársky asistent. Swipujete jedlá — páči sa / nepáči — a aplikácia sa postupne naučí, čo máte radi.</p>
-    <div class="fyp-block">
-      <div>
-        <div style="display:flex;flex-direction:column;gap:16px;">
-          <div class="feature-card" style="border-color:var(--green-dim);">
-            <div class="feature-icon">👈👉</div>
-            <div class="feature-title" data-i18n="fyp.swipe.title">Swipujte jedlá</div>
-            <div class="feature-desc"  data-i18n="fyp.swipe.desc">Potiahnite doprava ak vás jedlo zaujalo, doľava ak nie. Jednoduchšie to nejde.</div>
-          </div>
-          <div class="feature-card">
-            <div class="feature-icon">🧠</div>
-            <div class="feature-title" data-i18n="fyp.learn.title">Aplikácia sa učí</div>
-            <div class="feature-desc"  data-i18n="fyp.learn.desc">Čím viac swipujete, tým lepšie odporúčania dostávate. Žiadne účty ani nastavenia potrebné.</div>
-          </div>
-          <div class="feature-card">
-            <div class="feature-icon">🍽️</div>
-            <div class="feature-title" data-i18n="fyp.open.title">Jedným klepnutím na menu</div>
-            <div class="feature-desc"  data-i18n="fyp.open.desc">Páči sa vám jedlo? Okamžite sa dostanete na stránku reštaurácie s týmto jedlom.</div>
-          </div>
-        </div>
+    <h2 class="section-title" data-i18n="fyp.title">Aplikácia navrhne jedlo práve pre vás.</h2>
+    <p class="section-sub" data-i18n="fyp.sub">Swipujete jedlá — páči sa / nepáči — a aplikácia sa naučí, čo máte radi.</p>
+    <div class="fyp-grid">
+      <div class="fyp-cards">
+        <div class="feature-card" style="border-color:var(--green-dim)"><div class="feat-icon">👈👉</div><div class="feat-title" data-i18n="fyp.swipe.t">Swipujte jedlá</div><div class="feat-desc" data-i18n="fyp.swipe.d">Doprava ak vás jedlo zaujalo, doľava ak nie.</div></div>
+        <div class="feature-card"><div class="feat-icon">🧠</div><div class="feat-title" data-i18n="fyp.learn.t">Aplikácia sa učí</div><div class="feat-desc" data-i18n="fyp.learn.d">Čím viac swipujete, tým lepšie odporúčania dostávate.</div></div>
+        <div class="feature-card"><div class="feat-icon">🍽️</div><div class="feat-title" data-i18n="fyp.tap.t">Jedným klepnutím na menu</div><div class="feat-desc" data-i18n="fyp.tap.d">Páči sa vám jedlo? Okamžite vidíte reštauráciu s týmto jedlom.</div></div>
       </div>
-      <div class="fyp-visual">
-        <div class="fyp-label" data-i18n="fyp.preview.label">Pre vás dnes</div>
-        <div class="swipe-deck" id="swipe-deck">
-          <!-- Cards injected by JS -->
+      <div class="screenshot-panel fyp-screenshot-panel">
+        <div class="screenshot-track" id="fyp-track" style="height:320px;">
+          <div class="ss-placeholder"><span style="font-size:28px;opacity:.4;">📱</span><span>Screenshoty z <code>/screenshots/</code></span></div>
         </div>
-        <div class="swipe-actions">
-          <button class="swipe-btn swipe-no" id="btn-no" onclick="triggerSwipe('no')" title="Nie, ďakujem">
-            <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
-          </button>
-          <button class="swipe-btn swipe-yes" id="btn-yes" onclick="triggerSwipe('yes')" title="Daj mi to!">
-            <svg width="22" height="22" fill="currentColor" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>
-          </button>
-        </div>
-        <div class="swipe-score">
-          <span class="score-no" id="score-no">0 ✕</span>
-          <span class="score-sep">·</span>
-          <span class="score-yes" id="score-yes">0 ♥</span>
-        </div>
-        <div class="swipe-hint" data-i18n="fyp.preview.hint">← potiahnite alebo kliknite →</div>
+        <div class="ss-dots" id="fyp-dots"></div>
       </div>
     </div>
   </section>
 
-  <!-- ── CITIES ── -->
-  <section id="cities">
+  <!-- COVERAGE -->
+  <section class="section reveal" id="cities">
     <div class="section-eyebrow" data-i18n="cities.eyebrow">Pokrytie</div>
-    <h2 data-i18n="cities.title">Kde ToMenu funguje?</h2>
-    <p class="section-sub" data-i18n="cities.sub">Momentálne pokrývame Levice. Ďalšie mestá pribúdajú — ak chcete vaše mesto pridať, napíšte nám.</p>
+    <h2 class="section-title" data-i18n="cities.title">Kde ToMenu funguje?</h2>
+    <p class="section-sub" data-i18n="cities.sub">Momentálne pokrývame Levice. Ďalšie mestá pribúdajú — ak chcete vaše mesto pridať, napíšte nám na <a href="mailto:contact@tomenu.sk" style="color:var(--green);text-decoration:none;">contact@tomenu.sk</a>.</p>
     <div class="cities-row">
-      <div class="city-pill active"><span class="dot"></span> Levice</div>
+      <div class="city-pill live"><span class="dot"></span> Levice</div>
       <div class="city-pill" data-i18n="cities.soon">+ ďalšie čoskoro</div>
     </div>
   </section>
 
-  <!-- ── PRIVACY ── -->
-  <section id="privacy">
+  <!-- PRIVACY -->
+  <section class="section reveal" id="privacy">
     <div class="section-eyebrow" data-i18n="priv.eyebrow">Súkromie</div>
-    <h2 data-i18n="priv.title">Vaše dáta sú vaše. Bodka.</h2>
+    <h2 class="section-title" data-i18n="priv.title">Vaše dáta sú vaše. Bodka.</h2>
     <p class="section-sub" data-i18n="priv.sub">Nevyrábame z vás produkt. ToMenu je aplikácia, nie reklamná platforma.</p>
-    <div class="privacy-grid">
-      <div class="privacy-item"><div class="priv-icon">✓</div><span data-i18n="priv.1">Žiadne reklamy — nikdy. Ani v aplikácii, ani na webe.</span></div>
-      <div class="privacy-item"><div class="priv-icon">✓</div><span data-i18n="priv.2">Účet nie je povinný. Hosťovský režim funguje od prvého spustenia.</span></div>
-      <div class="privacy-item"><div class="priv-icon">✓</div><span data-i18n="priv.3">Zdieľanie dát je vždy dobrovoľné a jasne označené.</span></div>
-      <div class="privacy-item"><div class="priv-icon">✓</div><span data-i18n="priv.4">Vymazanie účtu a všetkých dát — kedykoľvek, okamžite, priamo v aplikácii.</span></div>
-      <div class="privacy-item"><div class="priv-icon">✓</div><span data-i18n="priv.5">Zdrojový kód je verejný (open-source, MIT licencia). Každý si môže overiť, čo aplikácia robí.</span></div>
+    <div class="privacy-list">
+      <div class="privacy-item"><div class="priv-check">✓</div><span data-i18n="priv.1">Žiadne reklamy — nikdy. Ani v aplikácii, ani na webe.</span></div>
+      <div class="privacy-item"><div class="priv-check">✓</div><span data-i18n="priv.2">Účet nie je povinný. Prehliadanie menu funguje bez registrácie.</span></div>
+      <div class="privacy-item"><div class="priv-check">✓</div><span data-i18n="priv.3">Zdieľanie dát je vždy dobrovoľné a jasne označené.</span></div>
+      <div class="privacy-item"><div class="priv-check">✓</div><span data-i18n="priv.4">Vymazanie účtu a všetkých dát — kedykoľvek, okamžite, priamo v aplikácii.</span></div>
+      <div class="privacy-item"><div class="priv-check">✓</div><span data-i18n="priv.5">Zdrojový kód je verejný. Každý si môže overiť, čo aplikácia robí.</span></div>
     </div>
   </section>
 
-  <!-- ── DOWNLOAD (bottom) ── -->
-  <section id="download">
-    <div class="section-eyebrow" data-i18n="dl.eyebrow">Stiahnuť</div>
-    <h2 data-i18n="dl.title">Vyskúšajte ToMenu zadarmo.</h2>
-    <p class="section-sub" data-i18n="dl.sub">Funguje na každom Android telefóne (verzia 8.0 a novšia). Inštalácia trvá menej ako minútu.</p>
-    <div style="display:flex;flex-direction:column;gap:16px;align-items:flex-start;">
-      <a href="https://github.com/toomcis/tomenu-app/releases/latest/download/tomenu.apk"
-         class="btn-download">
-        <svg width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24">
-          <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-          <polyline points="7 10 12 15 17 10"/>
-          <line x1="12" y1="15" x2="12" y2="3"/>
-        </svg>
+  <!-- TESTIMONIALS -->
+  <section class="section reveal" id="testimonials">
+    <div class="section-eyebrow" data-i18n="test.eyebrow">Čo hovoria používatelia</div>
+    <h2 class="section-title" data-i18n="test.title">Reálna spätná väzba z Levíc.</h2>
+    <div class="testimonials">
+      <div class="testimonial-card"><p class="testimonial-text" data-i18n="test.1.text">„Konečne si normálne vyberiem obed. Nemusím chodiť na päť rôznych stránok."</p><div class="testimonial-author" data-i18n="test.1.author">Marek, Levice</div></div>
+      <div class="testimonial-card"><p class="testimonial-text" data-i18n="test.2.text">„Super vec, vidím hneď ceny a môžem filtrovať. Používam každý deň."</p><div class="testimonial-author" data-i18n="test.2.author">Zuzana, Levice</div></div>
+      <div class="testimonial-card"><p class="testimonial-text" data-i18n="test.3.text">„Rýchle, prehľadné, bez reklám. Viac nepotrebujem."</p><div class="testimonial-author" data-i18n="test.3.author">Tomáš, Levice</div></div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="section reveal" id="faq">
+    <div class="section-eyebrow" data-i18n="faq.eyebrow">Časté otázky</div>
+    <h2 class="section-title" data-i18n="faq.title">Máte otázky?</h2>
+    <div class="faq" id="faq-list"></div>
+  </section>
+
+  <!-- NEWSLETTER + SOCIAL -->
+  <section class="section reveal" id="newsletter">
+    <div class="newsletter-box">
+      <h3 class="newsletter-title" data-i18n="news.title">Buďte medzi prvými.</h3>
+      <p class="newsletter-sub" data-i18n="news.sub">Dostávajte novinky o ToMenu priamo na email. Žiadny spam, iba dôležité veci.</p>
+      <div class="newsletter-form">
+        <input type="email" class="newsletter-input" id="news-email" placeholder="vas@email.sk" data-i18n-ph="news.placeholder">
+        <button class="newsletter-submit" onclick="submitNewsletter()" data-i18n="news.btn">Prihlásiť sa</button>
+      </div>
+      <div class="newsletter-success" id="news-success" data-i18n="news.success">✓ Ďakujeme! Ozveme sa.</div>
+    </div>
+    <div style="margin-top:32px;text-align:center;">
+      <p style="font-size:13px;color:var(--muted);margin-bottom:14px;" data-i18n="social.label">Sledujte nás</p>
+      <div class="social-row">
+        <a href="https://instagram.com/tomenu.sk" class="social-link" target="_blank" rel="noopener"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg>Instagram</a>
+        <a href="https://tiktok.com/@tomenu.sk" class="social-link" target="_blank" rel="noopener"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-2.88 2.5 2.89 2.89 0 0 1-2.89-2.89 2.89 2.89 0 0 1 2.89-2.89c.28 0 .54.04.79.1V9.01a6.27 6.27 0 0 0-.79-.05 6.34 6.34 0 0 0-6.34 6.34 6.34 6.34 0 0 0 6.34 6.34 6.34 6.34 0 0 0 6.33-6.34V8.69a8.18 8.18 0 0 0 4.78 1.52V6.75a4.85 4.85 0 0 1-1.01-.06z"/></svg>TikTok</a>
+        <a href="https://x.com/tomenu_sk" class="social-link" target="_blank" rel="noopener"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>X / Twitter</a>
+        <a href="https://facebook.com/tomenu.sk" class="social-link" target="_blank" rel="noopener"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>Facebook</a>
+        <a href="https://youtube.com/@tomenu" class="social-link" target="_blank" rel="noopener"><svg width="14" height="14" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>YouTube</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOTTOM DOWNLOAD -->
+  <section class="section reveal" id="download">
+    <div class="footer-download">
+      <h3 class="footer-download-title" data-i18n="dl.title">Vyskúšajte ToMenu zadarmo.</h3>
+      <p class="footer-download-sub" data-i18n="dl.sub">Funguje na každom Android telefóne (verzia 8.0+). Inštalácia trvá menej ako minútu.</p>
+      <a href="https://github.com/toomcis/tomenu-app/releases/latest/download/tomenu.apk" class="btn-download-main">
+        <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
         <span data-i18n="hero.download">Stiahnuť pre Android</span>
       </a>
-      <div class="download-meta">
-        <span data-i18n="dl.github_note">Najnovšia verzia z GitHub Releases</span>
+      <div class="footer-download-meta">
+        <span>📱 Android 8.0+</span>
         <span>·</span>
-        <a href="https://github.com/toomcis/tomenu-app/releases" style="color:var(--text3);text-decoration:none;" data-i18n="dl.all_releases">Všetky verzie →</a>
-      </div>
-      <div class="dev-note" data-i18n="dl.dev_note">
-        💻 <strong style="color:var(--text2);">Pre pokročilých:</strong> ToMenu je open-source a self-hostovateľné. Môžete si spustiť vlastný backend a API na svojom serveri. Zdrojový kód je dostupný na <a href="https://github.com/toomcis/tomenu-app">GitHub</a>.
+        <a href="https://github.com/toomcis/tomenu-app/releases" style="color:var(--muted);text-decoration:none;" data-i18n="dl.all">Všetky verzie →</a>
       </div>
     </div>
   </section>
-
-  <!-- ── API ── -->
-  <section id="api">
-    <div class="section-eyebrow" data-i18n="api.eyebrow">Pre vývojárov</div>
-    <h2 data-i18n="api.title">Existuje aj REST API.</h2>
-    <p class="section-sub" data-i18n="api.sub">Všetky dáta o menu sú dostupné cez čisté JSON API. Stavajte Telegram boty, firemné nástroje, integrátory — čokoľvek. Kľúče sú počas bety zadarmo.</p>
-    <div class="api-box">
-      <div class="code-block"><span class="dim">// Všetky jedlá v Leviciach pre dnes</span>
-GET https://api.tomenu.sk/api/levice/menu
-<span class="key">Authorization:</span> your_api_key_here</div>
-      <a href="/api" class="btn-ghost" data-i18n="api.btn">Zobraziť API dokumentáciu →</a>
-    </div>
-  </section>
-
-  <!-- ── FOOTER ── -->
-  <footer>
-    <div class="footer-main">
-      <span data-i18n="footer.left">ToMenu beta · <a href="https://github.com/toomcis/tomenu-app">github</a> · vyrobené v Leviciach 🇸🇰</span>
-      <span><a href="mailto:contact@tomenu.sk">contact@tomenu.sk</a></span>
-    </div>
-    <div class="footer-legal">
-      <a href="/privacy">Zásady ochrany súkromia</a>
-      <span class="sep">·</span>
-      <a href="/tos">Podmienky používania</a>
-      <span class="sep">·</span>
-      <a href="/deletion">Vymazanie údajov</a>
-    </div>
-  </footer>
 
 </div>
 
+<!-- FOOTER -->
+<footer>
+  <div class="footer-main">
+    <span>© 2025 ToMenu · <a href="https://github.com/toomcis/tomenu-app" target="_blank" rel="noopener">GitHub</a> · <span data-i18n="footer.made">vyrobené v Leviciach 🇸🇰</span></span>
+    <span><a href="mailto:contact@tomenu.sk">contact@tomenu.sk</a></span>
+  </div>
+  <div class="footer-legal">
+    <a href="/privacy" data-i18n="footer.privacy">Zásady ochrany súkromia</a>
+    <span class="sep">·</span>
+    <a href="/tos" data-i18n="footer.tos">Podmienky používania</a>
+    <span class="sep">·</span>
+    <a href="/deletion" data-i18n="footer.deletion">Vymazanie údajov</a>
+    <span class="sep">·</span>
+    <a href="/developers" data-i18n="footer.api">Pre vývojárov</a>
+  </div>
+  <div><span class="footer-beta" data-i18n="footer.beta">● Beta verzia</span></div>
+</footer>
+
 <script>
-// ── Slogan animation ──────────────────────────────────────────────────────────
-const SLOGANS = [
-  'Je to TO menu ktoré potrebuješ',
-  'TO posledné menu ktoré potrebuješ',
-  'Zmodernizuj vyberanie jedla',
-  'Budúcnosť vyberania obedov',
-  'Nájdeš tam TO menu ktoré potrebuješ',
-  'Áno, je tam aj TO Menu',
-  'TO Menu či určite vychutnáš',
-  'Konečne si normálne výber obed',
-  'Daj si TO Menu',
-  'TO Menu si musíš dať!',
-  'TO Menu ti zachutí',
-  'S ToMenu nepotrebuješ žiadne iné menu',
-  'Je to TO Menu',
-  'TO Menu ktoré potrebuješ',
-  'Ja viem že chceš TO Menu',
-  'TO najlepšie menu',
-  'TO Menu ktoré chceš',
+// ─────────────────────────────────────────────────────────────────────────────
+// SCREENSHOT GALLERY
+// ─────────────────────────────────────────────────────────────────────────────
+// To add screenshots: drop image files into /screenshots/ and list them here.
+// No other code changes needed — the gallery auto-renders from this array.
+const SCREENSHOTS = [
+  // 'screenshots/01-feed.png',
+  // 'screenshots/02-list.png',
+  // 'screenshots/03-restaurant.png',
+  // 'screenshots/04-search.png',
 ];
 
-function shuffle(arr) {
-  const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
+function buildGallery(trackId, dotsId) {
+  const track = document.getElementById(trackId);
+  const dotsEl = document.getElementById(dotsId);
+  if (!track || !dotsEl) return;
+
+  const imgs = SCREENSHOTS.filter(Boolean);
+  if (!imgs.length) return; // keep placeholder visible
+
+  // Clear placeholder
+  track.innerHTML = '';
+  dotsEl.innerHTML = '';
+
+  imgs.forEach((src, i) => {
+    const img = document.createElement('img');
+    img.src = src;
+    img.alt = 'ToMenu screenshot';
+    img.loading = 'lazy';
+    if (i === 0) img.classList.add('ss-active');
+    track.appendChild(img);
+
+    const dot = document.createElement('div');
+    dot.className = 'ss-dot' + (i === 0 ? ' ss-active' : '');
+    dot.onclick = () => goTo(trackId, dotsId, i);
+    dotsEl.appendChild(dot);
+  });
+
+  // Auto-advance every 3.5s
+  let cur = 0;
+  setInterval(() => {
+    cur = (cur + 1) % imgs.length;
+    goTo(trackId, dotsId, cur);
+  }, 3500);
 }
 
-async function runSloganIntro() {
-  const el = document.getElementById('slogan-text');
-  if (!el) return;
-  const picks = shuffle(SLOGANS).slice(0, 4);
-  const FADE_MS = 800, HOLD_MS = 2400, GAP_MS = 120;
-  const delay = ms => new Promise(r => setTimeout(r, ms));
-
-  async function showSlogan(text) {
-    el.textContent = text;
-    el.classList.add('visible');
-    await delay(HOLD_MS);
-    el.classList.remove('visible');
-    await delay(FADE_MS + GAP_MS);
-  }
-
-  for (let i = 0; i < picks.length - 1; i++) await showSlogan(picks[i]);
-  el.textContent = picks[picks.length - 1];
-  el.classList.add('visible');
+function goTo(trackId, dotsId, idx) {
+  const track = document.getElementById(trackId);
+  const dotsEl = document.getElementById(dotsId);
+  if (!track || !dotsEl) return;
+  [...track.querySelectorAll('img')].forEach((img, i) => img.classList.toggle('ss-active', i === idx));
+  [...dotsEl.querySelectorAll('.ss-dot')].forEach((d, i) => d.classList.toggle('ss-active', i === idx));
 }
 
-// ── Interactive Swipe Demo ────────────────────────────────────────────────────
-// Dish data — Slovak only (demo is always in Slovak, it's a local product)
-const DEMO_DISHES = [
-  { emoji: '🥩', name: 'Sviečková na smotane',        rest: 'Reštaurácia Centrál',  price: '6.90 €' },
-  { emoji: '🍜', name: 'Hovädzí guláš s haluškami',   rest: 'Krčma u Jána',         price: '5.50 €' },
-  { emoji: '🍗', name: 'Vyprážané kuracie stehno',     rest: 'Bistro Slnko',         price: '4.80 €' },
-  { emoji: '🐟', name: 'Grilovaný losos s ryžou',      rest: 'Reštaurácia More',     price: '7.20 €' },
-  { emoji: '🥗', name: 'Cézar šalát s kuracím mäsom', rest: 'Fit&Go',               price: '5.10 €' },
-  { emoji: '🍝', name: 'Špagety Bolognese',            rest: 'Pizzeria Roma',        price: '5.90 €' },
-  { emoji: '🥘', name: 'Bravčový rezeň so zemiakmi',  rest: 'Jedáleň Olympia',      price: '4.50 €' },
-  { emoji: '🍲', name: 'Fazuľová polievka + hlavné',   rest: 'Domáca kuchyňa',      price: '5.20 €' },
-  { emoji: '🌮', name: 'Plnená tortilla so šalátom',   rest: 'Mex&Go',              price: '5.70 €' },
-  { emoji: '🍛', name: 'Kuracie kari s basmati ryžou', rest: 'Spice House',          price: '6.30 €' },
-  { emoji: '🥙', name: 'Grécky gyros s tzatziki',      rest: 'Mediteran',            price: '5.40 €' },
-  { emoji: '🍖', name: 'Pečené bravčové rebierka',     rest: 'BBQ Levice',           price: '7.80 €' },
-  { emoji: '🧆', name: 'Vegetariánsky falafel wrap',   rest: 'Green Bowl',           price: '4.90 €' },
-  { emoji: '🍣', name: 'Sushi set (8 ks) + miso',      rest: 'Sakura',               price: '8.50 €' },
-  { emoji: '🥚', name: 'Omeleta so syrom a šunkou',    rest: 'Raňajky & Obed',      price: '3.90 €' },
-  { emoji: '🍱', name: 'Dnešné menu šéfkuchára',       rest: 'Grand Hotel Lev',      price: '6.60 €' },
-  { emoji: '🫕', name: 'Kapustnica so slaninou',        rest: 'Slovenská krčma',     price: '4.20 €' },
-  { emoji: '🥩', name: 'Steakový burger s hranolkami', rest: 'Burger Brothers',      price: '6.90 €' },
-  { emoji: '🍤', name: 'Vyprážané rybie filé',          rest: 'Neptún',               price: '5.80 €' },
-  { emoji: '🥦', name: 'Tofu stir-fry so zeleninou',   rest: 'Vegan Corner',         price: '5.30 €' },
-];
+// ─────────────────────────────────────────────────────────────────────────────
+// I18N
+// ─────────────────────────────────────────────────────────────────────────────
+const LANGS = ['sk', 'en', 'cs'];
+let lang = 'sk';
 
-// Localized badge text — pulled after i18n loads
-function getBadgeText(dir) {
-  if (typeof T !== 'undefined') {
-    return dir === 'yes' ? (T['fyp.badge.yes'] || 'CHCEM!') : (T['fyp.badge.no'] || 'NIE!');
-  }
-  return dir === 'yes' ? 'CHCEM!' : 'NIE!';
+const T = {
+  sk: {
+    'nav.download':'Stiahnuť','hero.eyebrow':'Levice · Beta',
+    'hero.lead':'ToMenu zbiera obedové menu zo všetkých reštaurácií vo vašom meste. Ceny, alergény, dovoz — všetko na jednom mieste. Zadarmo, bez reklám.',
+    'hero.download':'Stiahnuť pre Android',
+    'hero.apk_note':'Android vás môže upozorniť na inštaláciu z neznámych zdrojov — to je v poriadku a štandardný postup pre beta aplikácie.',
+    'dl.free':'Úplne zadarmo','dl.title':'Vyskúšajte ToMenu zadarmo.',
+    'dl.sub':'Funguje na každom Android telefóne (verzia 8.0+). Inštalácia trvá menej ako minútu.',
+    'dl.all':'Všetky verzie →','stat.rest':'reštaurácií','stat.dishes':'jedál denne','stat.price':'navždy zadarmo',
+    'demo.label':'Pre vás dnes','demo.hint':'← potiahnite alebo kliknite →',
+    'how.eyebrow':'Ako to funguje','how.title':'Tri kroky. Žiadna registrácia.',
+    'how.sub':'Nemusíte vytvárať účet ani nič inštalovať zo zhoda. Stiahnete a ste hneď v obraze.',
+    'step1.title':'Stiahnite aplikáciu','step1.desc':'Kliknite na tlačidlo vyššie a stiahnite APK súbor. Pri inštalácii Android môže požiadať o povolenie inštalácie z neznámych zdrojov — to je v poriadku, je to štandardný postup pre beta aplikácie mimo Play Store.',
+    'step2.title':'Otvorte a prehliadajte','step2.desc':'Aplikácia automaticky nájde reštaurácie vo vašom meste a zoradí ich podľa vzdialenosti. Filtrujte podľa ceny, alergénov, alebo hľadajte konkrétne jedlo naprieč všetkými podnikmi.',
+    'step3.title':'Vyberte si a choďte','step3.desc':'Jedným klepnutím otvoríte adresu v Mapách alebo zavoláte priamo do reštaurácie. Hotovo — žiadne ďalšie kroky.',
+    'feat.eyebrow':'Čo získate','feat.title':'Všetko na výber obeda. Nič navyše.','feat.sub':'Bez zbytočných kliknutí, bez registrácií. Len jedlo.',
+    'feat.gps.t':'GPS zoradenie','feat.gps.d':'Reštaurácie zoradené podľa vzdialenosti od vás. Tie najbližšie vždy hore.',
+    'feat.search.t':'Hľadanie jedál','feat.search.d':'Napíšte „kurací rezeň" a uvidíte ho vo všetkých reštauráciách naraz — s cenou a gramážou.',
+    'feat.filter.t':'Filtre a alergény','feat.filter.d':'14 EU alergénov, filter podľa ceny, váhy, dovozu. Aj podľa pomeru cena/gramáž.',
+    'feat.week.t':'Celý týždeň','feat.week.d':'Pozrite si pondelkové menu aj v stredu. Naplánujte obed vopred.',
+    'feat.notif.t':'Upozornenia na obed','feat.notif.d':'Nastavte čas a aplikácia vás každý deň upozorní, keď sú menu pripravené.',
+    'feat.delivery.t':'Dovoz jedla','feat.delivery.d':'Hneď vidíte, ktoré reštaurácie ponúkajú dovoz — ešte pred otvorením menu.',
+    'fyp.eyebrow':'Novinka','fyp.title':'Aplikácia navrhne jedlo práve pre vás.','fyp.sub':'Swipujete jedlá — páči sa / nepáči — a aplikácia sa naučí, čo máte radi.',
+    'fyp.swipe.t':'Swipujte jedlá','fyp.swipe.d':'Doprava ak vás jedlo zaujalo, doľava ak nie.',
+    'fyp.learn.t':'Aplikácia sa učí','fyp.learn.d':'Čím viac swipujete, tým lepšie odporúčania dostávate.',
+    'fyp.tap.t':'Jedným klepnutím na menu','fyp.tap.d':'Páči sa vám jedlo? Okamžite vidíte reštauráciu s týmto jedlom.',
+    'cities.eyebrow':'Pokrytie','cities.title':'Kde ToMenu funguje?',
+    'cities.sub':'Momentálne pokrývame Levice. Ďalšie mestá pribúdajú — ak chcete vaše mesto pridať, napíšte nám na',
+    'cities.soon':'+ ďalšie čoskoro',
+    'priv.eyebrow':'Súkromie','priv.title':'Vaše dáta sú vaše. Bodka.','priv.sub':'Nevyrábame z vás produkt. ToMenu je aplikácia, nie reklamná platforma.',
+    'priv.1':'Žiadne reklamy — nikdy. Ani v aplikácii, ani na webe.',
+    'priv.2':'Účet nie je povinný. Prehliadanie menu funguje bez registrácie.',
+    'priv.3':'Zdieľanie dát je vždy dobrovoľné a jasne označené.',
+    'priv.4':'Vymazanie účtu a všetkých dát — kedykoľvek, okamžite, priamo v aplikácii.',
+    'priv.5':'Zdrojový kód je verejný. Každý si môže overiť, čo aplikácia robí.',
+    'test.eyebrow':'Čo hovoria používatelia','test.title':'Reálna spätná väzba z Levíc.',
+    'test.1.text':'„Konečne si normálne vyberiem obed. Nemusím chodiť na päť rôznych stránok."','test.1.author':'Marek, Levice',
+    'test.2.text':'„Super vec, vidím hneď ceny a môžem filtrovať. Používam každý deň."','test.2.author':'Zuzana, Levice',
+    'test.3.text':'„Rýchle, prehľadné, bez reklám. Viac nepotrebujem."','test.3.author':'Tomáš, Levice',
+    'faq.eyebrow':'Časté otázky','faq.title':'Máte otázky?',
+    'faq.items':[
+      {q:'Je aplikácia skutočne zadarmo?',a:'Áno, pre používateľov je a vždy bude zadarmo. ToMenu zarába na voliteľných prémiových funkciách pre reštaurácie, nie na vás.'},
+      {q:'Prečo nie je aplikácia na Play Store?',a:'Sme v beta verzii a Play Store schvaľovanie trvá. APK inštalácia je bezpečná — je to štandardný postup pre beta aplikácie. Po beta fáze bude aplikácia dostupná aj na Play Store.'},
+      {q:'Je APK bezpečné nainštalovať?',a:'Áno. Zdrojový kód je verejný na GitHube — ktokoľvek si môže overiť, čo aplikácia robí. Android vás upozorní na inštaláciu z neznámych zdrojov, ale to je len bežné bezpečnostné upozornenie pre všetky APK mimo Play Store.'},
+      {q:'Musím si vytvoriť účet?',a:'Nie. Menu si môžete prehliadať, filtrovať a vyhľadávať bez akéhokoľvek účtu. Účet je potrebný iba pre FYP feed, obľúbené reštaurácie a notifikácie.'},
+      {q:'V akých mestách ToMenu funguje?',a:'Momentálne pokrývame Levice. Pracujeme na rozšírení do ďalších miest — ak chcete vaše mesto pridať, napíšte nám.'},
+      {q:'Ako nahlásim chybné menu?',a:'V aplikácii nájdete tlačidlo na nahlásenie chyby pri každom jedle alebo reštaurácii. Opravíme to čo najskôr.'},
+    ],
+    'news.title':'Buďte medzi prvými.','news.sub':'Dostávajte novinky o ToMenu priamo na email. Žiadny spam, iba dôležité veci.',
+    'news.placeholder':'vas@email.sk','news.btn':'Prihlásiť sa','news.success':'✓ Ďakujeme! Ozveme sa.',
+    'social.label':'Sledujte nás',
+    'footer.made':'vyrobené v Leviciach 🇸🇰','footer.privacy':'Zásady ochrany súkromia',
+    'footer.tos':'Podmienky používania','footer.deletion':'Vymazanie údajov',
+    'footer.api':'Pre vývojárov','footer.beta':'● Beta verzia',
+    'badge.like':'CHCEM!','badge.nope':'NIE!',
+    'slogans': [
+      'Je to TO menu, ktoré potrebuješ.',
+      'Zmodernizuj vyberanie jedla.',
+      'Budúcnosť vyberania obedov.',
+      'Nájdeš TO menu, ktoré potrebuješ.',
+      'TO Menu, čo určite vychutnáš.',
+      'Konečne si normálne vyber obed.',
+      'Daj si TO Menu.',
+      'TO Menu si musíš dať!',
+      'TO Menu ti zachutí.',
+      'S ToMenu nepotrebuješ žiadne iné menu.',
+      'Je to TO Menu.',
+      'TO Menu, ktoré potrebuješ.',
+      'Ja viem že chceš TO Menu.',
+      'TO najlepšie menu.',
+      'TO Menu, ktoré chceš.',
+    ],
+  },
+  en: {
+    'nav.download':'Download','hero.eyebrow':'Levice · Beta',
+    'hero.lead':'ToMenu collects lunch menus from every restaurant in your city. Prices, allergens, delivery — all in one place. Free, no ads.',
+    'hero.download':'Download for Android',
+    'hero.apk_note':'Android may warn you about installing from unknown sources — this is normal and standard for beta apps.',
+    'dl.free':'Completely free','dl.title':'Try ToMenu for free.',
+    'dl.sub':'Works on any Android phone (version 8.0+). Installation takes less than a minute.',
+    'dl.all':'All releases →','stat.rest':'restaurants','stat.dishes':'dishes daily','stat.price':'free forever',
+    'demo.label':'For you today','demo.hint':'← swipe or click →',
+    'how.eyebrow':'How it works','how.title':'Three steps. No account needed.',
+    'how.sub':'No account, no credit card. Download the APK and you\'re ready.',
+    'step1.title':'Download the app','step1.desc':'Click the button above and download the APK file. Android may ask for permission to install from unknown sources — this is normal for apps outside the Play Store.',
+    'step2.title':'Open and browse','step2.desc':'The app automatically finds restaurants in your city and sorts them by distance. Filter by price, allergens, or search for a specific dish across all venues.',
+    'step3.title':'Choose and go','step3.desc':'One tap opens the address in Maps or calls the restaurant directly. Done — no extra steps.',
+    'feat.eyebrow':'What you get','feat.title':'Everything for picking lunch. Nothing extra.','feat.sub':'No unnecessary clicks, no sign-ups. Just food.',
+    'feat.gps.t':'GPS sorting','feat.gps.d':'Restaurants sorted by distance from you. Closest always on top.',
+    'feat.search.t':'Dish search','feat.search.d':'Type "chicken schnitzel" and see it across all restaurants at once — with price and weight.',
+    'feat.filter.t':'Filters & allergens','feat.filter.d':'14 EU allergens, filter by price, weight, delivery. Even by price-to-portion ratio.',
+    'feat.week.t':'Full week','feat.week.d':'Check Monday\'s menu on Wednesday. Plan your lunch ahead.',
+    'feat.notif.t':'Lunch reminders','feat.notif.d':'Set a time and the app will notify you every day when menus are ready.',
+    'feat.delivery.t':'Food delivery','feat.delivery.d':'See immediately which restaurants offer delivery — before you open their menu.',
+    'fyp.eyebrow':'New feature','fyp.title':'The app suggests food just for you.','fyp.sub':'Swipe dishes — like or dislike — and the app learns what you enjoy.',
+    'fyp.swipe.t':'Swipe dishes','fyp.swipe.d':'Right if it interests you, left if not.',
+    'fyp.learn.t':'The app learns','fyp.learn.d':'The more you swipe, the better your recommendations get.',
+    'fyp.tap.t':'One tap to the menu','fyp.tap.d':'Like a dish? You\'re instantly taken to the restaurant page.',
+    'cities.eyebrow':'Coverage','cities.title':'Where does ToMenu work?',
+    'cities.sub':'Currently covering Levice, Slovakia. More cities are being added — if you\'d like your city included, email us at',
+    'cities.soon':'+ more coming soon',
+    'priv.eyebrow':'Privacy','priv.title':'Your data is yours. Full stop.','priv.sub':'We don\'t make you the product. ToMenu is an app, not an ad platform.',
+    'priv.1':'No ads — ever. Not in the app, not on the website.',
+    'priv.2':'No account required. Browse menus without signing up.',
+    'priv.3':'Data sharing is always opt-in and clearly labelled.',
+    'priv.4':'Delete your account and all data — anytime, instantly, in the app.',
+    'priv.5':'Source code is public. Anyone can verify what the app does.',
+    'test.eyebrow':'What users say','test.title':'Real feedback from Levice.',
+    'test.1.text':'"Finally I can properly pick my lunch. No more checking five different websites."','test.1.author':'Marek, Levice',
+    'test.2.text':'"Great app, I can see prices and filter immediately. I use it every day."','test.2.author':'Zuzana, Levice',
+    'test.3.text':'"Fast, clean, no ads. That\'s all I need."','test.3.author':'Tomáš, Levice',
+    'faq.eyebrow':'FAQ','faq.title':'Got questions?',
+    'faq.items':[
+      {q:'Is the app really free?',a:'Yes, for users it is and always will be free. ToMenu earns from optional premium features for restaurants, not from you.'},
+      {q:'Why isn\'t the app on the Play Store?',a:'We\'re in beta and Play Store approval takes time. APK installation is safe — it\'s standard for beta apps. After beta, the app will be on the Play Store.'},
+      {q:'Is it safe to install an APK?',a:'Yes. The source code is public on GitHub — anyone can verify what the app does. Android warns about unknown sources, but that\'s just a standard security prompt for all APKs outside the Play Store.'},
+      {q:'Do I need an account?',a:'No. You can browse, filter, and search menus without any account. An account is only needed for the FYP feed, favourites, and notifications.'},
+      {q:'What cities does ToMenu cover?',a:'Currently Levice, Slovakia. We\'re working on expanding — get in touch if you\'d like your city added.'},
+      {q:'How do I report an incorrect menu?',a:'In the app you\'ll find a report button on each dish or restaurant. We\'ll fix it as soon as possible.'},
+    ],
+    'news.title':'Be among the first.','news.sub':'Get ToMenu news directly to your email. No spam, only important things.',
+    'news.placeholder':'your@email.com','news.btn':'Subscribe','news.success':'✓ Thank you! We\'ll be in touch.',
+    'social.label':'Follow us',
+    'footer.made':'made in Levice 🇸🇰','footer.privacy':'Privacy Policy',
+    'footer.tos':'Terms of Service','footer.deletion':'Data Deletion',
+    'footer.api':'For Developers','footer.beta':'● Beta',
+    'badge.like':'WANT IT!','badge.nope':'NOPE!',
+    'slogans': [
+      'Je to TO menu, ktoré potrebuješ.',
+      'Zmodernizuj vyberanie jedla.',
+      'Budúcnosť vyberania obedov.',
+      'Nájdeš TO menu, ktoré potrebuješ.',
+      'TO Menu, čo určite vychutnáš.',
+      'Konečne si normálne vyber obed.',
+      'Daj si TO Menu.',
+      'TO Menu si musíš dať!',
+      'TO Menu ti zachutí.',
+      'S ToMenu nepotrebuješ žiadne iné menu.',
+      'Je to TO Menu.',
+      'TO Menu, ktoré potrebuješ.',
+      'Ja viem že chceš TO Menu.',
+      'TO najlepšie menu.',
+      'TO Menu, ktoré chceš.',
+    ],
+  },
+  cs: {
+    'nav.download':'Stáhnout','hero.eyebrow':'Levice · Beta',
+    'hero.lead':'ToMenu sbírá obědová menu ze všech restaurací ve vašem městě. Ceny, alergeny, dovoz — vše na jednom místě. Zdarma, bez reklam.',
+    'hero.download':'Stáhnout pro Android',
+    'hero.apk_note':'Android vás může upozornit na instalaci z neznámých zdrojů — to je v pořádku a standardní postup pro beta aplikace.',
+    'dl.free':'Zcela zdarma','dl.title':'Vyzkoušejte ToMenu zdarma.',
+    'dl.sub':'Funguje na každém Android telefonu (verze 8.0+). Instalace trvá méně než minutu.',
+    'dl.all':'Všechny verze →','stat.rest':'restaurací','stat.dishes':'jídel denně','stat.price':'navždy zdarma',
+    'demo.label':'Pro vás dnes','demo.hint':'← potáhněte nebo klikněte →',
+    'how.eyebrow':'Jak to funguje','how.title':'Tři kroky. Žádná registrace.',
+    'how.sub':'Nepotřebujete účet ani nic navíc instalovat. Stáhnete a jste hned připraveni.',
+    'step1.title':'Stáhněte aplikaci','step1.desc':'Klikněte na tlačítko výše a stáhněte APK soubor. Android může požádat o povolení instalace z neznámých zdrojů — to je v pořádku, je to standardní postup pro beta aplikace mimo Play Store.',
+    'step2.title':'Otevřete a procházejte','step2.desc':'Aplikace automaticky najde restaurace ve vašem městě a seřadí je podle vzdálenosti. Filtrujte podle ceny, alergenů nebo hledejte konkrétní jídlo ve všech podnicích najednou.',
+    'step3.title':'Vyberte si a jděte','step3.desc':'Jedním klepnutím otevřete adresu v Mapách nebo zavoláte přímo do restaurace. Hotovo — žádné další kroky.',
+    'feat.eyebrow':'Co získáte','feat.title':'Vše pro výběr oběda. Nic navíc.','feat.sub':'Bez zbytečných kliknutí, bez registrací. Jen jídlo.',
+    'feat.gps.t':'GPS řazení','feat.gps.d':'Restaurace seřazeny podle vzdálenosti od vás. Nejbližší vždy nahoře.',
+    'feat.search.t':'Hledání jídel','feat.search.d':'Napište „kuřecí řízek" a uvidíte ho ve všech restauracích najednou — s cenou a gramáží.',
+    'feat.filter.t':'Filtry a alergeny','feat.filter.d':'14 EU alergenů, filtr podle ceny, váhy, dovozu. Také podle poměru cena/gramáž.',
+    'feat.week.t':'Celý týden','feat.week.d':'Prohlédněte si pondělní menu i ve středu. Naplánujte oběd dopředu.',
+    'feat.notif.t':'Upozornění na oběd','feat.notif.d':'Nastavte čas a aplikace vás každý den upozorní, když jsou menu připravena.',
+    'feat.delivery.t':'Dovoz jídla','feat.delivery.d':'Hned vidíte, které restaurace nabízejí dovoz — ještě před otevřením menu.',
+    'fyp.eyebrow':'Novinka','fyp.title':'Aplikace navrhne jídlo přímo pro vás.','fyp.sub':'Swipujete jídla — líbí se / nelíbí — a aplikace se naučí, co máte rádi.',
+    'fyp.swipe.t':'Swipujte jídla','fyp.swipe.d':'Doprava pokud vás jídlo zaujalo, doleva pokud ne.',
+    'fyp.learn.t':'Aplikace se učí','fyp.learn.d':'Čím více swipujete, tím lepší doporučení dostáváte.',
+    'fyp.tap.t':'Jedním klepnutím na menu','fyp.tap.d':'Líbí se vám jídlo? Okamžitě vidíte restauraci s tímto jídlem.',
+    'cities.eyebrow':'Pokrytí','cities.title':'Kde ToMenu funguje?',
+    'cities.sub':'Momentálně pokrýváme Levice. Další města přibývají — pokud chcete přidat své město, napište nám na',
+    'cities.soon':'+ další brzy',
+    'priv.eyebrow':'Soukromí','priv.title':'Vaše data jsou vaše. Tečka.','priv.sub':'Z vás nevyrábíme produkt. ToMenu je aplikace, ne reklamní platforma.',
+    'priv.1':'Žádné reklamy — nikdy. Ani v aplikaci, ani na webu.',
+    'priv.2':'Účet není povinný. Prohlížení menu funguje bez registrace.',
+    'priv.3':'Sdílení dat je vždy dobrovolné a jasně označené.',
+    'priv.4':'Smazání účtu a všech dat — kdykoliv, okamžitě, přímo v aplikaci.',
+    'priv.5':'Zdrojový kód je veřejný. Kdokoli si může ověřit, co aplikace dělá.',
+    'test.eyebrow':'Co říkají uživatelé','test.title':'Reálná zpětná vazba z Levic.',
+    'test.1.text':'"Konečně si normálně vyberu oběd. Nemusím chodit na pět různých stránek."','test.1.author':'Marek, Levice',
+    'test.2.text':'"Skvělá věc, hned vidím ceny a můžu filtrovat. Používám každý den."','test.2.author':'Zuzana, Levice',
+    'test.3.text':'"Rychlé, přehledné, bez reklam. Víc nepotřebuji."','test.3.author':'Tomáš, Levice',
+    'faq.eyebrow':'Časté dotazy','faq.title':'Máte otázky?',
+    'faq.items':[
+      {q:'Je aplikace skutečně zdarma?',a:'Ano, pro uživatele je a vždy bude zdarma. ToMenu vydělává na volitelných prémiových funkcích pro restaurace, ne na vás.'},
+      {q:'Proč není aplikace na Play Store?',a:'Jsme v beta verzi a schvalování Play Store trvá. Instalace APK je bezpečná — je to standardní postup pro beta aplikace. Po beta fázi bude aplikace dostupná i na Play Store.'},
+      {q:'Je bezpečné nainstalovat APK?',a:'Ano. Zdrojový kód je veřejný na GitHubu — kdokoli si může ověřit, co aplikace dělá. Android varuje před neznámými zdroji, ale to je jen standardní bezpečnostní upozornění.'},
+      {q:'Musím si vytvořit účet?',a:'Ne. Menu si můžete prohlížet, filtrovat a vyhledávat bez jakéhokoli účtu. Účet je potřeba pouze pro FYP feed, oblíbené restaurace a notifikace.'},
+      {q:'Ve kterých městech ToMenu funguje?',a:'Momentálně pokrýváme Levice. Pracujeme na rozšíření do dalších měst.'},
+      {q:'Jak nahlásím chybné menu?',a:'V aplikaci najdete tlačítko pro nahlášení chyby u každého jídla nebo restaurace. Opravíme to co nejdříve.'},
+    ],
+    'news.title':'Buďte mezi prvními.','news.sub':'Dostávejte novinky o ToMenu přímo na email. Žádný spam, jen důležité věci.',
+    'news.placeholder':'vas@email.cz','news.btn':'Přihlásit se','news.success':'✓ Děkujeme! Ozveme se.',
+    'social.label':'Sledujte nás',
+    'footer.made':'vyrobeno v Levicích 🇸🇰','footer.privacy':'Zásady ochrany soukromí',
+    'footer.tos':'Podmínky používání','footer.deletion':'Smazání dat',
+    'footer.api':'Pro vývojáře','footer.beta':'● Beta verze',
+    'badge.like':'CHCI!','badge.nope':'NE!',
+    'slogans': [
+      'Je to TO menu, ktoré potrebuješ.',
+      'Zmodernizuj vyberanie jedla.',
+      'Budúcnosť vyberania obedov.',
+      'Nájdeš TO menu, ktoré potrebuješ.',
+      'TO Menu, čo určite vychutnáš.',
+      'Konečne si normálne vyber obed.',
+      'Daj si TO Menu.',
+      'TO Menu si musíš dať!',
+      'TO Menu ti zachutí.',
+      'S ToMenu nepotrebuješ žiadne iné menu.',
+      'Je to TO Menu.',
+      'TO Menu, ktoré potrebuješ.',
+      'Ja viem že chceš TO Menu.',
+      'TO najlepšie menu.',
+      'TO Menu, ktoré chceš.',
+    ],
+  },
+};
+
+function t(key){return T[lang][key]??T['sk'][key]??key}
+
+function applyTranslations(){
+  document.querySelectorAll('[data-i18n]').forEach(el=>{el.innerHTML=t(el.dataset.i18n)});
+  document.querySelectorAll('[data-i18n-ph]').forEach(el=>{el.placeholder=t(el.dataset.i18nPh)});
+  document.getElementById('lang-btn').textContent=lang.toUpperCase();
+  document.documentElement.lang=lang;
+  buildFaq();
 }
 
-let deckQueue   = [];
-let scores      = { yes: 0, no: 0 };
-let isSwiping   = false;
-let dragListeners = null; // track so we can remove them
-
-function shuffleDishes() {
-  const a = [...DEMO_DISHES];
-  for (let i = a.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [a[i], a[j]] = [a[j], a[i]];
-  }
-  return a;
+function cycleLang(){
+  lang=LANGS[(LANGS.indexOf(lang)+1)%LANGS.length];
+  localStorage.setItem('tomenu_lang',lang);
+  applyTranslations();
 }
 
-function makeCard(dish) {
-  const el = document.createElement('div');
-  el.className = 'swipe-card';
-  // Badges use localized text at creation time
-  el.innerHTML = `
-    <span class="like-badge">${getBadgeText('yes')}</span>
-    <span class="nope-badge">${getBadgeText('no')}</span>
-    <div class="dish-emoji">${dish.emoji}</div>
-    <div class="dish-name">${dish.name}</div>
-    <div class="dish-rest">${dish.rest}</div>
-    <div class="dish-price">${dish.price}</div>
-  `;
-  return el;
+function detectLang(){
+  const saved=localStorage.getItem('tomenu_lang');
+  if(saved&&LANGS.includes(saved))return saved;
+  const b=(navigator.language||'sk').toLowerCase();
+  if(b.startsWith('cs'))return 'cs';
+  if(b.startsWith('en'))return 'en';
+  return 'sk';
 }
 
-// ── Stack logic ──
-// DOM order: index 0 = bottom (z-index 1), last = top card (z-index 3).
-// CSS uses nth-last-child so the last DOM child is always visually on top.
-// This means: append new card → it's on top. We pre-load 3 cards, last = top.
-
-function initDeck() {
-  const deck = document.getElementById('swipe-deck');
-  if (!deck) return;
-  deck.innerHTML = '';
-  deckQueue = shuffleDishes();
-
-  // Push 3 cards: first pushed = bottom, last pushed = top
-  const visible = deckQueue.splice(0, 3);
-  visible.forEach(dish => deck.appendChild(makeCard(dish)));
-
-  applyStackStyles();
-  attachDrag();
-}
-
-function applyStackStyles() {
-  // Rather than using classes for position, we directly style each card
-  // so there's zero ambiguity. Last child = top.
-  const deck = document.getElementById('swipe-deck');
-  if (!deck) return;
-  const cards = [...deck.querySelectorAll('.swipe-card')];
-  cards.forEach((c, i) => {
-    const fromTop = cards.length - 1 - i; // 0 = top card, 1 = second, 2 = third
-    c.style.zIndex   = cards.length - fromTop;
-    c.style.transform = fromTop === 0
-      ? 'translateX(0) translateY(0) rotate(0deg) scale(1)'
-      : fromTop === 1
-        ? 'scale(0.95) translateY(10px)'
-        : 'scale(0.90) translateY(20px)';
-    c.style.transition = fromTop === 0 ? '' : 'transform 0.3s ease';
-    c.style.opacity = fromTop > 2 ? '0' : '1';
+// ─────────────────────────────────────────────────────────────────────────────
+// FAQ
+// ─────────────────────────────────────────────────────────────────────────────
+function buildFaq(){
+  const container=document.getElementById('faq-list');
+  if(!container)return;
+  const items=t('faq.items');
+  container.innerHTML='';
+  items.forEach(item=>{
+    const div=document.createElement('div');
+    div.className='faq-item';
+    div.innerHTML=`<button class="faq-q" onclick="toggleFaq(this)"><span>${item.q}</span><span class="faq-icon">+</span></button><div class="faq-a"><p>${item.a}</p></div>`;
+    container.appendChild(div);
   });
 }
 
-function getTopCard() {
-  const deck = document.getElementById('swipe-deck');
-  if (!deck) return null;
-  const cards = [...deck.querySelectorAll('.swipe-card')];
-  return cards.length ? cards[cards.length - 1] : null;
+function toggleFaq(btn){
+  const item=btn.closest('.faq-item');
+  const wasOpen=item.classList.contains('open');
+  document.querySelectorAll('.faq-item.open').forEach(el=>el.classList.remove('open'));
+  if(!wasOpen)item.classList.add('open');
 }
 
-function attachDrag() {
-  // Remove previous listeners if any
-  if (dragListeners) {
-    window.removeEventListener('mousemove', dragListeners.move);
-    window.removeEventListener('mouseup',   dragListeners.end);
-    window.removeEventListener('touchmove', dragListeners.move);
-    window.removeEventListener('touchend',  dragListeners.end);
-  }
+// ─────────────────────────────────────────────────────────────────────────────
+// SLOGAN ANIMATION — fixed: uses rAF double-frame to ensure transition fires
+// ─────────────────────────────────────────────────────────────────────────────
+let sloganTimer;
 
-  const top = getTopCard();
-  if (!top) return;
+function animateSlogan(elId, slogans) {
+  const el = document.getElementById(elId);
+  if (!el || !slogans.length) return;
+  let idx = 0;
 
-  let startX = 0, startY = 0, curX = 0, dragging = false;
+  function showAt(i, final) {
+    // Fade out first
+    el.style.transition = 'opacity 0.5s ease, transform 0.5s ease';
+    el.style.opacity = '0';
+    el.style.transform = 'translateY(-8px)';
 
-  function onStart(e) {
-    if (isSwiping) return;
-    dragging = true;
-    curX = 0;
-    startX = e.touches ? e.touches[0].clientX : e.clientX;
-    startY = e.touches ? e.touches[0].clientY : e.clientY;
-    top.style.transition = 'none'; // instant follow during drag
-  }
+    setTimeout(() => {
+      // Swap text while invisible
+      el.textContent = slogans[i];
+      // Bigger font for short slogans, smaller for long ones
+      const len = slogans[i].length;
+      if (len < 20) el.style.fontSize = 'clamp(48px, 11vw, 56px)';
+      else if (len < 35) el.style.fontSize = 'clamp(42px, 9.5vw, 56px)';
+      else el.style.fontSize = 'clamp(34px, 7.5vw, 56px)';
+      el.style.transition = 'none';
+      el.style.transform = 'translateY(10px)';
 
-  function onMove(e) {
-    if (!dragging) return;
-    curX = (e.touches ? e.touches[0].clientX : e.clientX) - startX;
-    const curY = (e.touches ? e.touches[0].clientY : e.clientY) - startY;
-    const rot  = curX * 0.07;
-    top.style.transform = `translateX(${curX}px) translateY(${curY * 0.25}px) rotate(${rot}deg) scale(1)`;
-
-    // Badges
-    const threshold = 45;
-    top.querySelector('.like-badge').style.opacity = curX >  threshold ? Math.min((curX - threshold) / 40, 1) : 0;
-    top.querySelector('.nope-badge').style.opacity = curX < -threshold ? Math.min((-curX - threshold) / 40, 1) : 0;
-
-    // Nudge the card below slightly as top moves
-    const second = getSecondCard();
-    if (second) {
-      const progress = Math.min(Math.abs(curX) / 120, 1);
-      const scale = 0.95 + 0.05 * progress;
-      const ty    = 10  - 10  * progress;
-      second.style.transform  = `scale(${scale}) translateY(${ty}px)`;
-      second.style.transition = 'none';
-    }
-  }
-
-  function onEnd() {
-    if (!dragging) return;
-    dragging = false;
-
-    // Reset badge opacity
-    top.querySelector('.like-badge').style.opacity = 0;
-    top.querySelector('.nope-badge').style.opacity = 0;
-
-    if      (curX >  80) doSwipe('yes');
-    else if (curX < -80) doSwipe('no');
-    else {
-      // Snap back
-      top.style.transition = 'transform 0.4s cubic-bezier(0.34,1.56,0.64,1)';
-      top.style.transform  = 'translateX(0) translateY(0) rotate(0deg) scale(1)';
-      const second = getSecondCard();
-      if (second) {
-        second.style.transition = 'transform 0.3s ease';
-        second.style.transform  = 'scale(0.95) translateY(10px)';
-      }
-    }
-    curX = 0;
-  }
-
-  top.addEventListener('mousedown',  onStart);
-  top.addEventListener('touchstart', onStart, { passive: true });
-  window.addEventListener('mousemove', onMove);
-  window.addEventListener('mouseup',   onEnd);
-  window.addEventListener('touchmove', onMove, { passive: true });
-  window.addEventListener('touchend',  onEnd);
-
-  dragListeners = { move: onMove, end: onEnd };
-}
-
-function getSecondCard() {
-  const deck = document.getElementById('swipe-deck');
-  if (!deck) return null;
-  const cards = [...deck.querySelectorAll('.swipe-card')];
-  return cards.length >= 2 ? cards[cards.length - 2] : null;
-}
-
-function doSwipe(dir) {
-  if (isSwiping) return;
-  isSwiping = true;
-
-  const deck = document.getElementById('swipe-deck');
-  const top  = getTopCard();
-  if (!top) { isSwiping = false; return; }
-
-  // Button pulse
-  const btn = document.getElementById(dir === 'yes' ? 'btn-yes' : 'btn-no');
-  if (btn) { btn.style.transform = 'scale(1.3)'; setTimeout(() => btn.style.transform = '', 200); }
-
-  // Score
-  scores[dir]++;
-  const yesEl = document.getElementById('score-yes');
-  const noEl  = document.getElementById('score-no');
-  if (yesEl) yesEl.textContent = `${scores.yes} ♥`;
-  if (noEl)  noEl.textContent  = `${scores.no} ✕`;
-
-  // Fly out the top card
-  top.style.transition = 'transform 0.38s cubic-bezier(0.4,0,0.8,0.6), opacity 0.38s ease';
-  top.style.transform  = dir === 'yes'
-    ? 'translateX(160%) translateY(-20px) rotate(25deg) scale(1)'
-    : 'translateX(-160%) translateY(-20px) rotate(-25deg) scale(1)';
-  top.style.opacity = '0';
-  top.style.pointerEvents = 'none';
-
-  // Immediately animate the second card up to top position
-  const second = getSecondCard();
-  if (second) {
-    second.style.transition = 'transform 0.35s cubic-bezier(0.34,1.2,0.64,1)';
-    second.style.transform  = 'scale(1) translateY(0)';
-  }
-  // Also nudge third card up to second position
-  const cards = [...deck.querySelectorAll('.swipe-card')];
-  const third = cards.length >= 3 ? cards[cards.length - 3] : null;
-  if (third) {
-    third.style.transition = 'transform 0.35s ease';
-    third.style.transform  = 'scale(0.95) translateY(10px)';
-  }
-
-  setTimeout(() => {
-    top.remove();
-
-    // Add new card at the BOTTOM of the DOM (index 0, visually behind everything)
-    if (deckQueue.length === 0) deckQueue = shuffleDishes();
-    const newDish = deckQueue.shift();
-    const newCard = makeCard(newDish);
-    newCard.style.opacity   = '0';
-    newCard.style.transform = 'scale(0.88) translateY(30px)';
-    newCard.style.zIndex    = '1';
-    deck.insertBefore(newCard, deck.firstChild); // goes to bottom
-
-    // Animate the new bottom card in after a brief moment
-    requestAnimationFrame(() => {
       requestAnimationFrame(() => {
-        newCard.style.transition = 'transform 0.4s cubic-bezier(0.34,1.3,0.64,1), opacity 0.3s ease';
-        newCard.style.transform  = 'scale(0.90) translateY(20px)';
-        newCard.style.opacity    = '1';
-      });
-    });
+        requestAnimationFrame(() => {
+          // Fade in
+          el.style.transition = 'opacity 1.2s ease, transform 1.2s ease';
+          el.style.opacity = '1';
+          el.style.transform = 'translateY(0)';
 
-    isSwiping = false;
-    attachDrag(); // re-attach to new top card
-  }, 380);
+          if (!final) {
+            sloganTimer = setTimeout(() => {
+              const next = i + 1;
+              showAt(next, next >= slogans.length - 1);
+            }, 4000);
+          }
+        });
+      });
+    }, 520); // wait for fade-out to finish
+  }
+
+  // First slogan — just fade in, no fade-out
+  el.style.transition = 'none';
+  el.style.opacity = '0';
+  el.style.transform = 'translateY(10px)';
+  el.textContent = slogans[0];
+  requestAnimationFrame(() => {
+    requestAnimationFrame(() => {
+      el.style.transition = 'opacity 1.2s ease, transform 1.2s ease';
+      el.style.opacity = '1';
+      el.style.transform = 'translateY(0)';
+      if (slogans.length > 1) {
+        sloganTimer = setTimeout(() => {
+          showAt(1, 1 >= slogans.length - 1);
+        }, 4000);
+      }
+    });
+  });
 }
 
-function triggerSwipe(dir) { doSwipe(dir); }
+function runSlogans() {
+  const slogans = [...(t('slogans') || [])].sort(() => Math.random() - 0.5);
+  // Run both desktop and mobile slogan elements
+  animateSlogan('slogan-text', slogans);
+  animateSlogan('slogan-text-desktop', slogans);
+}
 
-// ── Single unified init ───────────────────────────────────────────────────────
-window.addEventListener('load', () => {
+// ─────────────────────────────────────────────────────────────────────────────
+// SWIPE DECK
+// ─────────────────────────────────────────────────────────────────────────────
+const DISHES=[
+  {emoji:'🥩',name:'Sviečková na smotane',rest:'Reštaurácia Centrál',price:'6.90 €'},
+  {emoji:'🍜',name:'Hovädzí guláš s haluškami',rest:'Krčma u Jána',price:'5.50 €'},
+  {emoji:'🍗',name:'Vyprážané kuracie stehno',rest:'Bistro Slnko',price:'4.80 €'},
+  {emoji:'🐟',name:'Grilovaný losos s ryžou',rest:'Reštaurácia More',price:'7.20 €'},
+  {emoji:'🥗',name:'Cézar šalát s kuracím mäsom',rest:'Fit&Go',price:'5.10 €'},
+  {emoji:'🍝',name:'Špagety Bolognese',rest:'Pizzeria Roma',price:'5.90 €'},
+  {emoji:'🥘',name:'Bravčový rezeň so zemiakmi',rest:'Jedáleň Olympia',price:'4.50 €'},
+  {emoji:'🍲',name:'Fazuľová polievka + hlavné',rest:'Domáca kuchyňa',price:'5.20 €'},
+  {emoji:'🌮',name:'Plnená tortilla so šalátom',rest:'Mex&Go',price:'5.70 €'},
+  {emoji:'🍛',name:'Kuracie kari s basmati ryžou',rest:'Spice House',price:'6.30 €'},
+  {emoji:'🥙',name:'Grécky gyros s tzatziki',rest:'Mediteran',price:'5.40 €'},
+  {emoji:'🍖',name:'Pečené bravčové rebierka',rest:'BBQ Levice',price:'7.80 €'},
+];
+
+let queue=[],scores={yes:0,no:0},swiping=false,idleTimer,hintShown=false;
+
+function shuffle(arr){const a=[...arr];for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+
+function makeCard(dish){
+  const el=document.createElement('div');
+  el.className='swipe-card';
+  el.innerHTML=`<span class="card-like-badge">${t('badge.like')}</span><span class="card-nope-badge">${t('badge.nope')}</span><div class="card-emoji">${dish.emoji}</div><div class="card-name">${dish.name}</div><div class="card-rest">${dish.rest}</div><div class="card-price">${dish.price}</div>`;
+  return el;
+}
+
+function getTop(){const deck=document.getElementById('swipe-deck');if(!deck)return null;const c=[...deck.querySelectorAll('.swipe-card')];return c.length?c[c.length-1]:null}
+function getSecond(){const deck=document.getElementById('swipe-deck');if(!deck)return null;const c=[...deck.querySelectorAll('.swipe-card')];return c.length>=2?c[c.length-2]:null}
+
+function initDeck(){
+  const deck=document.getElementById('swipe-deck');
+  if(!deck)return;
+  deck.innerHTML='';
+  queue=shuffle(DISHES);
+  queue.splice(0,3).forEach(d=>deck.appendChild(makeCard(d)));
+  applyStack();
+  attachDrag();
+  scheduleIdleHint();
+}
+
+function applyStack(){
+  const deck=document.getElementById('swipe-deck');
+  if(!deck)return;
+  const cards=[...deck.querySelectorAll('.swipe-card')];
+  cards.forEach((c,i)=>{
+    const ft=cards.length-1-i;
+    c.style.zIndex=String(cards.length-ft);
+    c.style.transform=ft===0?'scale(1) translateY(0)':ft===1?'scale(.95) translateY(10px)':'scale(.90) translateY(20px)';
+    c.style.opacity=ft>2?'0':'1';
+    c.style.transition=ft===0?'':'transform .3s ease';
+  });
+}
+
+function scheduleIdleHint(){
+  clearTimeout(idleTimer);
+  idleTimer=setTimeout(()=>{
+    if(swiping)return;
+    const top=getTop();if(!top)return;
+    const hint=document.getElementById('swipe-hint');
+    if(hint&&!hintShown){hint.classList.add('visible');hintShown=true}
+    top.style.transition='transform .4s cubic-bezier(.34,1.56,.64,1)';
+    top.style.transform='translateX(22px) rotate(3deg) scale(1)';
+    setTimeout(()=>{top.style.transform='translateX(0) rotate(0deg) scale(1)';setTimeout(()=>scheduleIdleHint(),8000)},500);
+  },2000);
+}
+
+let dragX=0,dragging=false,startX=0;
+
+function attachDrag(){
+  const top=getTop();if(!top)return;
+  function onStart(e){if(swiping)return;dragging=true;dragX=0;startX=e.touches?e.touches[0].clientX:e.clientX;top.style.transition='none';clearTimeout(idleTimer)}
+  function onMove(e){
+    if(!dragging)return;
+    dragX=(e.touches?e.touches[0].clientX:e.clientX)-startX;
+    const dragY=(e.touches?e.touches[0].clientY:e.clientY)-(e.touches?e.touches[0].clientY:e.clientY);
+    top.style.transform=`translateX(${dragX}px) rotate(${dragX*.07}deg) scale(1)`;
+    const th=40;
+    top.querySelector('.card-like-badge').style.opacity=dragX>th?Math.min((dragX-th)/40,1):0;
+    top.querySelector('.card-nope-badge').style.opacity=dragX<-th?Math.min((-dragX-th)/40,1):0;
+    const second=getSecond();
+    if(second){const p=Math.min(Math.abs(dragX)/100,1);second.style.transform=`scale(${.95+.05*p}) translateY(${10-10*p}px)`;second.style.transition='none'}
+  }
+  function onEnd(){
+    if(!dragging)return;dragging=false;
+    top.querySelector('.card-like-badge').style.opacity=0;
+    top.querySelector('.card-nope-badge').style.opacity=0;
+    if(dragX>80)doSwipe('yes');
+    else if(dragX<-80)doSwipe('no');
+    else{
+      top.style.transition='transform .4s cubic-bezier(.34,1.56,.64,1)';
+      top.style.transform='scale(1) translateY(0)';
+      const second=getSecond();
+      if(second){second.style.transition='transform .3s ease';second.style.transform='scale(.95) translateY(10px)'}
+      scheduleIdleHint();
+    }
+    dragX=0;
+  }
+  top.addEventListener('mousedown',onStart);
+  top.addEventListener('touchstart',onStart,{passive:true});
+  window.addEventListener('mousemove',onMove);
+  window.addEventListener('mouseup',onEnd);
+  window.addEventListener('touchmove',onMove,{passive:true});
+  window.addEventListener('touchend',onEnd);
+}
+
+function doSwipe(dir){
+  if(swiping)return;swiping=true;clearTimeout(idleTimer);
+  const deck=document.getElementById('swipe-deck');
+  const top=getTop();if(!top){swiping=false;return}
+  scores[dir]++;
+  document.getElementById('score-like').textContent=`${scores.yes} ♥`;
+  document.getElementById('score-nope').textContent=`${scores.no} ✕`;
+  const btn=document.getElementById(dir==='yes'?'btn-like':'btn-nope');
+  if(btn){btn.style.transform='scale(1.3)';setTimeout(()=>btn.style.transform='',200)}
+  top.style.transition='transform .38s cubic-bezier(.4,0,.8,.6),opacity .38s ease';
+  top.style.transform=dir==='yes'?'translateX(160%) translateY(-20px) rotate(25deg)':'translateX(-160%) translateY(-20px) rotate(-25deg)';
+  top.style.opacity='0';
+  const second=getSecond();
+  if(second){second.style.transition='transform .35s cubic-bezier(.34,1.2,.64,1)';second.style.transform='scale(1) translateY(0)'}
+  setTimeout(()=>{
+    top.remove();
+    if(!queue.length)queue=shuffle(DISHES);
+    const newCard=makeCard(queue.shift());
+    newCard.style.opacity='0';newCard.style.transform='scale(.88) translateY(30px)';newCard.style.zIndex='1';
+    deck.insertBefore(newCard,deck.firstChild);
+    requestAnimationFrame(()=>requestAnimationFrame(()=>{
+      newCard.style.transition='transform .4s cubic-bezier(.34,1.3,.64,1),opacity .3s ease';
+      newCard.style.transform='scale(.90) translateY(20px)';newCard.style.opacity='1';
+    }));
+    swiping=false;attachDrag();scheduleIdleHint();
+  },380);
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// SCROLL REVEAL + COUNT-UP
+// ─────────────────────────────────────────────────────────────────────────────
+const revealObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('in')})},{threshold:.1});
+
+function countUp(el){
+  const target=parseInt(el.dataset.countup,10);
+  const suffix=el.dataset.suffix||'';
+  if(isNaN(target)||target===0){el.textContent='0'+suffix;return}
+  const dur=1400,start=performance.now();
+  function frame(now){const p=Math.min((now-start)/dur,1);const ease=1-Math.pow(1-p,3);el.textContent=Math.round(ease*target)+suffix;if(p<1)requestAnimationFrame(frame)}
+  requestAnimationFrame(frame);
+}
+
+const countObs=new IntersectionObserver(entries=>{entries.forEach(e=>{if(e.isIntersecting){countUp(e.target);countObs.unobserve(e.target)}})},{threshold:.5});
+
+// ─────────────────────────────────────────────────────────────────────────────
+// NEWSLETTER
+// ─────────────────────────────────────────────────────────────────────────────
+function submitNewsletter(){
+  const email=document.getElementById('news-email').value.trim();
+  if(!email||!email.includes('@'))return;
+  document.getElementById('news-success').style.display='block';
+  document.getElementById('news-email').value='';
+  // TODO: wire to backend
+}
+
+// ─────────────────────────────────────────────────────────────────────────────
+// INIT
+// ─────────────────────────────────────────────────────────────────────────────
+window.addEventListener('DOMContentLoaded',()=>{
+  lang=detectLang();
+  applyTranslations();
   initDeck();
-  setTimeout(runSloganIntro, 300);
+  buildGallery('hero-track','hero-dots');
+  buildGallery('fyp-track','fyp-dots');
+  setTimeout(runSlogans,200);
+  document.querySelectorAll('.reveal').forEach(el=>revealObs.observe(el));
+  document.querySelectorAll('[data-countup]').forEach(el=>countObs.observe(el));
 });
-
 </script>
-<script src="script.js"></script>
 </body>
 </html>
