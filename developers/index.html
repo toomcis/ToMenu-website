@@ -3,100 +3,110 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ToMenu API — Developer Documentation</title>
-<meta name="description" content="ToMenu REST API documentation. Access daily lunch menus from Slovak restaurants via a clean JSON API.">
+<title>For Developers — ToMenu</title>
+<meta name="description" content="ToMenu is open source. Explore the GitHub repos, self-host the backend, or integrate via the REST API.">
 <link rel="icon" type="image/svg+xml" href="/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Patrick+Hand&family=Poppins:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/style.css">
 <style>
-/* ── API-specific styles, all using brand tokens ── */
-
-.api-wrap {
+/* ── PAGE WRAPPER ── */
+.dev-wrap {
   max-width: 800px; margin: 0 auto;
   padding: 0 24px 80px;
 }
 
-/* Hero */
-.api-hero {
+/* ── HERO ── */
+.dev-hero {
   padding: 52px 0 48px;
   border-bottom: 1px solid var(--border);
 }
 
-.api-hero-tag {
+.dev-hero-tag {
   display: inline-flex; align-items: center; gap: 6px;
   font-size: 11px; font-weight: 600; letter-spacing: 1.5px;
   text-transform: uppercase; color: var(--green);
   background: var(--green-bg); border: 1px solid var(--green-dim);
   padding: 4px 12px; border-radius: 20px; margin-bottom: 20px;
 }
+.dev-hero-tag .dot {
+  width: 6px; height: 6px; border-radius: 50%;
+  background: var(--green);
+}
 
-.api-hero h1 {
+.dev-hero h1 {
   font-family: var(--patrick);
   font-size: clamp(28px, 5vw, 42px);
   color: var(--text); margin-bottom: 14px;
   letter-spacing: -0.3px;
 }
 
-.api-hero p {
+.dev-hero p {
   font-size: 15px; color: var(--text-2);
   max-width: 560px; line-height: 1.75; margin-bottom: 28px;
 }
 
-.api-cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
+.dev-cta-row { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
 
-/* Sections */
-.api-section {
+/* ── SECTIONS ── */
+.dev-section {
   padding: 48px 0;
   border-bottom: 1px solid var(--border);
 }
-.api-section:last-child { border-bottom: none; }
+.dev-section:last-child { border-bottom: none; }
 
-.api-section h2 {
+.dev-section h2 {
   font-family: var(--patrick);
   font-size: clamp(20px, 3.5vw, 28px);
   color: var(--text); margin-bottom: 12px;
 }
 
-.api-section > p {
-  font-size: 14px; color: var(--text-2); line-height: 1.75; margin-bottom: 20px;
+.dev-section > p {
+  font-size: 14px; color: var(--text-2);
+  line-height: 1.75; margin-bottom: 20px;
+  max-width: 600px;
 }
 
-/* Feature grid */
-.api-features {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-  gap: 10px; margin-top: 24px;
+/* ── OPEN SOURCE TIERS ── */
+.oss-list {
+  display: flex; flex-direction: column;
+  gap: 0; margin-top: 20px;
 }
 
-.api-feat {
-  background: var(--card-bg);
+.oss-item {
+  display: flex; align-items: flex-start; gap: 16px;
+  padding: 16px 0; border-bottom: 1px solid var(--border);
+}
+.oss-item:last-child { border-bottom: none; }
+
+.oss-badge {
+  flex-shrink: 0;
+  font-size: 10px; font-weight: 700; letter-spacing: 0.8px;
+  text-transform: uppercase; padding: 3px 10px;
+  border-radius: 20px; margin-top: 2px;
+  white-space: nowrap;
+}
+.oss-badge.open {
+  background: var(--green-bg); color: var(--green);
+  border: 1px solid var(--green-dim);
+}
+/* Partial — no amber. Uses a muted green-tinted grey to signal "viewable but restricted". */
+.oss-badge.partial {
+  background: var(--card-bg); color: var(--muted);
+  border: 1px solid var(--border-d);
+}
+.oss-badge.closed {
+  background: var(--card-bg); color: var(--muted);
   border: 1px solid var(--border);
-  border-radius: var(--radius-sm);
-  padding: 18px 16px;
 }
-.api-feat-icon { font-size: 22px; margin-bottom: 10px; }
-.api-feat-title { font-size: 13px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
-.api-feat-desc  { font-size: 12px; color: var(--text-2); line-height: 1.6; }
 
-/* Auth box */
-.auth-box {
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-left: 3px solid var(--green);
-  border-radius: var(--radius-sm);
-  padding: 20px 22px; margin-top: 20px;
-}
-.auth-box-title {
-  font-size: 11px; font-weight: 700; letter-spacing: 1px;
-  text-transform: uppercase; color: var(--green); margin-bottom: 8px;
-}
-.auth-box p { font-size: 13px; margin-bottom: 12px; }
-.auth-box p:last-child { margin-bottom: 0; }
+.oss-info { flex: 1; }
+.oss-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 4px; }
+.oss-desc { font-size: 13px; color: var(--text-2); line-height: 1.6; }
 
-/* Code block */
+/* ── CODE BLOCK ── */
 .code-block {
-  background: var(--navy);
+  background: #1A1A2E;
   border-radius: var(--radius-sm);
   padding: 16px 18px;
   font-family: 'JetBrains Mono', monospace;
@@ -106,15 +116,37 @@
   margin: 12px 0;
 }
 @media (prefers-color-scheme: dark) {
-  .code-block { background: var(--forest); border: 1px solid var(--border); }
+  .code-block {
+    background: #111827;
+    border: 1px solid var(--border);
+  }
 }
-.code-block .c-dim  { color: #4B5563; }
-.code-block .c-key  { color: #60A5FA; }
-.code-block .c-val  { color: #34C471; }
-.code-block .c-str  { color: #A3E635; }
-.code-block .c-auth { color: #F59E0B; }
+html[data-theme="dark"] .code-block {
+  background: #111827;
+  border: 1px solid var(--border);
+}
+.c-dim  { color: #4B5563; }
+.c-key  { color: #60A5FA; }
+.c-val  { color: #34C471; }
+.c-str  { color: #A3E635; }
+.c-auth { color: rgba(255,255,255,0.7); }
 
-/* Endpoints */
+/* ── AUTH BOX ── */
+.auth-box {
+  background: var(--card-bg);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--green);
+  border-radius: var(--radius-sm);
+  padding: 20px 22px; margin-top: 20px;
+}
+.auth-box-title {
+  font-size: 10px; font-weight: 700; letter-spacing: 1.2px;
+  text-transform: uppercase; color: var(--green); margin-bottom: 8px;
+}
+.auth-box p { font-size: 13px; color: var(--text-2); line-height: 1.7; margin-bottom: 10px; }
+.auth-box p:last-child { margin-bottom: 0; }
+
+/* ── ENDPOINTS ── */
 .endpoint-list { display: flex; flex-direction: column; gap: 8px; margin-top: 20px; }
 
 .endpoint {
@@ -135,10 +167,7 @@
   font-family: 'JetBrains Mono', monospace;
   font-size: 10px; font-weight: 700; letter-spacing: 1px;
   padding: 3px 8px; border-radius: 4px; flex-shrink: 0;
-}
-.method-get {
-  background: var(--green-bg);
-  color: var(--green-d);
+  background: var(--green-bg); color: var(--green-d);
   border: 1px solid var(--green-dim);
 }
 
@@ -148,14 +177,13 @@
 }
 
 .endpoint-summary {
-  font-size: 12px; color: var(--muted);
-  display: none;
+  font-size: 12px; color: var(--muted); display: none;
 }
 @media (min-width: 600px) { .endpoint-summary { display: block; } }
 
 .endpoint-chevron {
-  color: var(--muted); font-size: 16px; flex-shrink: 0;
-  transition: transform 0.25s;
+  color: var(--muted); font-size: 16px;
+  transition: transform 0.25s; flex-shrink: 0;
 }
 .endpoint.open .endpoint-chevron { transform: rotate(180deg); }
 
@@ -164,14 +192,10 @@
   transition: max-height 0.35s ease;
   border-top: 0px solid var(--border);
 }
-.endpoint.open .endpoint-body {
-  max-height: 1000px;
-  border-top-width: 1px;
-}
-
+.endpoint.open .endpoint-body { max-height: 800px; border-top-width: 1px; }
 .endpoint-body-inner { padding: 16px; }
 
-/* Param table */
+/* ── PARAM TABLE ── */
 .param-table {
   width: 100%; border-collapse: collapse;
   margin-bottom: 12px; font-size: 12px;
@@ -183,7 +207,7 @@
   font-weight: 600;
 }
 .param-table td {
-  padding: 8px 8px; border-bottom: 1px solid var(--border);
+  padding: 8px; border-bottom: 1px solid var(--border);
   vertical-align: top;
 }
 .param-table tr:last-child td { border-bottom: none; }
@@ -193,28 +217,8 @@
 .p-req  { color: var(--green); font-size: 10px; font-weight: 600; }
 .p-opt  { color: var(--muted); font-size: 10px; }
 
-/* Access box */
-.access-box {
-  background: var(--green-bg);
-  border: 1px solid var(--green-dim);
-  border-radius: var(--radius);
-  padding: 32px; text-align: center;
-  margin-top: 24px;
-}
-.access-box h3 {
-  font-family: var(--patrick);
-  font-size: 24px; color: var(--text); margin-bottom: 8px;
-}
-.access-box p {
-  font-size: 14px; color: var(--text-2);
-  max-width: 440px; margin: 0 auto 24px;
-}
-.access-note {
-  font-size: 11px; color: var(--muted); margin-top: 12px;
-}
-
-/* Notice */
-.api-notice {
+/* ── NOTICE ── */
+.dev-notice {
   background: var(--card-bg);
   border: 1px solid var(--border);
   border-left: 3px solid var(--green);
@@ -222,16 +226,55 @@
   padding: 12px 16px; font-size: 13px;
   color: var(--text-2); margin-bottom: 20px;
 }
-.api-notice strong { color: var(--text); }
+.dev-notice strong { color: var(--text); }
 
-/* Responsive */
+/* ── ACCESS BOX ── */
+.access-box {
+  background: var(--green-bg);
+  border: 1px solid var(--green-dim);
+  border-radius: var(--radius);
+  padding: 32px; text-align: center; margin-top: 24px;
+}
+.access-box h3 {
+  font-family: var(--patrick);
+  font-size: 24px; color: var(--text); margin-bottom: 8px;
+}
+.access-box p {
+  font-size: 14px; color: var(--text-2);
+  max-width: 440px; margin: 0 auto 24px; line-height: 1.7;
+}
+.access-note { font-size: 11px; color: var(--muted); margin-top: 12px; }
+
+/* ── SELF HOST STEPS ── */
+.sh-steps { display: flex; flex-direction: column; margin-top: 20px; }
+.sh-step {
+  display: grid; grid-template-columns: 36px 1fr;
+  gap: 16px; padding: 20px 0;
+  border-bottom: 1px solid var(--border);
+  align-items: flex-start;
+}
+.sh-step:last-child { border-bottom: none; }
+.sh-num {
+  font-family: var(--patrick);
+  font-size: 28px; color: var(--green-dim); line-height: 1;
+}
+.sh-title { font-size: 14px; font-weight: 700; color: var(--text); margin-bottom: 6px; }
+.sh-desc  { font-size: 13px; color: var(--text-2); line-height: 1.7; }
+.sh-desc code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 11px; background: var(--card-bg);
+  border: 1px solid var(--border);
+  padding: 1px 5px; border-radius: 3px; color: var(--green);
+}
+
+/* ── RESPONSIVE ── */
 @media (max-width: 640px) {
-  .api-wrap { padding: 0 16px 60px; }
-  .api-hero { padding: 36px 0 36px; }
-  .api-section { padding: 36px 0; }
-  .api-cta-row { flex-direction: column; align-items: stretch; }
+  .dev-wrap { padding: 0 16px 60px; }
+  .dev-hero { padding: 36px 0; }
+  .dev-section { padding: 36px 0; }
+  .dev-cta-row { flex-direction: column; align-items: stretch; }
   .endpoint-path { font-size: 11px; word-break: break-all; }
-  .access-box { padding: 24px 18px; }
+  .access-box { padding: 24px 16px; }
   .code-block { font-size: 11px; }
 }
 </style>
@@ -240,10 +283,10 @@
 
 <nav class="nav-simple">
   <a href="/" class="nav-logo">
-    <img src="/fork.svg" alt="ToMenu" height="26" onerror="this.style.display='none'">
+    <img src="/favicon.svg" alt="ToMenu" height="26" onerror="this.style.display='none'">
     <span class="nav-logo-text">ToMenu</span>
   </a>
-  <div style="display:flex; align-items:center; gap:10px;">
+  <div class="nav-right-row">
     <button class="lang-btn" id="lang-btn" onclick="cycleLang()">EN</button>
     <a href="/" class="nav-back">
       <svg width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"
@@ -255,64 +298,124 @@
   </div>
 </nav>
 
-<div class="api-wrap">
+<div class="dev-wrap">
 
   <!-- HERO -->
-  <div class="api-hero">
-    <div class="api-hero-tag">
-      <span style="width:6px;height:6px;border-radius:50%;background:var(--green);display:inline-block;"></span>
-      <span data-i18n="hero.tag">Beta · Free during beta</span>
+  <div class="dev-hero">
+    <div class="dev-hero-tag">
+      <span class="dot"></span>
+      <span data-i18n="hero.tag">Open Source · Beta</span>
     </div>
-    <h1 data-i18n="hero.title">Lunch menus, structured & accessible.</h1>
-    <p data-i18n="hero.sub">ToMenu scrapes daily lunch menus from Slovak restaurants and exposes them via a clean REST API. Filter by city, day, allergens, price, and delivery — then build whatever you want on top.</p>
-    <div class="api-cta-row">
-      <a href="#access" class="btn-primary" data-i18n="hero.cta1">Get API access</a>
-      <a href="#endpoints" class="btn-ghost" data-i18n="hero.cta2">View endpoints</a>
+    <h1 data-i18n="hero.title">Built in the open. Free to use and fork.</h1>
+    <p data-i18n="hero.sub">ToMenu is fully open source. The app, the backend, and the website are all public on GitHub. You can self-host, contribute, or build on top of the REST API.</p>
+    <div class="dev-cta-row">
+      <a href="https://github.com/toomcis/tomenu-app" target="_blank" rel="noopener" class="btn-primary">
+        <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0 1 12 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+        <span data-i18n="hero.cta.github">View on GitHub</span>
+      </a>
+      <a href="#api" class="btn-ghost" data-i18n="hero.cta.api">API reference</a>
+      <a href="#selfhost" class="btn-ghost" data-i18n="hero.cta.selfhost">Self-hosting</a>
     </div>
+  </div>
 
-    <div class="api-features">
-      <div class="api-feat">
-        <div class="api-feat-icon">📅</div>
-        <div class="api-feat-title" data-i18n="feat.week.t">Full week</div>
-        <div class="api-feat-desc" data-i18n="feat.week.d">Query any day of the current week, not just today.</div>
+  <!-- REPOS / OSS -->
+  <div class="dev-section" id="repos">
+    <div class="section-eyebrow" data-i18n="repos.eyebrow">Repositories</div>
+    <h2 data-i18n="repos.title">What's open source</h2>
+    <p data-i18n="repos.sub">All repos are under the toomcis GitHub account. The app and backend are the main ones to look at.</p>
+
+    <div class="oss-list">
+      <div class="oss-item">
+        <span class="oss-badge open" data-i18n="oss.open">Open</span>
+        <div class="oss-info">
+          <div class="oss-title">ToMenu App — <a href="https://github.com/toomcis/tomenu-app" target="_blank" rel="noopener">toomcis/tomenu-app</a></div>
+          <div class="oss-desc" data-i18n="oss.app.desc">The Flutter Android app. Full source including FYP feed, swipe deck, auth, onboarding, and push notifications.</div>
+        </div>
       </div>
-      <div class="api-feat">
-        <div class="api-feat-icon">⚗️</div>
-        <div class="api-feat-title" data-i18n="feat.allergen.t">Allergen filtering</div>
-        <div class="api-feat-desc" data-i18n="feat.allergen.d">14 standard EU allergens tracked per dish.</div>
+      <div class="oss-item">
+        <span class="oss-badge open" data-i18n="oss.open">Open</span>
+        <div class="oss-info">
+          <div class="oss-title">ToMenu Backend — <a href="https://github.com/toomcis/tomenu-backend" target="_blank" rel="noopener">toomcis/tomenu-backend</a></div>
+          <div class="oss-desc" data-i18n="oss.backend.desc">Python Flask API + Cloudflare Worker auth. Scraper, menu endpoints, taste profile engine. Runs on Docker.</div>
+        </div>
       </div>
-      <div class="api-feat">
-        <div class="api-feat-icon">🛵</div>
-        <div class="api-feat-title" data-i18n="feat.delivery.t">Delivery aware</div>
-        <div class="api-feat-desc" data-i18n="feat.delivery.d">Know which restaurants offer delivery before opening the menu.</div>
+      <div class="oss-item">
+        <span class="oss-badge open" data-i18n="oss.open">Open</span>
+        <div class="oss-info">
+          <div class="oss-title">ToMenu Website — <a href="https://github.com/toomcis/tomenu-website" target="_blank" rel="noopener">toomcis/tomenu-website</a></div>
+          <div class="oss-desc" data-i18n="oss.web.desc">This website. Static HTML/CSS/JS, no build step, Cloudflare Pages.</div>
+        </div>
       </div>
-      <div class="api-feat">
-        <div class="api-feat-icon">🏗️</div>
-        <div class="api-feat-title" data-i18n="feat.build.t">Build anything</div>
-        <div class="api-feat-desc" data-i18n="feat.build.d">Telegram bots, office tools, mobile apps — it's just JSON.</div>
+      <div class="oss-item">
+        <span class="oss-badge partial" data-i18n="oss.partial">Viewable</span>
+        <div class="oss-info">
+          <div class="oss-title" data-i18n="oss.brand.title">Branding assets</div>
+          <div class="oss-desc" data-i18n="oss.brand.desc">Logos and brand guidelines are public but not commercially usable. You can view and reference them, not resell or rebrand with them.</div>
+        </div>
+      </div>
+      <div class="oss-item">
+        <span class="oss-badge closed" data-i18n="oss.closed">Closed</span>
+        <div class="oss-info">
+          <div class="oss-title" data-i18n="oss.db.title">Restaurant database &amp; scraper rules</div>
+          <div class="oss-desc" data-i18n="oss.db.desc">The scraped restaurant data, per-site scraper configs, and business logic are not open source. This is the commercial core of the product.</div>
+        </div>
       </div>
     </div>
   </div>
 
-  <!-- AUTH -->
-  <div class="api-section" id="auth">
-    <div class="section-eyebrow" data-i18n="auth.eyebrow">Authentication</div>
-    <h2 data-i18n="auth.title">Authentication</h2>
-    <p data-i18n="auth.sub">All API requests require an API key passed in the Authorization header. Keys are free during beta — request one below.</p>
+  <!-- SELF HOST -->
+  <div class="dev-section" id="selfhost">
+    <div class="section-eyebrow" data-i18n="sh.eyebrow">Self-hosting</div>
+    <h2 data-i18n="sh.title">Run it yourself</h2>
+    <p data-i18n="sh.sub">The backend is Dockerized and runs on any Linux server. You'll need a Cloudflare account for D1 (database) and the auth Worker.</p>
+
+    <div class="sh-steps">
+      <div class="sh-step">
+        <div class="sh-num">01</div>
+        <div>
+          <div class="sh-title" data-i18n="sh.1.title">Clone the backend</div>
+          <div class="sh-desc" data-i18n="sh.1.desc">Clone <code>toomcis/tomenu-backend</code> and copy <code>.env.example</code> to <code>.env</code>. Fill in your Cloudflare credentials, D1 database ID, and Firebase config.</div>
+        </div>
+      </div>
+      <div class="sh-step">
+        <div class="sh-num">02</div>
+        <div>
+          <div class="sh-title" data-i18n="sh.2.title">Set up Cloudflare</div>
+          <div class="sh-desc" data-i18n="sh.2.desc">Create a D1 database and run the schema migrations. Deploy the Cloudflare Worker from <code>src/index.js</code> using <code>wrangler deploy</code>. The Worker handles auth — the Flask API trusts it.</div>
+        </div>
+      </div>
+      <div class="sh-step">
+        <div class="sh-num">03</div>
+        <div>
+          <div class="sh-title" data-i18n="sh.3.title">Start with Docker</div>
+          <div class="sh-desc" data-i18n="sh.3.desc">Run <code>docker compose up -d</code>. The Flask API starts on port 5000. The scraper runs on a daily cron inside the container. Point your domain at the server.</div>
+        </div>
+      </div>
+      <div class="sh-step">
+        <div class="sh-num">04</div>
+        <div>
+          <div class="sh-title" data-i18n="sh.4.title">Build the app</div>
+          <div class="sh-desc" data-i18n="sh.4.desc">Clone <code>toomcis/tomenu-app</code>, update the base URLs in <code>lib/core/api_client.dart</code> to point at your server, and build with <code>flutter build apk</code>.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- API REFERENCE -->
+  <div class="dev-section" id="api">
+    <div class="section-eyebrow" data-i18n="api.eyebrow">API Reference</div>
+    <h2 data-i18n="api.title">REST API</h2>
+    <p data-i18n="api.sub">The public API is available at <strong>api.tomenu.sk</strong>. All endpoints require an API key during beta. Keys are free — request one below.</p>
+
     <div class="auth-box">
-      <div class="auth-box-title" data-i18n="auth.box.title">Authorization header</div>
-      <p data-i18n="auth.box.sub">Include your key with every request:</p>
+      <div class="auth-box-title" data-i18n="auth.title">Authorization</div>
+      <p data-i18n="auth.sub">Pass your key in the Authorization header with every request:</p>
       <div class="code-block">GET https://api.tomenu.sk/api/levice/menu
 <span class="c-auth">Authorization:</span> your_api_key_here</div>
-      <p data-i18n="auth.box.note">Keys are personal and linked to your email. Do not share them.</p>
+      <p data-i18n="auth.note">Keys are personal. Do not commit them to public repos.</p>
     </div>
-  </div>
 
-  <!-- ENDPOINTS -->
-  <div class="api-section" id="endpoints">
-    <div class="section-eyebrow" data-i18n="ep.eyebrow">Reference</div>
-    <h2 data-i18n="ep.title">API Endpoints</h2>
-    <div class="api-notice">
+    <div class="dev-notice" style="margin-top:20px;">
       <strong>Base URL:</strong> https://api.tomenu.sk
     </div>
 
@@ -320,41 +423,38 @@
 
       <div class="endpoint" id="ep-cities">
         <div class="endpoint-header" onclick="toggleEp('ep-cities')">
-          <span class="method-badge method-get">GET</span>
+          <span class="method-badge">GET</span>
           <span class="endpoint-path">/api/cities</span>
-          <span class="endpoint-summary" data-i18n="ep.cities.s">List all available cities</span>
+          <span class="endpoint-summary" data-i18n="ep.cities.s">List all cities</span>
           <span class="endpoint-chevron">▾</span>
         </div>
         <div class="endpoint-body">
           <div class="endpoint-body-inner">
-            <p data-i18n="ep.cities.d">Returns all cities that have been scraped at least once.</p>
+            <p style="font-size:13px;color:var(--text-2);margin-bottom:10px;" data-i18n="ep.cities.d">Returns all cities with scraped data.</p>
             <div class="code-block"><span class="c-dim">// Response</span>
-[
-  { <span class="c-key">"id"</span>: <span class="c-val">1</span>, <span class="c-key">"name"</span>: <span class="c-str">"Levice"</span>, <span class="c-key">"slug"</span>: <span class="c-str">"levice"</span> }
-]</div>
+[{ <span class="c-key">"id"</span>: <span class="c-val">1</span>, <span class="c-key">"name"</span>: <span class="c-str">"Levice"</span>, <span class="c-key">"slug"</span>: <span class="c-str">"levice"</span> }]</div>
           </div>
         </div>
       </div>
 
       <div class="endpoint" id="ep-week">
         <div class="endpoint-header" onclick="toggleEp('ep-week')">
-          <span class="method-badge method-get">GET</span>
+          <span class="method-badge">GET</span>
           <span class="endpoint-path">/api/{city}/week</span>
-          <span class="endpoint-summary" data-i18n="ep.week.s">Which days have data this week</span>
+          <span class="endpoint-summary" data-i18n="ep.week.s">Days with data this week</span>
           <span class="endpoint-chevron">▾</span>
         </div>
         <div class="endpoint-body">
           <div class="endpoint-body-inner">
             <table class="param-table">
-              <thead><tr><th data-i18n="th.param">Param</th><th data-i18n="th.type">Type</th><th data-i18n="th.desc">Description</th><th></th></tr></thead>
+              <thead><tr><th>Param</th><th>Type</th><th>Description</th><th></th></tr></thead>
               <tbody>
-                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc" data-i18n="p.city">City slug e.g. <code>levice</code></td><td class="p-req" data-i18n="p.req">required</td></tr>
+                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc">City slug e.g. <code>levice</code></td><td class="p-req">required</td></tr>
               </tbody>
             </table>
             <div class="code-block"><span class="c-dim">// Response</span>
 [
-  { <span class="c-key">"date"</span>: <span class="c-str">"2026-03-10"</span>, <span class="c-key">"has_data"</span>: <span class="c-val">true</span>, <span class="c-key">"item_count"</span>: <span class="c-val">182</span> },
-  { <span class="c-key">"date"</span>: <span class="c-str">"2026-03-11"</span>, <span class="c-key">"has_data"</span>: <span class="c-val">false</span>, <span class="c-key">"item_count"</span>: <span class="c-val">0</span> }
+  { <span class="c-key">"date"</span>: <span class="c-str">"2026-03-10"</span>, <span class="c-key">"has_data"</span>: <span class="c-val">true</span>, <span class="c-key">"item_count"</span>: <span class="c-val">182</span> }
 ]</div>
           </div>
         </div>
@@ -362,19 +462,19 @@
 
       <div class="endpoint" id="ep-restaurants">
         <div class="endpoint-header" onclick="toggleEp('ep-restaurants')">
-          <span class="method-badge method-get">GET</span>
+          <span class="method-badge">GET</span>
           <span class="endpoint-path">/api/{city}/restaurants</span>
-          <span class="endpoint-summary" data-i18n="ep.rests.s">List restaurants for a city</span>
+          <span class="endpoint-summary" data-i18n="ep.rests.s">List restaurants</span>
           <span class="endpoint-chevron">▾</span>
         </div>
         <div class="endpoint-body">
           <div class="endpoint-body-inner">
             <table class="param-table">
-              <thead><tr><th data-i18n="th.param">Param</th><th data-i18n="th.type">Type</th><th data-i18n="th.desc">Description</th><th></th></tr></thead>
+              <thead><tr><th>Param</th><th>Type</th><th>Description</th><th></th></tr></thead>
               <tbody>
-                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc" data-i18n="p.city">City slug</td><td class="p-req" data-i18n="p.req">required</td></tr>
-                <tr><td class="p-name">date</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.date">YYYY-MM-DD, defaults to today</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
-                <tr><td class="p-name">delivery</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.delivery">true/false — filter by delivery</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
+                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc">City slug</td><td class="p-req">required</td></tr>
+                <tr><td class="p-name">date</td><td class="p-type">query</td><td class="p-desc">YYYY-MM-DD, defaults to today</td><td class="p-opt">optional</td></tr>
+                <tr><td class="p-name">delivery</td><td class="p-type">query</td><td class="p-desc">true/false</td><td class="p-opt">optional</td></tr>
               </tbody>
             </table>
           </div>
@@ -383,7 +483,7 @@
 
       <div class="endpoint" id="ep-restaurant">
         <div class="endpoint-header" onclick="toggleEp('ep-restaurant')">
-          <span class="method-badge method-get">GET</span>
+          <span class="method-badge">GET</span>
           <span class="endpoint-path">/api/{city}/restaurants/{slug}</span>
           <span class="endpoint-summary" data-i18n="ep.rest.s">Full menu for one restaurant</span>
           <span class="endpoint-chevron">▾</span>
@@ -391,23 +491,24 @@
         <div class="endpoint-body">
           <div class="endpoint-body-inner">
             <table class="param-table">
-              <thead><tr><th data-i18n="th.param">Param</th><th data-i18n="th.type">Type</th><th data-i18n="th.desc">Description</th><th></th></tr></thead>
+              <thead><tr><th>Param</th><th>Type</th><th>Description</th><th></th></tr></thead>
               <tbody>
-                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc" data-i18n="p.city">City slug</td><td class="p-req" data-i18n="p.req">required</td></tr>
-                <tr><td class="p-name">slug</td><td class="p-type">path</td><td class="p-desc" data-i18n="p.slug">Restaurant slug</td><td class="p-req" data-i18n="p.req">required</td></tr>
-                <tr><td class="p-name">date</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.date">YYYY-MM-DD, defaults to today</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
+                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc">City slug</td><td class="p-req">required</td></tr>
+                <tr><td class="p-name">slug</td><td class="p-type">path</td><td class="p-desc">Restaurant slug</td><td class="p-req">required</td></tr>
+                <tr><td class="p-name">date</td><td class="p-type">query</td><td class="p-desc">YYYY-MM-DD, defaults to today</td><td class="p-opt">optional</td></tr>
               </tbody>
             </table>
             <div class="code-block"><span class="c-dim">// Response</span>
 {
-  <span class="c-key">"name"</span>: <span class="c-str">"Reštaurácia Moja"</span>,
+  <span class="c-key">"name"</span>: <span class="c-str">"Reštaurácia Centrál"</span>,
   <span class="c-key">"delivery"</span>: <span class="c-val">true</span>,
   <span class="c-key">"address"</span>: <span class="c-str">"Ul. Sv. Michala 12, Levice"</span>,
   <span class="c-key">"menu"</span>: [
     {
-      <span class="c-key">"type"</span>: <span class="c-str">"soup"</span>,
-      <span class="c-key">"name"</span>: <span class="c-str">"Paradajková polievka"</span>,
-      <span class="c-key">"price_eur"</span>: <span class="c-val">1.40</span>,
+      <span class="c-key">"type"</span>: <span class="c-str">"main"</span>,
+      <span class="c-key">"name"</span>: <span class="c-str">"Sviečková na smotane"</span>,
+      <span class="c-key">"price_eur"</span>: <span class="c-val">6.90</span>,
+      <span class="c-key">"weight_g"</span>: <span class="c-val">300</span>,
       <span class="c-key">"allergens"</span>: [<span class="c-val">1</span>, <span class="c-val">7</span>]
     }
   ]
@@ -418,7 +519,7 @@
 
       <div class="endpoint" id="ep-menu">
         <div class="endpoint-header" onclick="toggleEp('ep-menu')">
-          <span class="method-badge method-get">GET</span>
+          <span class="method-badge">GET</span>
           <span class="endpoint-path">/api/{city}/menu</span>
           <span class="endpoint-summary" data-i18n="ep.menu.s">All dishes — filterable</span>
           <span class="endpoint-chevron">▾</span>
@@ -426,24 +527,20 @@
         <div class="endpoint-body">
           <div class="endpoint-body-inner">
             <table class="param-table">
-              <thead><tr><th data-i18n="th.param">Param</th><th data-i18n="th.type">Type</th><th data-i18n="th.desc">Description</th><th></th></tr></thead>
+              <thead><tr><th>Param</th><th>Type</th><th>Description</th><th></th></tr></thead>
               <tbody>
-                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc" data-i18n="p.city">City slug</td><td class="p-req" data-i18n="p.req">required</td></tr>
-                <tr><td class="p-name">date</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.date">YYYY-MM-DD, defaults to today</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
-                <tr><td class="p-name">type</td><td class="p-type">query</td><td class="p-desc"><code>soup</code> / <code>main</code> / <code>dessert</code></td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
-                <tr><td class="p-name">max_price</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.maxprice">Max price in EUR</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
-                <tr><td class="p-name">exclude_allergens</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.allergens">Comma-separated e.g. <code>1,7,14</code></td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
-                <tr><td class="p-name">delivery</td><td class="p-type">query</td><td class="p-desc">true/false</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
-                <tr><td class="p-name">limit</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.limit">Max results, default 50, max 200</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
-                <tr><td class="p-name">offset</td><td class="p-type">query</td><td class="p-desc" data-i18n="p.offset">Pagination offset</td><td class="p-opt" data-i18n="p.opt">optional</td></tr>
+                <tr><td class="p-name">city</td><td class="p-type">path</td><td class="p-desc">City slug</td><td class="p-req">required</td></tr>
+                <tr><td class="p-name">date</td><td class="p-type">query</td><td class="p-desc">YYYY-MM-DD, defaults to today</td><td class="p-opt">optional</td></tr>
+                <tr><td class="p-name">type</td><td class="p-type">query</td><td class="p-desc"><code>soup</code> / <code>main</code> / <code>dessert</code></td><td class="p-opt">optional</td></tr>
+                <tr><td class="p-name">max_price</td><td class="p-type">query</td><td class="p-desc">Max price in EUR</td><td class="p-opt">optional</td></tr>
+                <tr><td class="p-name">exclude_allergens</td><td class="p-type">query</td><td class="p-desc">Comma-separated e.g. <code>1,7,14</code></td><td class="p-opt">optional</td></tr>
+                <tr><td class="p-name">delivery</td><td class="p-type">query</td><td class="p-desc">true/false</td><td class="p-opt">optional</td></tr>
+                <tr><td class="p-name">limit</td><td class="p-type">query</td><td class="p-desc">Max results, default 50, max 200</td><td class="p-opt">optional</td></tr>
+                <tr><td class="p-name">offset</td><td class="p-type">query</td><td class="p-desc">Pagination offset</td><td class="p-opt">optional</td></tr>
               </tbody>
             </table>
             <div class="code-block"><span class="c-dim">// GET /api/levice/menu?type=main&max_price=6.00</span>
-{
-  <span class="c-key">"date"</span>: <span class="c-str">"2026-03-10"</span>,
-  <span class="c-key">"count"</span>: <span class="c-val">24</span>,
-  <span class="c-key">"results"</span>: [ <span class="c-dim">...</span> ]
-}</div>
+{ <span class="c-key">"date"</span>: <span class="c-str">"2026-03-10"</span>, <span class="c-key">"count"</span>: <span class="c-val">24</span>, <span class="c-key">"results"</span>: [ <span class="c-dim">...</span> ] }</div>
           </div>
         </div>
       </div>
@@ -452,15 +549,15 @@
   </div>
 
   <!-- ACCESS -->
-  <div class="api-section" id="access">
-    <div class="section-eyebrow" data-i18n="access.eyebrow">Access</div>
-    <h2 data-i18n="access.title">Get API Access</h2>
-    <p data-i18n="access.sub">Keys are issued manually during beta. Send a request and you'll get a key within a day or two. Free during beta, one key per developer.</p>
+  <div class="dev-section" id="access">
+    <div class="section-eyebrow" data-i18n="access.eyebrow">API Access</div>
+    <h2 data-i18n="access.title">Request an API key</h2>
+    <p data-i18n="access.sub">Keys are issued manually during beta. One per developer, free. Tell us what you're building and you'll hear back within a day or two.</p>
     <div class="access-box">
-      <h3 data-i18n="access.box.title">Request your API key</h3>
-      <p data-i18n="access.box.sub">Tell us what you're building. Keys are free during beta.</p>
+      <h3 data-i18n="access.box.title">Get your key</h3>
+      <p data-i18n="access.box.sub">Send a quick email — what you're building and expected usage. That's it.</p>
       <a class="btn-primary" onclick="openMailto(event)" href="#" data-i18n="access.btn">✉ Request access</a>
-      <p class="access-note" data-i18n="access.note">Opens a pre-filled email to contact@tomenu.sk — just hit send.</p>
+      <p class="access-note" data-i18n="access.note">Opens a pre-filled email to contact@tomenu.sk</p>
     </div>
   </div>
 
@@ -468,15 +565,18 @@
 
 <footer class="site-footer">
   <div class="footer-main">
-    <span>© 2025 ToMenu · <a href="/">tomenu.sk</a> · <a href="https://github.com/toomcis/tomenu-app" target="_blank" rel="noopener">GitHub</a></span>
+    <span>© 2026 ToMenu ·
+      <a href="/">tomenu.sk</a> ·
+      <a href="https://github.com/toomcis/tomenu-app" target="_blank" rel="noopener">GitHub</a>
+    </span>
     <span><a href="mailto:contact@tomenu.sk">contact@tomenu.sk</a></span>
   </div>
   <div class="footer-legal">
-    <a href="/privacy">Privacy Policy</a>
+    <a href="/privacy" data-i18n="footer.privacy">Privacy Policy</a>
     <span class="sep">·</span>
-    <a href="/tos">Terms of Service</a>
+    <a href="/tos" data-i18n="footer.tos">Terms of Service</a>
     <span class="sep">·</span>
-    <a href="/deletion">Data Deletion</a>
+    <a href="/deletion" data-i18n="footer.deletion">Data Deletion</a>
     <span class="sep">·</span>
     <span class="footer-beta">● Beta</span>
   </div>
@@ -488,160 +588,127 @@ let lang = 'en';
 
 const T = {
   en: {
-    'nav.back':          'Back',
-    'hero.tag':          'Beta · Free during beta',
-    'hero.title':        'Lunch menus, structured & accessible.',
-    'hero.sub':          'ToMenu scrapes daily lunch menus from Slovak restaurants and exposes them via a clean REST API. Filter by city, day, allergens, price, and delivery — then build whatever you want on top.',
-    'hero.cta1':         'Get API access',
-    'hero.cta2':         'View endpoints',
-    'feat.week.t':       'Full week',
-    'feat.week.d':       'Query any day of the current week, not just today.',
-    'feat.allergen.t':   'Allergen filtering',
-    'feat.allergen.d':   '14 standard EU allergens tracked per dish.',
-    'feat.delivery.t':   'Delivery aware',
-    'feat.delivery.d':   'Know which restaurants offer delivery before opening the menu.',
-    'feat.build.t':      'Build anything',
-    'feat.build.d':      'Telegram bots, office tools, mobile apps — it\'s just JSON.',
-    'auth.eyebrow':      'Authentication',
-    'auth.title':        'Authentication',
-    'auth.sub':          'All API requests require an API key passed in the Authorization header. Keys are free during beta — request one below.',
-    'auth.box.title':    'Authorization header',
-    'auth.box.sub':      'Include your key with every request:',
-    'auth.box.note':     'Keys are personal and linked to your email. Do not share them.',
-    'ep.eyebrow':        'Reference',
-    'ep.title':          'API Endpoints',
-    'ep.cities.s':       'List all available cities',
-    'ep.cities.d':       'Returns all cities that have been scraped at least once.',
-    'ep.week.s':         'Which days have data this week',
-    'ep.rests.s':        'List restaurants for a city',
-    'ep.rest.s':         'Full menu for one restaurant',
-    'ep.menu.s':         'All dishes — filterable',
-    'th.param':          'Param',
-    'th.type':           'Type',
-    'th.desc':           'Description',
-    'p.city':            'City slug e.g. levice',
-    'p.date':            'YYYY-MM-DD, defaults to today',
-    'p.delivery':        'true/false — filter by delivery',
-    'p.slug':            'Restaurant slug',
-    'p.maxprice':        'Max price in EUR',
-    'p.allergens':       'Comma-separated e.g. 1,7,14',
-    'p.limit':           'Max results, default 50, max 200',
-    'p.offset':          'Pagination offset',
-    'p.req':             'required',
-    'p.opt':             'optional',
-    'access.eyebrow':    'Access',
-    'access.title':      'Get API Access',
-    'access.sub':        'Keys are issued manually during beta. Send a request and you\'ll get a key within a day or two. Free during beta, one key per developer.',
-    'access.box.title':  'Request your API key',
-    'access.box.sub':    'Tell us what you\'re building. Keys are free during beta.',
-    'access.btn':        '✉ Request access',
-    'access.note':       'Opens a pre-filled email to contact@tomenu.sk — just hit send.',
-    'mailto.subject':    'ToMenu API Key Request',
-    'mailto.body':       'Hello,\n\nI would like to request access to the ToMenu API.\n\nName: \nWhat I\'m building: \nExpected usage: \n\nThank you,\n',
+    'nav.back':'Back','hero.tag':'Open Source · Beta',
+    'hero.title':'Built in the open. Free to use and fork.',
+    'hero.sub':'ToMenu is fully open source. The app, the backend, and the website are all public on GitHub. You can self-host, contribute, or build on top of the REST API.',
+    'hero.cta.github':'View on GitHub','hero.cta.api':'API reference','hero.cta.selfhost':'Self-hosting',
+    'repos.eyebrow':'Repositories','repos.title':'What\'s open source',
+    'repos.sub':'All repos are under the toomcis GitHub account.',
+    'oss.open':'Open','oss.partial':'Viewable','oss.closed':'Closed',
+    'oss.app.desc':'The Flutter Android app. FYP feed, swipe deck, auth, onboarding, push notifications.',
+    'oss.backend.desc':'Python Flask API + Cloudflare Worker auth. Scraper, menu endpoints, taste profile engine. Runs on Docker.',
+    'oss.web.desc':'This website. Static HTML/CSS/JS, no build step, Cloudflare Pages.',
+    'oss.brand.title':'Branding assets',
+    'oss.brand.desc':'Logos and brand guidelines are public but not commercially usable.',
+    'oss.db.title':'Restaurant database & scraper rules',
+    'oss.db.desc':'The scraped restaurant data, per-site scraper configs, and business logic are not open source. This is the commercial core of the product.',
+    'sh.eyebrow':'Self-hosting','sh.title':'Run it yourself',
+    'sh.sub':'The backend is Dockerized and runs on any Linux server. You\'ll need a Cloudflare account for D1 and the auth Worker.',
+    'sh.1.title':'Clone the backend',
+    'sh.1.desc':'Clone toomcis/tomenu-backend and copy .env.example to .env. Fill in your Cloudflare credentials, D1 database ID, and Firebase config.',
+    'sh.2.title':'Set up Cloudflare',
+    'sh.2.desc':'Create a D1 database and run the schema migrations. Deploy the Cloudflare Worker from src/index.js using wrangler deploy.',
+    'sh.3.title':'Start with Docker',
+    'sh.3.desc':'Run docker compose up -d. The Flask API starts on port 5000. The scraper runs on a daily cron inside the container.',
+    'sh.4.title':'Build the app',
+    'sh.4.desc':'Clone toomcis/tomenu-app, update the base URLs in lib/core/api_client.dart, and build with flutter build apk.',
+    'api.eyebrow':'API Reference','api.title':'REST API',
+    'api.sub':'The public API is available at api.tomenu.sk. All endpoints require an API key during beta.',
+    'auth.title':'Authorization','auth.sub':'Pass your key in the Authorization header with every request:',
+    'auth.note':'Keys are personal. Do not commit them to public repos.',
+    'ep.cities.s':'List all cities','ep.cities.d':'Returns all cities with scraped data.',
+    'ep.week.s':'Days with data this week','ep.rests.s':'List restaurants',
+    'ep.rest.s':'Full menu for one restaurant','ep.menu.s':'All dishes — filterable',
+    'access.eyebrow':'API Access','access.title':'Request an API key',
+    'access.sub':'Keys are issued manually during beta. One per developer, free. Tell us what you\'re building.',
+    'access.box.title':'Get your key',
+    'access.box.sub':'Send a quick email — what you\'re building and expected usage. That\'s it.',
+    'access.btn':'✉ Request access','access.note':'Opens a pre-filled email to contact@tomenu.sk',
+    'footer.privacy':'Privacy Policy','footer.tos':'Terms of Service','footer.deletion':'Data Deletion',
+    'mailto.subject':'ToMenu API Key Request',
+    'mailto.body':'Hello,\n\nI\'d like to request access to the ToMenu API.\n\nName: \nWhat I\'m building: \nExpected usage: \n\nThanks,\n',
   },
   sk: {
-    'nav.back':          'Späť',
-    'hero.tag':          'Beta · Zadarmo počas bety',
-    'hero.title':        'Obedové menu, štruktúrované a dostupné.',
-    'hero.sub':          'ToMenu každý deň zbiera obedové menu slovenských reštaurácií a sprístupňuje ich cez čisté REST API. Filtruj podľa mesta, dňa, alergénov, ceny a dovozu — a stav čokoľvek navrch.',
-    'hero.cta1':         'Získať API prístup',
-    'hero.cta2':         'Zobraziť endpointy',
-    'feat.week.t':       'Celý týždeň',
-    'feat.week.d':       'Zobraz menu ktorýkoľvek deň aktuálneho týždňa.',
-    'feat.allergen.t':   'Filtrovanie alergénov',
-    'feat.allergen.d':   '14 štandardných EU alergénov pri každom jedle.',
-    'feat.delivery.t':   'Sledovanie dovozu',
-    'feat.delivery.d':   'Zisti, ktoré reštaurácie ponúkajú dovoz ešte pred otvorením menu.',
-    'feat.build.t':      'Postav čokoľvek',
-    'feat.build.d':      'Telegram boty, firemné nástroje, mobilné aplikácie — je to len JSON.',
-    'auth.eyebrow':      'Autentifikácia',
-    'auth.title':        'Autentifikácia',
-    'auth.sub':          'Každá požiadavka vyžaduje API kľúč v hlavičke Authorization. Kľúče sú počas bety zadarmo.',
-    'auth.box.title':    'Hlavička Authorization',
-    'auth.box.sub':      'Priložte kľúč ku každej požiadavke:',
-    'auth.box.note':     'Kľúče sú osobné a viazané na váš e-mail. Nezdieľajte ich.',
-    'ep.eyebrow':        'Referencia',
-    'ep.title':          'API Endpointy',
-    'ep.cities.s':       'Zoznam dostupných miest',
-    'ep.cities.d':       'Vráti všetky mestá, ktoré boli aspoň raz scrapované.',
-    'ep.week.s':         'Ktoré dni majú dáta tento týždeň',
-    'ep.rests.s':        'Zoznam reštaurácií v meste',
-    'ep.rest.s':         'Celé menu jednej reštaurácie',
-    'ep.menu.s':         'Všetky jedlá — filtrovateľné',
-    'th.param':          'Parameter',
-    'th.type':           'Typ',
-    'th.desc':           'Popis',
-    'p.city':            'Slug mesta napr. levice',
-    'p.date':            'RRRR-MM-DD, predvolene dnes',
-    'p.delivery':        'true/false — filter podľa dovozu',
-    'p.slug':            'Slug reštaurácie',
-    'p.maxprice':        'Maximálna cena v EUR',
-    'p.allergens':       'Čísla oddelené čiarkou napr. 1,7,14',
-    'p.limit':           'Max výsledkov, predvolene 50, max 200',
-    'p.offset':          'Offset pre stránkovanie',
-    'p.req':             'povinný',
-    'p.opt':             'voliteľný',
-    'access.eyebrow':    'Prístup',
-    'access.title':      'Získať API prístup',
-    'access.sub':        'Kľúče sú vydávané manuálne. Pošli žiadosť a kľúč dostaneš do pár dní. Zadarmo počas bety, jeden kľúč na vývojára.',
-    'access.box.title':  'Požiadaj o API kľúč',
-    'access.box.sub':    'Povedz nám čo buduješ. Kľúče sú počas bety zadarmo.',
-    'access.btn':        '✉ Požiadať o prístup',
-    'access.note':       'Otvorí predvyplnený e-mail na contact@tomenu.sk — stačí odoslať.',
-    'mailto.subject':    'ToMenu Žiadosť o API kľúč',
-    'mailto.body':       'Dobrý deň,\n\nchcel/a by som požiadať o prístup k ToMenu API.\n\nMeno: \nČo budujem: \nPredpokladané využitie: \n\nĎakujem,\n',
+    'nav.back':'Späť','hero.tag':'Open Source · Beta',
+    'hero.title':'Postavené otvorene. Zadarmo na použitie aj fork.',
+    'hero.sub':'ToMenu je plne open-source. Aplikácia, backend aj web sú verejné na GitHube. Môžete si to hostiť sami, prispievať alebo stavať nad REST API.',
+    'hero.cta.github':'Zobraziť na GitHub','hero.cta.api':'API referencia','hero.cta.selfhost':'Self-hosting',
+    'repos.eyebrow':'Repozitáre','repos.title':'Čo je open-source',
+    'repos.sub':'Všetky repozitáre sú pod GitHub účtom toomcis.',
+    'oss.open':'Otvorené','oss.partial':'Verejné','oss.closed':'Zatvorené',
+    'oss.app.desc':'Flutter Android aplikácia. FYP feed, swipe deck, auth, onboarding, push notifikácie.',
+    'oss.backend.desc':'Python Flask API + Cloudflare Worker auth. Scraper, menu endpointy, chuťový profil. Beží na Dockeri.',
+    'oss.web.desc':'Táto webstránka. Statický HTML/CSS/JS, bez build stepu, Cloudflare Pages.',
+    'oss.brand.title':'Brandingové podklady',
+    'oss.brand.desc':'Logá a brand guidelines sú verejné, ale nie sú komerčne použiteľné.',
+    'oss.db.title':'Databáza reštaurácií a scraper pravidlá',
+    'oss.db.desc':'Scrapnuté dáta reštaurácií, scraper konfigurácie a business logika nie sú open-source.',
+    'sh.eyebrow':'Self-hosting','sh.title':'Spustite si to sami',
+    'sh.sub':'Backend je dockerizovaný a beží na akomkoľvek Linux serveri. Potrebujete Cloudflare účet pre D1 a auth Worker.',
+    'sh.1.title':'Naklonujte backend',
+    'sh.1.desc':'Naklonujte toomcis/tomenu-backend a skopírujte .env.example na .env. Vyplňte Cloudflare prihlasovacie údaje, D1 ID a Firebase config.',
+    'sh.2.title':'Nastavte Cloudflare',
+    'sh.2.desc':'Vytvorte D1 databázu a spustite migrácie schémy. Nasaďte Cloudflare Worker pomocou wrangler deploy.',
+    'sh.3.title':'Spustite s Dockerom',
+    'sh.3.desc':'Spustite docker compose up -d. Flask API štartuje na porte 5000. Scraper beží na dennom crone.',
+    'sh.4.title':'Skompilujte aplikáciu',
+    'sh.4.desc':'Naklonujte toomcis/tomenu-app, aktualizujte base URL v lib/core/api_client.dart a skompilujte pomocou flutter build apk.',
+    'api.eyebrow':'API Referencia','api.title':'REST API',
+    'api.sub':'Verejné API je dostupné na api.tomenu.sk. Všetky endpointy vyžadujú API kľúč počas bety.',
+    'auth.title':'Autentifikácia','auth.sub':'Priložte kľúč v hlavičke Authorization ku každej požiadavke:',
+    'auth.note':'Kľúče sú osobné. Nevkladajte ich do verejných repozitárov.',
+    'ep.cities.s':'Zoznam miest','ep.cities.d':'Vráti všetky mestá so scrapnutými dátami.',
+    'ep.week.s':'Dni s dátami tento týždeň','ep.rests.s':'Zoznam reštaurácií',
+    'ep.rest.s':'Celé menu jednej reštaurácie','ep.menu.s':'Všetky jedlá — filtrovateľné',
+    'access.eyebrow':'API Prístup','access.title':'Požiadajte o API kľúč',
+    'access.sub':'Kľúče sú vydávané manuálne počas bety. Jeden na vývojára, zadarmo.',
+    'access.box.title':'Získajte kľúč',
+    'access.box.sub':'Pošlite krátky e-mail — čo staviate a predpokladané využitie.',
+    'access.btn':'✉ Požiadať o prístup','access.note':'Otvorí predvyplnený e-mail na contact@tomenu.sk',
+    'footer.privacy':'Zásady ochrany súkromia','footer.tos':'Podmienky používania','footer.deletion':'Vymazanie údajov',
+    'mailto.subject':'ToMenu Žiadosť o API kľúč',
+    'mailto.body':'Dobrý deň,\n\nchcel/a by som požiadať o prístup k ToMenu API.\n\nMeno: \nČo budujem: \nPredpokladané využitie: \n\nĎakujem,\n',
   },
   cs: {
-    'nav.back':          'Zpět',
-    'hero.tag':          'Beta · Zdarma během bety',
-    'hero.title':        'Obědová menu, strukturovaná a přístupná.',
-    'hero.sub':          'ToMenu každý den sbírá obědová menu slovenských restaurací a zpřístupňuje je přes čisté REST API. Filtruj podle města, dne, alergenů, ceny a dovozu.',
-    'hero.cta1':         'Získat API přístup',
-    'hero.cta2':         'Zobrazit endpointy',
-    'feat.week.t':       'Celý týden',
-    'feat.week.d':       'Zobraz menu kterýkoli den aktuálního týdne.',
-    'feat.allergen.t':   'Filtrování alergenů',
-    'feat.allergen.d':   '14 standardních EU alergenů u každého jídla.',
-    'feat.delivery.t':   'Sledování dovozu',
-    'feat.delivery.d':   'Zjisti, které restaurace nabízejí dovoz před otevřením menu.',
-    'feat.build.t':      'Postav cokoliv',
-    'feat.build.d':      'Telegram boty, firemní nástroje, mobilní aplikace — je to jen JSON.',
-    'auth.eyebrow':      'Autentizace',
-    'auth.title':        'Autentizace',
-    'auth.sub':          'Každý požadavek vyžaduje API klíč v hlavičce Authorization. Klíče jsou během bety zdarma.',
-    'auth.box.title':    'Hlavička Authorization',
-    'auth.box.sub':      'Přiložte klíč ke každému požadavku:',
-    'auth.box.note':     'Klíče jsou osobní a vázané na váš e-mail. Nesdílejte je.',
-    'ep.eyebrow':        'Reference',
-    'ep.title':          'API Endpointy',
-    'ep.cities.s':       'Seznam dostupných měst',
-    'ep.cities.d':       'Vrátí všechna města, která byla alespoň jednou scrapována.',
-    'ep.week.s':         'Které dny mají data tento týden',
-    'ep.rests.s':        'Seznam restaurací ve městě',
-    'ep.rest.s':         'Celé menu jedné restaurace',
-    'ep.menu.s':         'Všechna jídla — filtrovatelná',
-    'th.param':          'Parametr',
-    'th.type':           'Typ',
-    'th.desc':           'Popis',
-    'p.city':            'Slug města např. levice',
-    'p.date':            'RRRR-MM-DD, výchozí dnes',
-    'p.delivery':        'true/false — filtr podle dovozu',
-    'p.slug':            'Slug restaurace',
-    'p.maxprice':        'Maximální cena v EUR',
-    'p.allergens':       'Čísla oddělená čárkou např. 1,7,14',
-    'p.limit':           'Max výsledků, výchozí 50, max 200',
-    'p.offset':          'Offset pro stránkování',
-    'p.req':             'povinný',
-    'p.opt':             'volitelný',
-    'access.eyebrow':    'Přístup',
-    'access.title':      'Získat API přístup',
-    'access.sub':        'Klíče jsou vydávány ručně. Pošli žádost a klíč dostaneš do pár dní. Zdarma během bety.',
-    'access.box.title':  'Požádej o API klíč',
-    'access.box.sub':    'Řekni nám co stavíš. Klíče jsou během bety zdarma.',
-    'access.btn':        '✉ Požádat o přístup',
-    'access.note':       'Otevře předvyplněný e-mail na contact@tomenu.sk — stačí odeslat.',
-    'mailto.subject':    'ToMenu Žádost o API klíč',
-    'mailto.body':       'Dobrý den,\n\nrád/a bych požádal/a o přístup k ToMenu API.\n\nJméno: \nCo stavím: \nPředpokládané využití: \n\nDěkuji,\n',
+    'nav.back':'Zpět','hero.tag':'Open Source · Beta',
+    'hero.title':'Postaveno otevřeně. Zdarma k použití i forknutí.',
+    'hero.sub':'ToMenu je plně open-source. Aplikace, backend i web jsou veřejné na GitHubu.',
+    'hero.cta.github':'Zobrazit na GitHub','hero.cta.api':'API reference','hero.cta.selfhost':'Self-hosting',
+    'repos.eyebrow':'Repozitáře','repos.title':'Co je open-source',
+    'repos.sub':'Všechny repozitáře jsou pod GitHub účtem toomcis.',
+    'oss.open':'Otevřené','oss.partial':'Veřejné','oss.closed':'Zavřené',
+    'oss.app.desc':'Flutter Android aplikace. FYP feed, swipe deck, auth, onboarding, push notifikace.',
+    'oss.backend.desc':'Python Flask API + Cloudflare Worker auth. Scraper, menu endpointy, chuťový profil. Běží na Dockeru.',
+    'oss.web.desc':'Tato webová stránka. Statický HTML/CSS/JS, bez build stepu, Cloudflare Pages.',
+    'oss.brand.title':'Brandingové podklady',
+    'oss.brand.desc':'Loga a brand guidelines jsou veřejné, ale nejsou komerčně použitelné.',
+    'oss.db.title':'Databáze restaurací a scraper pravidla',
+    'oss.db.desc':'Scrapnutá data restaurací, scraper konfigurace a business logika nejsou open-source.',
+    'sh.eyebrow':'Self-hosting','sh.title':'Spusťte si to sami',
+    'sh.sub':'Backend je dockerizovaný a běží na jakémkoli Linux serveru.',
+    'sh.1.title':'Naklonujte backend',
+    'sh.1.desc':'Naklonujte toomcis/tomenu-backend a zkopírujte .env.example na .env.',
+    'sh.2.title':'Nastavte Cloudflare',
+    'sh.2.desc':'Vytvořte D1 databázi a spusťte migrace schématu. Nasaďte Worker pomocí wrangler deploy.',
+    'sh.3.title':'Spusťte s Dockerem',
+    'sh.3.desc':'Spusťte docker compose up -d. Flask API startuje na portu 5000.',
+    'sh.4.title':'Zkompilujte aplikaci',
+    'sh.4.desc':'Naklonujte toomcis/tomenu-app, aktualizujte base URL v lib/core/api_client.dart a zkompilujte pomocí flutter build apk.',
+    'api.eyebrow':'API Reference','api.title':'REST API',
+    'api.sub':'Veřejné API je dostupné na api.tomenu.sk. Všechny endpointy vyžadují API klíč během bety.',
+    'auth.title':'Autentizace','auth.sub':'Přiložte klíč v hlavičce Authorization ke každému požadavku:',
+    'auth.note':'Klíče jsou osobní. Nevkládejte je do veřejných repozitářů.',
+    'ep.cities.s':'Seznam měst','ep.cities.d':'Vrátí všechna města se scrapnutými daty.',
+    'ep.week.s':'Dny s daty tento týden','ep.rests.s':'Seznam restaurací',
+    'ep.rest.s':'Celé menu jedné restaurace','ep.menu.s':'Všechna jídla — filtrovatelná',
+    'access.eyebrow':'API Přístup','access.title':'Požádejte o API klíč',
+    'access.sub':'Klíče jsou vydávány ručně během bety. Jeden na vývojáře, zdarma.',
+    'access.box.title':'Získejte klíč',
+    'access.box.sub':'Pošlete krátký e-mail — co stavíte a předpokládané využití.',
+    'access.btn':'✉ Požádat o přístup','access.note':'Otevře předvyplněný e-mail na contact@tomenu.sk',
+    'footer.privacy':'Zásady ochrany soukromí','footer.tos':'Podmínky používání','footer.deletion':'Smazání dat',
+    'mailto.subject':'ToMenu Žádost o API klíč',
+    'mailto.body':'Dobrý den,\n\nrád/a bych požádal/a o přístup k ToMenu API.\n\nJméno: \nCo stavím: \nPředpokládané využití: \n\nDěkuji,\n',
   },
 };
 
@@ -660,8 +727,7 @@ function cycleLang() {
 }
 
 function toggleEp(id) {
-  const el = document.getElementById(id);
-  el.classList.toggle('open');
+  document.getElementById(id).classList.toggle('open');
 }
 
 function openMailto(e) {
@@ -671,7 +737,6 @@ function openMailto(e) {
   window.location.href = `mailto:contact@tomenu.sk?subject=${s}&body=${b}`;
 }
 
-// Init
 const saved = localStorage.getItem('tomenu_lang');
 const browser = (navigator.language || 'en').toLowerCase();
 lang = saved && LANGS.includes(saved) ? saved

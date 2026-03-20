@@ -27,7 +27,8 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   --text-2:     #4B5563;
   --card-bg:    #FFFFFF;
   --page-bg:    #F9F6F0;
-  --nav-bg:     rgba(249,246,240,0.95);
+  /* Subpage nav matches homepage — always Midnight Navy */
+  --nav-bg:     #1A1A2E;
   --shadow:     0 2px 16px rgba(26,26,46,0.07);
   --shadow-md:  0 4px 32px rgba(26,26,46,0.10);
   --patrick:    'Patrick Hand', cursive;
@@ -36,14 +37,14 @@ html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
   --radius-sm:  8px;
 }
 
-/* ── TOKENS: DARK ── */
+/* ── TOKENS: DARK (media query only) ── */
 @media (prefers-color-scheme: dark) {
   :root {
     --green-bg:  #0D1F14;
     --green-dim: #1A3A24;
-    --sand:      #1A1A2E;
-    --sand-d:    #2D2D44;
-    --white:     #1A1A2E;
+    --sand:      #111A12;
+    --sand-d:    #1A2420;
+    --white:     #FFFFFF;
     --muted:     #8A9A9E;
     --border:    #252B3E;
     --border-d:  #2D3450;
@@ -70,14 +71,12 @@ body {
 a { color: var(--green); text-decoration: none; }
 a:hover { text-decoration: underline; }
 
-/* ── NAV — SIMPLE ── */
+/* ── NAV — SIMPLE (subpages) ── */
 .nav-simple {
   position: sticky; top: 0; z-index: 100;
-  background: var(--nav-bg);
-  backdrop-filter: blur(12px);
-  -webkit-backdrop-filter: blur(12px);
-  border-bottom: 1px solid var(--border);
-  padding: 0 24px; height: 56px;
+  background: #1A1A2E;
+  border-bottom: 1px solid rgba(255,255,255,0.08);
+  padding: 0 24px; height: 64px;
   display: flex; align-items: center; justify-content: space-between;
 }
 
@@ -85,21 +84,20 @@ a:hover { text-decoration: underline; }
   display: flex; align-items: center; gap: 8px;
   text-decoration: none;
 }
-.nav-logo img { height: 26px; width: auto; }
+.nav-logo img { height: 36px; width: auto; }
+
+/* Logo wordmark is always Forest Mint — brand rule */
 .nav-logo-text {
   font-family: var(--patrick);
-  font-size: 20px;
-  color: var(--text);
+  font-size: 22px;
+  color: var(--green);
   letter-spacing: 0.2px;
-}
-@media (prefers-color-scheme: dark) {
-  .nav-logo-text { color: var(--green); }
 }
 
 .nav-back {
   display: inline-flex; align-items: center; gap: 6px;
   font-size: 13px; font-weight: 500;
-  color: var(--muted); text-decoration: none;
+  color: rgba(255,255,255,0.5); text-decoration: none;
   transition: color 0.15s;
 }
 .nav-back:hover { color: var(--green); text-decoration: none; }
@@ -112,8 +110,8 @@ a:hover { text-decoration: underline; }
 .lang-btn {
   font-family: var(--poppins); font-size: 11px; font-weight: 700;
   letter-spacing: 0.8px; padding: 6px 10px;
-  background: transparent; border: 1px solid var(--border-d);
-  color: var(--muted); border-radius: var(--radius-sm);
+  background: transparent; border: 1px solid rgba(255,255,255,0.2);
+  color: rgba(255,255,255,0.6); border-radius: var(--radius-sm);
   cursor: pointer; transition: all 0.15s;
 }
 .lang-btn:hover { border-color: var(--green); color: var(--green); }
@@ -123,7 +121,7 @@ a:hover { text-decoration: underline; }
   display: inline-flex; align-items: center; gap: 10px;
   font-family: var(--poppins); font-size: 15px; font-weight: 700;
   padding: 14px 28px;
-  background: var(--green); color: var(--forest);
+  background: var(--green); color: #111A12;
   border: none; border-radius: var(--radius);
   text-decoration: none; cursor: pointer;
   transition: all 0.2s;
